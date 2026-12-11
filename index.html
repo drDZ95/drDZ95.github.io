@@ -26,9 +26,8 @@
         text-decoration-color: var(--accent);
       }
     .wrap{width:min(1120px,calc(100% - 48px));margin:auto}
-    header{border-bottom:1px solid var(--line)}
     .nav{min-height:76px;display:flex;align-items:center;justify-content:space-between;gap:24px}
-    .brand{font:700 19px/1.2 Georgia,serif;text-decoration:none;white-space:nowrap}
+    .brand{font:400 19px/.92 Georgia,"Times New Roman",serif;letter-spacing:.015em;text-decoration:none;white-space:nowrap;-webkit-text-stroke:.22px currentColor}
     nav{display:flex;flex-wrap:wrap;gap:10px 27px;font-size:13px;font-weight:650;letter-spacing:.04em;text-transform:uppercase}
     nav a{text-decoration:none}
     .hero{padding:108px 0 115px;display:grid;grid-template-columns:minmax(0,1.5fr) minmax(220px,.65fr);gap:9%;align-items:start}
@@ -39,7 +38,7 @@
     .hero-aside{width:100%;max-width:300px;justify-self:end}
     .hero-portrait{display:block;width:min(100%,300px);height:auto;margin:0 auto 25px}
     .hero-note{border-top:3px solid var(--accent);padding-top:22px;color:var(--muted);font-size:16px;margin:0}
-    .section{padding:82px 0;border-top:1px solid var(--line)}
+    .section{padding:82px 0}
     .section-head{display:grid;grid-template-columns:1fr 2fr;gap:50px;margin-bottom:38px}
     .section-head .eyebrow{margin-top:10px}
     h2{font-size:clamp(38px,5vw,64px);line-height:1.08;margin-bottom:0}
@@ -55,28 +54,53 @@
     .theme .num{font-size:12px;letter-spacing:.1em;color:#9a751f}
     h3{font-size:30px;line-height:1.16;margin:38px 0 16px}
     .theme p{color:var(--muted);margin:0;font-size:15px;line-height:1.7}
-    .cv-group{display:grid;grid-template-columns:1fr 2fr;gap:50px;padding:32px 0;border-top:none}
-    .cv-group + .cv-group {border-top: 1px solid var(--line);}
-    .cv-group:last-child{border-bottom:none}
-    .cv-group h3{font-size:27px;margin:4px 0 20px}
-    .cv-list{list-style:none;margin:0;padding:0}
-    .cv-item{display:grid;grid-template-columns:145px 1fr;gap:24px;padding:17px 0;border-bottom:1px solid var(--line)}
-    .cv-item:first-child{padding-top:0}
-    .cv-item:last-child{border-bottom:0;padding-bottom:0}
-    .cv-date{color:#8b681d;font-size:13px;font-weight:700;letter-spacing:.04em}
+    /* Staggered timeline: independent spacing, respecting non-overlapping periods. */
+    .cv-timeline{position:relative;max-width:1040px;margin:14px auto 0;padding:24px 0 10px}
+    .cv-headings{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:86px;align-items:end;margin-bottom:30px}
+    .cv-headings h3{font-size:27px;margin:0}
+    .cv-headings .left{text-align:right}
+    .cv-grid{position:relative;display:grid;gap:24px;padding-bottom:14px}
+    .cv-grid::before{content:"";position:absolute;top:11px;bottom:0;left:50%;width:1px;background:rgba(41,43,41,.18);transform:translateX(-50%)}
+    .cv-entry{position:relative;min-width:0}
+    .cv-entry.education{padding-right:calc(50% + 43px);text-align:right}
+    .cv-entry.experience{padding-left:calc(50% + 43px);text-align:left}
+    .cv-entry.education .cv-item{margin-left:auto}
+    .cv-marker{position:absolute;top:6.55px;left:50%;transform:translateX(-50%);box-sizing:border-box;width:9px;height:9px;border-radius:50%;background:var(--paper);border:2.5px solid var(--accent);box-shadow:0 0 0 3px var(--paper)}
+    .cv-item{position:relative;width:100%;max-width:430px;min-width:0;display:grid;grid-template-columns:minmax(0,1fr);gap:6px;padding:0}
+    @media screen and (min-width:761px){
+      .cv-grid.is-flowing{display:block;padding-bottom:0}
+      .cv-grid.is-flowing .cv-entry{position:absolute;left:0;right:0;top:var(--cv-top,0px);pointer-events:none}
+      .cv-grid.is-flowing .cv-item{pointer-events:auto}
+    }
+    .cv-date{color:#8b681d;font-size:13px;font-weight:700;letter-spacing:.04em;display:block;margin-bottom:6px}
     .cv-item h4{font:24px/1.25 Georgia,serif;letter-spacing:-.02em;margin:0 0 6px}
     .cv-item p{color:var(--muted);font-size:15px;line-height:1.55;margin:0}
     .cv-item .cv-place{color:var(--ink);font-weight:600;margin:0 0 6px}
+    .cv-mobile-label{display:none}
     .closing{display:grid;grid-template-columns:1fr 1fr;gap:70px}
-    .closing p{color:var(--muted)}
+    .closing p:not(.eyebrow){color:var(--muted)}
     .links{display:flex;flex-wrap:wrap;gap:12px 18px;list-style:none;padding:0;margin:20px 0 0}
     .links li{padding-bottom:7px}
     .placeholder{color:var(--muted);font-size:14px}
-    footer{border-top:1px solid var(--line);padding:27px 0 42px;color:var(--muted);font-size:13px}
+    footer{padding:27px 0 42px;color:var(--muted);font-size:13px}
     footer .wrap{display:flex;justify-content:space-between;gap:15px}
-    @media(max-width:760px){.nav{align-items:flex-start;flex-direction:column;padding:22px 0}.hero{grid-template-columns:1fr;padding:72px 0 78px;gap:45px}.hero-aside{justify-self:start;max-width:550px}.hero-portrait{margin-left:0}.section{padding:65px 0}.section-head{grid-template-columns:1fr;gap:5px}.cv-group{grid-template-columns:1fr;gap:10px}.themes{grid-template-columns:1fr}.theme h3{margin-top:24px}.closing{grid-template-columns:1fr;gap:35px}}
-    @media(max-width:470px){.wrap{width:min(100% - 36px,1120px)}nav{gap:8px 16px;font-size:11px}.cv-item{grid-template-columns:1fr;gap:4px}.cv-item h4{font-size:21px}.statement{padding:45px 25px}footer .wrap{display:block}}
+    @media(max-width:760px){.nav{align-items:flex-start;flex-direction:column;padding:22px 0}.hero{grid-template-columns:1fr;padding:72px 0 78px;gap:45px}.hero-aside{justify-self:start;max-width:550px}.hero-portrait{margin-left:0}.section{padding:65px 0}.section-head{grid-template-columns:1fr;gap:5px}.themes{grid-template-columns:1fr}.theme h3{margin-top:24px}.closing{grid-template-columns:1fr;gap:35px}}
+    @media(max-width:470px){.wrap{width:min(100% - 36px,1120px)}nav{gap:8px 16px;font-size:11px}.cv-item h4{font-size:21px}.statement{padding:45px 25px}footer .wrap{display:block}}
     @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+
+    @media(max-width:760px),print{
+      .cv-timeline{padding-top:6px}
+      .cv-headings{display:none}
+      .cv-grid{gap:26px;height:auto!important}
+      .cv-grid::before{left:5px}
+      .cv-entry.education,.cv-entry.experience{padding:0 0 0 34px;text-align:left}
+      .cv-marker{left:5px}
+      .cv-entry .cv-item{width:100%;max-width:none;margin:0}
+      .cv-mobile-label{display:inline;color:var(--muted);font-weight:600;letter-spacing:0}
+      .cv-mobile-label::before{content:" · "}
+    }
+    @media(max-width:470px){.cv-entry.education,.cv-entry.experience{padding-left:28px}}
 
     /* Modern interaction layer — original typography and colour palette retained. */
     :root{--header-height:77px;--ease:cubic-bezier(.2,.7,.3,1)}
@@ -86,7 +110,7 @@
       header{background:rgba(247,244,236,.92);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px)}
     }
     header.is-scrolled{box-shadow:0 5px 22px rgba(41,43,41,.07)}
-    .reading-progress{position:absolute;bottom:-1px;left:0;width:100%;height:2px;background:var(--accent);transform:scaleX(0);transform-origin:left;pointer-events:none}
+    .reading-progress{position:absolute;bottom:0;left:0;width:100%;height:2px;background:var(--accent);transform:scaleX(0);transform-origin:left;pointer-events:none}
     .brand span{color:#b18a32;display:inline-block;transition:transform .25s var(--ease)}
     nav a{position:relative;padding:5px 0;white-space:nowrap;transition:color .22s var(--ease)}
     nav a::after,.links a::after{content:"";position:absolute;left:0;right:0;bottom:0;height:2px;background:var(--accent);transform:scaleX(0);transform-origin:left;transition:transform .25s var(--ease)}
@@ -95,23 +119,21 @@
     a:focus-visible{outline:2px solid #8b681d;outline-offset:5px;border-radius:2px}
     .hero-portrait{transition:transform .55s var(--ease)}
     .theme{position:relative;transition:transform .3s var(--ease),box-shadow .3s var(--ease),border-color .3s var(--ease),background .3s var(--ease)}
-    .theme::before{content:"";position:absolute;top:-1px;left:-1px;right:-1px;height:3px;background:var(--accent);transform:scaleX(0);transform-origin:left;transition:transform .35s var(--ease)}
-    .theme .num,.theme h3{transition:color .25s var(--ease)}
-    .cv-item{position:relative;isolation:isolate;transition:color .25s var(--ease)}
-    .cv-item::before{content:"";position:absolute;inset:3px -12px;z-index:-1;border-left:2px solid var(--accent);background:rgba(232,189,86,.09);opacity:0;transition:opacity .25s var(--ease)}
-    .cv-item h4{transition:color .25s var(--ease)}
+
+
     .statement{transition:box-shadow .35s var(--ease)}
     .links a{position:relative;display:inline-block;padding:5px 0;text-decoration:none;transition:color .22s var(--ease)}
     .links a:active{color:#805e18}
+    .institution-link{color:inherit;text-decoration:none;background:linear-gradient(var(--accent),var(--accent)) no-repeat left bottom;background-size:0 2px;padding-bottom:3px;transition:background-size .25s var(--ease),color .22s var(--ease);overflow-wrap:anywhere}
+    .institution-link:focus-visible,.institution-link:active{color:#805e18;background-size:100% 2px}
     @media(hover:hover) and (pointer:fine){
       nav a:hover,.links a:hover{color:#805e18}
+      .institution-link:hover{color:#805e18;background-size:100% 2px}
       nav a:hover::after,.links a:hover::after{transform:scaleX(1)}
       .brand:hover span{transform:translateY(-3px)}
       .hero-portrait:hover{transform:translateY(-4px) rotate(-.6deg)}
-      .theme:hover{transform:translateY(-5px);border-color:#d8c28c;background:#fffefa;box-shadow:0 14px 32px rgba(41,43,41,.07)}
-      .theme:hover::before{transform:scaleX(1)}
-      .theme:hover h3,.cv-item:hover h4{color:#805e18}
-      .cv-item:hover::before{opacity:1}
+      .theme:hover{transform:translateY(-5px);box-shadow:0 14px 32px rgba(41,43,41,.07)}
+
       .statement:hover{box-shadow:0 12px 28px rgba(41,43,41,.13)}
     }
     /* Scroll entrance effects are enabled only by JavaScript. */
@@ -124,7 +146,7 @@
       nav{gap:3px 19px;font-size:12px}
       nav a{padding:3px 0}
     }
-    @media(max-width:470px){nav{gap:3px 14px;font-size:11px}.cv-item::before{inset:2px -8px}}
+    @media(max-width:470px){nav{gap:3px 14px;font-size:11px}}
     @media(prefers-reduced-motion:reduce){
       html{scroll-behavior:auto}
       *,*::before,*::after{animation-duration:0s!important;animation-delay:0s!important;transition-duration:0s!important}
@@ -214,24 +236,49 @@
     <section class="section" id="cv" aria-labelledby="cv-title">
       <div class="wrap">
         <div class="section-head"><p class="eyebrow">04 / Background</p><h2 id="cv-title">Education &amp; experience</h2></div>
-        <div class="cv-group">
-          <h3>Education</h3>
-          <ol class="cv-list">
-            <li class="cv-item"><span class="cv-date">2023–present</span><div><h4>PhD candidate in biomedical ethics</h4><p class="cv-place">IBME · University of Zurich · Switzerland</p><p>Research focused on mental health care and coercion.</p></div></li>
-            <li class="cv-item"><span class="cv-date">2023–2024</span><div><h4>Biomedical ethics scholarship</h4><p class="cv-place">University of Zurich · Switzerland</p></div></li>
-            <li class="cv-item"><span class="cv-date">2022–2023</span><div><h4>Cognitive behavioural psychotherapy</h4><p class="cv-place">vfkv Munich · Germany</p><p>Curriculum for physicians.</p></div></li>
-            <li class="cv-item"><span class="cv-date">2021–present</span><div><h4>Postgraduate training in psychiatry and psychotherapy</h4><p class="cv-place">PDGR & WBV · Switzerland</p><p>FMH adult psychiatry and psychotherapy training programme.</p></div></li>
-            <li class="cv-item"><span class="cv-date">2014–2021</span><div><h4>Medicine and Surgery</h4><p class="cv-place">University of Brescia · Italy</p><p>Combined Bachelor's & Master's Degree, Human Medicine and Surgery · 110/110</p></div></li>
-          </ol>
-        </div>
-        <div class="cv-group">
-          <h3>Experience</h3>
-          <ol class="cv-list">
-            <li class="cv-item"><span class="cv-date">2026–present</span><div><h4>General internal medicine · Primary care clinic</h4><p class="cv-place">Medizinisches Center Scaletta · Chur, Switzerland</p><p>Resident physician.</p></div></li>
-            <li class="cv-item"><span class="cv-date">2025–2026</span><div><h4>Forensic psychiatry · Outpatient care</h4><p class="cv-place">Psychiatrische Dienste Graubünden PDGR · Cazis, Switzerland</p><p>Resident physician, then deputy consultant psychiatrist. Clinical work in correctional facilities, psychiatric expert reports, and research in forensic psychiatry and clinical ethics.</p></div></li>
-            <li class="cv-item"><span class="cv-date">2024–2025</span><div><h4>Adult psychiatry · Outpatient care</h4><p class="cv-place">Psychiatrische Dienste Graubünden PDGR · Cazis, Switzerland</p><p>Outpatient psychiatric consultations, integrated psychiatric and psychotherapeutic treatment, and psychiatric day hospital care.</p></div></li>
-            <li class="cv-item"><span class="cv-date">2021–2023</span><div><h4>Adult psychiatry · Inpatient care</h4><p class="cv-place">Psychiatrische Dienste Graubünden PDGR · Cazis, Switzerland</p><p>Gerontopsychiatry, addiction psychiatry, clinical psychotherapy, and emergency psychiatry.</p></div></li>
-          </ol>
+        <div class="cv-timeline">
+          <div class="cv-headings">
+            <h3 class="left">Education</h3>
+            <h3>Experience</h3>
+          </div>
+          <div class="cv-grid">
+            <div class="cv-entry experience" data-start="2026" data-end="present">
+              <span class="cv-marker" aria-hidden="true"></span>
+              <article class="cv-item"><span class="cv-date">2026–present<span class="cv-mobile-label">Experience</span></span><div><h4>General internal medicine · Primary care clinic</h4><p class="cv-place"><a class="institution-link" href="https://mcm-group.ch/standorte/medizinisches-center-scaletta/kontakt" rel="noopener noreferrer" target="_blank">Medizinisches Center Scaletta</a> · Chur, Switzerland</p><p>Resident physician.</p></div></article>
+            </div>
+            <div class="cv-entry experience" data-start="2025" data-end="2026">
+              <span class="cv-marker" aria-hidden="true"></span>
+              <article class="cv-item"><span class="cv-date">2025–2026<span class="cv-mobile-label">Experience</span></span><div><h4>Forensic psychiatry · Outpatient care</h4><p class="cv-place"><a class="institution-link" href="https://www.pdgr.ch/" rel="noopener noreferrer" target="_blank">Psychiatrische Dienste Graubünden PDGR</a> · Cazis, Switzerland</p><p>Resident physician, then deputy consultant psychiatrist. Clinical work in correctional facilities, psychiatric expert reports, and research in forensic psychiatry and clinical ethics.</p></div></article>
+            </div>
+            <div class="cv-entry experience" data-start="2024" data-end="2025">
+              <span class="cv-marker" aria-hidden="true"></span>
+              <article class="cv-item"><span class="cv-date">2024–2025<span class="cv-mobile-label">Experience</span></span><div><h4>Adult psychiatry · Outpatient care</h4><p class="cv-place"><a class="institution-link" href="https://www.pdgr.ch/" rel="noopener noreferrer" target="_blank">Psychiatrische Dienste Graubünden PDGR</a> · Cazis, Switzerland</p><p>Outpatient psychiatric consultations, integrated psychiatric and psychotherapeutic treatment, and psychiatric day hospital care.</p></div></article>
+            </div>
+            <div class="cv-entry education" data-start="2023" data-end="present">
+              <span class="cv-marker" aria-hidden="true"></span>
+              <article class="cv-item"><span class="cv-date">2023–present<span class="cv-mobile-label">Education</span></span><div><h4>PhD candidate in biomedical ethics</h4><p class="cv-place"><a class="institution-link" href="https://www.ibme.uzh.ch/en.html" rel="noopener noreferrer" target="_blank">IBME</a> · <a class="institution-link" href="https://www.uzh.ch/de.html" rel="noopener noreferrer" target="_blank">University of Zurich</a> · Switzerland</p><p>Research focused on mental health care and coercion.</p></div></article>
+            </div>
+            <div class="cv-entry education" data-start="2023" data-end="2024">
+              <span class="cv-marker" aria-hidden="true"></span>
+              <article class="cv-item"><span class="cv-date">2023–2024<span class="cv-mobile-label">Education</span></span><div><h4>Biomedical ethics scholarship</h4><p class="cv-place"><a class="institution-link" href="https://www.uzh.ch/de.html" rel="noopener noreferrer" target="_blank">University of Zurich</a> · Switzerland</p></div></article>
+            </div>
+            <div class="cv-entry education" data-start="2022" data-end="2023">
+              <span class="cv-marker" aria-hidden="true"></span>
+              <article class="cv-item"><span class="cv-date">2022–2023<span class="cv-mobile-label">Education</span></span><div><h4>Cognitive behavioural psychotherapy</h4><p class="cv-place"><a class="institution-link" href="https://www.vfkv.de/" rel="noopener noreferrer" target="_blank">vfkv Munich</a> · Germany</p><p>Curriculum for physicians.</p></div></article>
+            </div>
+            <div class="cv-entry education" data-start="2021" data-end="present">
+              <span class="cv-marker" aria-hidden="true"></span>
+              <article class="cv-item"><span class="cv-date">2021–present<span class="cv-mobile-label">Education</span></span><div><h4>Postgraduate training in psychiatry and psychotherapy</h4><p class="cv-place"><a class="institution-link" href="https://www.pdgr.ch/" rel="noopener noreferrer" target="_blank">PDGR</a> &amp; <a class="institution-link" href="https://wbv-psychiatrie.ch/" rel="noopener noreferrer" target="_blank">WBV</a> · Switzerland</p><p>FMH adult psychiatry and psychotherapy training programme.</p></div></article>
+            </div>
+            <div class="cv-entry experience" data-start="2021" data-end="2023">
+              <span class="cv-marker" aria-hidden="true"></span>
+              <article class="cv-item"><span class="cv-date">2021–2023<span class="cv-mobile-label">Experience</span></span><div><h4>Adult psychiatry · Inpatient care</h4><p class="cv-place"><a class="institution-link" href="https://www.pdgr.ch/" rel="noopener noreferrer" target="_blank">Psychiatrische Dienste Graubünden PDGR</a> · Cazis, Switzerland</p><p>Gerontopsychiatry, addiction psychiatry, clinical psychotherapy, and emergency psychiatry.</p></div></article>
+            </div>
+            <div class="cv-entry education" data-start="2014" data-end="2021">
+              <span class="cv-marker" aria-hidden="true"></span>
+              <article class="cv-item"><span class="cv-date">2014–2021<span class="cv-mobile-label">Education</span></span><div><h4>Medicine and Surgery</h4><p class="cv-place"><a class="institution-link" href="https://www.unibs.it/en" rel="noopener noreferrer" target="_blank">University of Brescia</a> · Italy</p><p>Combined Bachelor's &amp; Master's Degree, Human Medicine and Surgery · 110/110</p></div></article>
+            </div>
+          </div>
         </div>
       </div>
     </section>
@@ -414,9 +461,52 @@
       if (reducedMotion.addEventListener) reducedMotion.addEventListener('change', stopScroll);
       else if (reducedMotion.addListener) reducedMotion.addListener(stopScroll);
 
+      // Flow the two sides independently. Overlapping periods can sit alongside
+      // each other; clearly earlier, non-overlapping periods remain below newer ones.
+      const cvGrid = document.querySelector('.cv-grid');
+      const cvEntries = [...cvGrid.querySelectorAll('.cv-entry')];
+      const cvDesktop = matchMedia('(min-width:761px)');
+      function layoutCV() {
+        if (!cvDesktop.matches) {
+          cvGrid.classList.remove('is-flowing');
+          cvGrid.style.removeProperty('height');
+          return;
+        }
+        cvGrid.classList.add('is-flowing');
+        const next = {education:0, experience:0};
+        const placed = [];
+        let bottom = 0;
+        const heights = cvEntries.map(el => el.offsetHeight);
+        cvEntries.forEach((el, i) => {
+          const side = el.classList.contains('education') ? 'education' : 'experience';
+          const start = Number(el.dataset.start);
+          const end = el.dataset.end === 'present' ? Infinity : Number(el.dataset.end);
+          let top = next[side];
+          for (const prev of placed) {
+            if (prev.side !== side && prev.start > end) top = Math.max(top, prev.top + 24);
+          }
+          // Separate nearby markers, without introducing full-width rows.
+          for (const prev of [...placed].sort((a,b)=>a.top-b.top)) {
+            if (Math.abs(top - prev.top) < 20) top = prev.top + 20;
+          }
+          el.style.setProperty('--cv-top', `${top}px`);
+          placed.push({side,start,top});
+          bottom = Math.max(bottom, top + heights[i]);
+          next[side] = top + heights[i] + 24;
+        });
+        cvGrid.style.height = `${bottom + 14}px`;
+      }
+      layoutCV();
+      window.addEventListener('resize', layoutCV, {passive:true});
+      if (document.fonts) document.fonts.ready.then(layoutCV);
+      if ('ResizeObserver' in window) {
+        const cvObserver = new ResizeObserver(layoutCV);
+        cvEntries.forEach(el => cvObserver.observe(el.querySelector('.cv-item')));
+      }
+
       // One-time, restrained reveal; content is always available without JavaScript.
       if ('IntersectionObserver' in window && !reducedMotion.matches) {
-        const elements = [...document.querySelectorAll('.section-head, .about-copy, .theme, .statement, .cv-group, .closing > div')];
+        const elements = [...document.querySelectorAll('.section-head, .about-copy, .theme, .statement, .cv-headings, .cv-entry, .closing > div')];
         const observer = new IntersectionObserver(entries => {
           entries.forEach(entry => {
             if (entry.isIntersecting) {
