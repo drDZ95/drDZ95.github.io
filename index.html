@@ -77,6 +77,75 @@
     @media(max-width:760px){.nav{align-items:flex-start;flex-direction:column;padding:22px 0}.hero{grid-template-columns:1fr;padding:72px 0 78px;gap:45px}.hero-aside{justify-self:start;max-width:550px}.hero-portrait{margin-left:0}.section{padding:65px 0}.section-head{grid-template-columns:1fr;gap:5px}.cv-group{grid-template-columns:1fr;gap:10px}.themes{grid-template-columns:1fr}.theme h3{margin-top:24px}.closing{grid-template-columns:1fr;gap:35px}}
     @media(max-width:470px){.wrap{width:min(100% - 36px,1120px)}nav{gap:8px 16px;font-size:11px}.cv-item{grid-template-columns:1fr;gap:4px}.cv-item h4{font-size:21px}.statement{padding:45px 25px}footer .wrap{display:block}}
     @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+    /* Modern interaction layer — original typography and colour palette retained. */
+    :root{--header-height:77px;--ease:cubic-bezier(.2,.7,.3,1)}
+    html{scroll-padding-top:calc(var(--header-height) + 20px)}
+    header{position:sticky;top:0;z-index:100;background:var(--paper);transition:box-shadow .3s var(--ease),background .3s var(--ease)}
+    @supports ((backdrop-filter:blur(14px)) or (-webkit-backdrop-filter:blur(14px))){
+      header{background:rgba(247,244,236,.92);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px)}
+    }
+    header.is-scrolled{box-shadow:0 5px 22px rgba(41,43,41,.07)}
+    .reading-progress{position:absolute;bottom:-1px;left:0;width:100%;height:2px;background:var(--accent);transform:scaleX(0);transform-origin:left;pointer-events:none}
+    .brand span{color:#b18a32;display:inline-block;transition:transform .25s var(--ease)}
+    nav a{position:relative;padding:5px 0;white-space:nowrap;transition:color .22s var(--ease)}
+    nav a::after,.links a::after{content:"";position:absolute;left:0;right:0;bottom:0;height:2px;background:var(--accent);transform:scaleX(0);transform-origin:left;transition:transform .25s var(--ease)}
+    nav a[aria-current="location"],nav a:focus-visible,.links a:focus-visible{color:#805e18}
+    nav a[aria-current="location"]::after,nav a:focus-visible::after,.links a:focus-visible::after,.links a:active::after{transform:scaleX(1)}
+    a:focus-visible{outline:2px solid #8b681d;outline-offset:5px;border-radius:2px}
+    .hero-portrait{transition:transform .55s var(--ease)}
+    .theme{position:relative;transition:transform .3s var(--ease),box-shadow .3s var(--ease),border-color .3s var(--ease),background .3s var(--ease)}
+    .theme::before{content:"";position:absolute;top:-1px;left:-1px;right:-1px;height:3px;background:var(--accent);transform:scaleX(0);transform-origin:left;transition:transform .35s var(--ease)}
+    .theme .num,.theme h3{transition:color .25s var(--ease)}
+    .cv-item{position:relative;isolation:isolate;transition:color .25s var(--ease)}
+    .cv-item::before{content:"";position:absolute;inset:3px -12px;z-index:-1;border-left:2px solid var(--accent);background:rgba(232,189,86,.09);opacity:0;transition:opacity .25s var(--ease)}
+    .cv-item h4{transition:color .25s var(--ease)}
+    .statement{transition:box-shadow .35s var(--ease)}
+    .links a{position:relative;display:inline-block;padding:5px 0;text-decoration:none;transition:color .22s var(--ease)}
+    .links a:active{color:#805e18}
+    @media(hover:hover) and (pointer:fine){
+      nav a:hover,.links a:hover{color:#805e18}
+      nav a:hover::after,.links a:hover::after{transform:scaleX(1)}
+      .brand:hover span{transform:translateY(-3px)}
+      .hero-portrait:hover{transform:translateY(-4px) rotate(-.6deg)}
+      .theme:hover{transform:translateY(-5px);border-color:#d8c28c;background:#fffefa;box-shadow:0 14px 32px rgba(41,43,41,.07)}
+      .theme:hover::before{transform:scaleX(1)}
+      .theme:hover h3,.cv-item:hover h4{color:#805e18}
+      .cv-item:hover::before{opacity:1}
+      .statement:hover{box-shadow:0 12px 28px rgba(41,43,41,.13)}
+    }
+    /* Scroll entrance effects are enabled only by JavaScript. */
+    .reveal-pending{opacity:0;translate:0 12px}
+    .reveal-visible{animation:reveal-in .75s var(--ease) both;animation-delay:var(--reveal-delay,0ms)}
+    @keyframes reveal-in{from{opacity:0;translate:0 12px}to{opacity:1;translate:0 0}}
+    @media(max-width:760px){
+      :root{--header-height:112px}
+      .nav{gap:8px;padding:13px 0 10px;min-height:0}
+      nav{gap:3px 19px;font-size:12px}
+      nav a{padding:3px 0}
+    }
+    @media(max-width:470px){nav{gap:3px 14px;font-size:11px}.cv-item::before{inset:2px -8px}}
+    @media(prefers-reduced-motion:reduce){
+      html{scroll-behavior:auto}
+      *,*::before,*::after{animation-duration:0s!important;animation-delay:0s!important;transition-duration:0s!important}
+      .reveal-pending,.reveal-visible{opacity:1!important;translate:none!important}
+      .theme:hover,.hero-portrait:hover,.links a:hover,.brand:hover span{transform:none}
+    }
+    @media print{header{position:static;box-shadow:none!important}.reading-progress{display:none}.reveal-pending,.reveal-visible{opacity:1!important;translate:none!important;animation:none!important}}
+
+    /* Fluid scrolling and the footer's quiet, looping ellipsis. */
+    html.enhanced-scroll{scroll-behavior:auto}
+    .pending-dots{display:inline-block;white-space:nowrap;vertical-align:baseline}
+    .pending-dots span{display:inline-block;animation:pending-dot 6s steps(1,end) infinite;animation-delay:0s}
+    .pending-dots span:nth-child(2){animation-name:pending-dot-two}
+    .pending-dots span:nth-child(3){animation-name:pending-dot-three}
+    @keyframes pending-dot{0%{opacity:1}80%,100%{opacity:0}}
+    @keyframes pending-dot-two{0%{opacity:0}20%{opacity:1}80%,100%{opacity:0}}
+    @keyframes pending-dot-three{0%{opacity:0}40%{opacity:1}80%,100%{opacity:0}}
+    .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap;border:0}
+    @media(prefers-reduced-motion:reduce),print{
+      .pending-dots span{animation:none!important;opacity:1}
+    }
   </style>
 </head>
 <body>
@@ -87,6 +156,7 @@
         <a href="#about">About me</a><a href="#research">Research</a><a href="#work">Current work</a><a href="#cv">CV</a><a href="#writing">Writing</a><a href="#contact">Contact</a>
       </nav>
     </div>
+    <div class="reading-progress" aria-hidden="true"></div>
   </header>
   <main id="top">
     <section class="wrap hero" aria-labelledby="page-title">
@@ -194,8 +264,197 @@
           CC BY-NC-SA 4.0
         </a>
       </span>
-      <span>In pursuit of meaning. Results pending.</span>
+      <span>In pursuit of meaning. Results pending<span class="sr-only">.</span><span class="pending-dots" aria-hidden="true"><span>.</span><span>.</span><span>.</span></span></span>
     </div>
   </footer>
+
+  <script>
+    (() => {
+      const header = document.querySelector('header');
+      const progress = document.querySelector('.reading-progress');
+      const links = [...header.querySelectorAll('nav a[href^="#"]')];
+      const sections = links.map(link => ({link, target: document.getElementById(link.hash.slice(1))})).filter(item => item.target);
+      const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
+      let queued = false;
+      let preferred = location.hash;
+      let active = null;
+      let headerHeight = 0;
+
+      function measureHeader() {
+        headerHeight = header.getBoundingClientRect().height;
+        document.documentElement.style.setProperty('--header-height', `${headerHeight}px`);
+        requestUpdate();
+      }
+
+      function update() {
+        queued = false;
+        const y = Math.max(0, window.scrollY);
+        const max = Math.max(0, document.documentElement.scrollHeight - window.innerHeight);
+        progress.style.transform = `scaleX(${max ? Math.min(1, y / max) : 0})`;
+        header.classList.toggle('is-scrolled', y > 12);
+        const threshold = headerHeight + Math.min(120, window.innerHeight * .17);
+        let next = null;
+        let lastTop = -Infinity;
+        for (const item of sections) {
+          const top = item.target.getBoundingClientRect().top;
+          if (top <= threshold && (top > lastTop + 2 || (Math.abs(top - lastTop) <= 2 && item.link.hash === preferred))) {
+            next = item;
+            lastTop = top;
+          }
+        }
+        if (max > 0 && y >= max - 3 && sections.length) {
+          const last = sections[sections.length - 1];
+          const previous = sections[sections.length - 2];
+          const sameRow = previous && Math.abs(last.target.getBoundingClientRect().top - previous.target.getBoundingClientRect().top) < 3;
+          next = sameRow && preferred !== last.link.hash ? previous : last;
+        }
+        if (next !== active) {
+          links.forEach(link => link.removeAttribute('aria-current'));
+          if (next) next.link.setAttribute('aria-current', 'location');
+          active = next;
+        }
+      }
+
+      function requestUpdate() {
+        if (!queued) {
+          queued = true;
+          requestAnimationFrame(update);
+        }
+      }
+      links.forEach(link => link.addEventListener('click', () => {preferred = link.hash; requestUpdate();}));
+      window.addEventListener('hashchange', () => {preferred = location.hash; requestUpdate();});
+      window.addEventListener('scroll', requestUpdate, {passive:true});
+      window.addEventListener('resize', measureHeader, {passive:true});
+      window.addEventListener('load', measureHeader);
+      if ('ResizeObserver' in window) new ResizeObserver(measureHeader).observe(header);
+      measureHeader();
+
+
+      // Smooth, interruptible navigation and conventional mouse-wheel scrolling.
+      // Touch, keyboard scrolling and zoom remain native. Desktop wheel inputs are normalized.
+      document.documentElement.classList.add('enhanced-scroll');
+      let scrollFrame = 0;
+      let scrollMode = '';
+      let wheelTarget = 0;
+      let wheelPosition = 0;
+      let lastFrame = 0;
+      let wheelDirection = 0;
+      const wheelDamping = 180; // milliseconds; higher = longer, softer glide
+      const wheelGain = 1.15;
+      const clampY = y => Math.max(0, Math.min(y, document.documentElement.scrollHeight - window.innerHeight));
+      const moveTo = y => window.scrollTo({top:y, behavior:'instant'});
+      function stopScroll() {
+        if (scrollFrame) cancelAnimationFrame(scrollFrame);
+        scrollFrame = 0;
+        scrollMode = '';
+        wheelDirection = 0;
+      }
+      function navigateTo(target) {
+        stopScroll();
+        const start = window.scrollY;
+        const end = target.id === 'top' ? 0 : clampY(start + target.getBoundingClientRect().top - headerHeight - 20);
+        if (reducedMotion.matches || Math.abs(end - start) < 2) { moveTo(end); return; }
+        const duration = Math.min(1400, Math.max(550, 430 + Math.sqrt(Math.abs(end - start)) * 15));
+        const began = performance.now();
+        scrollMode = 'anchor';
+        function step(now) {
+          const t = Math.min(1, (now - began) / duration);
+          const eased = t < .5 ? 4*t*t*t : 1 - Math.pow(-2*t + 2, 3)/2;
+          moveTo(start + (end - start) * eased);
+          if (t < 1) scrollFrame = requestAnimationFrame(step);
+          else stopScroll();
+        }
+        scrollFrame = requestAnimationFrame(step);
+      }
+      header.querySelectorAll('a[href^="#"]').forEach(link => {
+        link.addEventListener('click', event => {
+          if (event.defaultPrevented || event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+          const target = document.getElementById(link.hash.slice(1));
+          if (!target) return;
+          event.preventDefault();
+          preferred = link.hash;
+          if (location.hash !== link.hash) history.pushState(null, '', link.hash);
+          if (!target.hasAttribute('tabindex')) target.setAttribute('tabindex', '-1');
+          target.focus({preventScroll:true});
+          navigateTo(target);
+          requestUpdate();
+        });
+      });
+      function wheelStep(now) {
+        const dt = Math.min(40, Math.max(1, now - lastFrame));
+        lastFrame = now;
+        wheelTarget = clampY(wheelTarget);
+        const remaining = wheelTarget - wheelPosition;
+        if (Math.abs(remaining) <= 1) {moveTo(wheelTarget); stopScroll(); return;}
+        wheelPosition += remaining * (1 - Math.exp(-dt / wheelDamping));
+        moveTo(wheelPosition);
+        scrollFrame = requestAnimationFrame(wheelStep);
+      }
+      window.addEventListener('wheel', event => {
+        if (event.defaultPrevented || event.ctrlKey || event.metaKey || event.shiftKey || Math.abs(event.deltaX) > Math.abs(event.deltaY) || reducedMotion.matches || !event.cancelable) {stopScroll(); return;}
+        if (!matchMedia('(any-hover:hover) and (any-pointer:fine)').matches) {stopScroll(); return;}
+        const unit = event.deltaMode === 1 ? 40 : event.deltaMode === 2 ? window.innerHeight : 1;
+        const delta = event.deltaY * unit;
+        if (!Number.isFinite(delta) || delta === 0) return;
+        for (let el = event.target; el instanceof Element && el !== document.body && el !== document.documentElement; el = el.parentElement) {
+          if (el.scrollHeight > el.clientHeight + 1 && /auto|scroll/.test(getComputedStyle(el).overflowY)) {stopScroll(); return;}
+        }
+        if (scrollMode !== 'wheel') {stopScroll(); wheelTarget = wheelPosition = window.scrollY;}
+        event.preventDefault();
+        const direction = Math.sign(delta);
+        // Discard residual momentum on reversal so the page responds immediately.
+        if (wheelDirection && direction !== wheelDirection) wheelTarget = wheelPosition;
+        wheelDirection = direction;
+        const maxLead = Math.max(window.innerHeight * 1.5, Math.abs(delta) * wheelGain);
+        const proposed = wheelTarget + delta * wheelGain;
+        wheelTarget = clampY(Math.max(wheelPosition - maxLead, Math.min(wheelPosition + maxLead, proposed)));
+        if (!scrollFrame) {scrollMode = 'wheel'; lastFrame = performance.now(); scrollFrame = requestAnimationFrame(wheelStep);}
+      }, {passive:false});
+      ['pointerdown','touchstart','keydown','popstate','resize'].forEach(type => window.addEventListener(type, stopScroll, {passive:true}));
+      if (reducedMotion.addEventListener) reducedMotion.addEventListener('change', stopScroll);
+      else if (reducedMotion.addListener) reducedMotion.addListener(stopScroll);
+
+      // One-time, restrained reveal; content is always available without JavaScript.
+      if ('IntersectionObserver' in window && !reducedMotion.matches) {
+        const elements = [...document.querySelectorAll('.section-head, .about-copy, .theme, .statement, .cv-group, .closing > div')];
+        const observer = new IntersectionObserver(entries => {
+          entries.forEach(entry => {
+            if (entry.isIntersecting) {
+              entry.target.classList.remove('reveal-pending');
+              entry.target.classList.add('reveal-visible');
+              observer.unobserve(entry.target);
+            }
+          });
+        }, {rootMargin:'0px 0px 90px 0px', threshold:0});
+        elements.forEach(el => {
+          if (el.getBoundingClientRect().top > window.innerHeight + 20) {
+            if (el.classList.contains('theme')) {
+              const index = [...el.parentElement.children].indexOf(el);
+              el.style.setProperty('--reveal-delay', `${index * 65}ms`);
+            }
+            el.classList.add('reveal-pending');
+            observer.observe(el);
+          }
+        });
+        // Never leave keyboard-focused or directly linked content visually hidden.
+        function revealNow(el) {
+          if (!el) return;
+          const pending = [...elements].filter(item => item.classList.contains('reveal-pending') && (item.contains(el) || el.contains(item)));
+          pending.forEach(item => {item.classList.remove('reveal-pending'); observer.unobserve(item);});
+        }
+        document.addEventListener('focusin', event => revealNow(event.target));
+        window.addEventListener('hashchange', () => revealNow(document.getElementById(location.hash.slice(1))));
+        if (location.hash) revealNow(document.getElementById(location.hash.slice(1)));
+        const disableMotion = event => {
+          if (event.matches) {
+            observer.disconnect();
+            elements.forEach(el => el.classList.remove('reveal-pending', 'reveal-visible'));
+          }
+        };
+        if (reducedMotion.addEventListener) reducedMotion.addEventListener('change', disableMotion);
+        else if (reducedMotion.addListener) reducedMotion.addListener(disableMotion);
+      }
+    })();
+  </script>
 </body>
 </html>
