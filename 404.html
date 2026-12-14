@@ -1,0 +1,67 @@
+
+---
+layout: default
+title: Page not found
+permalink: /404.html
+description: The requested page could not be found.
+---
+
+<style>
+.error-page {
+  min-height: calc(100vh - var(--header-height) - 110px);
+  padding: 95px 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.error-page h1 {
+  font-size: clamp(100px, 17vw, 200px);
+  line-height: .92;
+  margin: 15px 0 35px;
+}
+
+.error-page h2 {
+  font-size: clamp(28px, 4vw, 42px);
+  margin-bottom: 20px;
+}
+
+.error-page .error-note {
+  max-width: 550px;
+  color: var(--muted);
+  margin: 0 auto 20px;
+}
+
+.error-page .links {
+  justify-content: center;
+}
+</style>
+
+<section class="wrap error-page" aria-labelledby="error-title">
+
+  <p class="eyebrow">404 / Page not found</p>
+
+  <h1 id="error-title">
+    404<span style="color:#d3a944">.</span>
+  </h1>
+
+  <h2>Not everything can be found.</h2>
+
+  <div class="hero-gold-line" aria-hidden="true"></div>
+
+  <p class="error-note">
+    The page you are looking for may have moved,
+    ceased to exist, or never existed in the first place.
+  </p>
+
+  <ul class="links">
+    <li>
+      <a href="{{ '/' | relative_url }}">
+        Return to homepage &rarr;
+      </a>
+    </li>
+  </ul>
+
+</section>
