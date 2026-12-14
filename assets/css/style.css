@@ -192,3 +192,20 @@ nav a[aria-current="page"]::after{transform:scaleX(1)}
 .project-subsection .entry-list{margin-top:32px}
 .entry-list h3{font-size:clamp(27px,4vw,42px);margin:8px 0 12px}
 @media(max-width:760px){.project-subsection + .project-subsection{margin-top:48px}}
+
+/* Writings: editorial article previews */
+.writings-grid{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:56px 42px;align-items:start}
+.writing-card{min-width:0;overflow-wrap:anywhere}
+.writing-link{display:block;text-decoration:none;color:var(--ink)}
+.writing-link:hover,.writing-link:focus-visible{color:var(--ink)}
+.writing-image{aspect-ratio:16/9;overflow:hidden;background:var(--card);margin-bottom:20px}
+.writing-image img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .55s var(--ease)}
+.writing-link .entry-meta{text-transform:uppercase;margin:0 0 10px}
+.writing-link h2{font-size:clamp(28px,3.2vw,42px);line-height:1.14;margin:0 0 12px}
+.writing-link h2 span{background:linear-gradient(var(--accent),var(--accent)) no-repeat left bottom;background-size:0 2px;padding-bottom:3px;transition:background-size .25s var(--ease),color .22s var(--ease)}
+.writing-description{color:var(--muted);margin:0 0 14px}
+.writing-read{font-size:14px;color:#8b681d;font-weight:600}
+.writing-link:focus-visible h2 span,.writing-link:active h2 span{background-size:100% 2px;color:#805e18}
+@media(hover:hover) and (pointer:fine){.writing-link:hover h2 span{background-size:100% 2px;color:#805e18}.writing-link:hover img{transform:scale(1.035)}}
+@media(max-width:760px){.writings-grid{grid-template-columns:1fr;gap:40px}}
+@media(prefers-reduced-motion:reduce){.writing-link:hover img{transform:none}}
