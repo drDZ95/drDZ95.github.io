@@ -1,0 +1,12 @@
+---
+layout: default
+---
+<article class="wrap subpage" aria-labelledby="page-title">
+  <div class="page-intro">
+    <p class="eyebrow">Projects{% if page.status %} / {{ page.status | escape }}{% endif %}</p>
+    <h1 id="page-title">{{ page.title | escape }}</h1>
+    {% if page.description %}<p class="lead">{{ page.description | escape }}</p>{% endif %}
+  </div>
+  <div class="article-content">{{ content }}</div>
+  <ul class="links"><li><a href="{{ '/projects/' | relative_url }}{% if page.category == 'current-work' %}#current-work{% endif %}">Back to Projects</a></li></ul>
+</article>

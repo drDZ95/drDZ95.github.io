@@ -1,0 +1,31 @@
+---
+layout: default
+title: Projects
+description: Independent projects by Davide Zani.
+nav_section: projects
+---
+<section class="wrap subpage" aria-labelledby="page-title">
+  <div class="page-intro">
+    <p class="eyebrow">Independent work</p>
+    <h1 id="page-title">Projects<span style="color:#d3a944">.</span></h1>
+    <p class="lead">Research, digital tools and independent initiatives.</p>
+  </div>
+  {% assign projects = site.projects | sort: 'title' %}
+  {% assign current_projects = projects | where: 'category', 'current-work' %}
+  <section id="current-work" class="project-subsection" aria-labelledby="current-work-title">
+    <h2 id="current-work-title">Current work</h2>
+    <div class="statement"><p class="eyebrow">Research focus</p><p>I am developing research on how psychiatric coercion is justified, normalised, limited, and potentially replaced by more proportionate and non-coercive clinical approaches.</p></div>
+    {% if current_projects.size > 0 %}
+      {% include project-list.html projects=current_projects %}
+    {% endif %}
+  </section>
+  <section class="project-subsection" aria-labelledby="other-projects-title">
+    <h2 id="other-projects-title">Independent projects</h2>
+    {% if projects.size > current_projects.size %}
+      {% assign other_projects = projects | where_exp: 'project', 'project.category != "current-work"' %}
+      {% include project-list.html projects=other_projects %}
+    {% else %}
+      <p class="empty-state">No additional projects published here yet.</p>
+    {% endif %}
+  </section>
+</section>

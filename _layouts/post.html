@@ -1,0 +1,12 @@
+---
+layout: default
+---
+<article class="wrap subpage" aria-labelledby="page-title">
+  <div class="page-intro">
+    <p class="eyebrow">Writings / <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%d %B %Y" }}</time></p>
+    <h1 id="page-title">{{ page.title | escape }}</h1>
+    {% if page.description %}<p class="lead">{{ page.description | escape }}</p>{% endif %}
+  </div>
+  <div class="article-content">{{ content }}</div>
+  <ul class="links"><li><a href="{{ '/writings/' | relative_url }}">Back to Writings</a></li></ul>
+</article>

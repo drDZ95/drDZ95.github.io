@@ -1,0 +1,26 @@
+---
+layout: default
+title: Writings
+description: Notes and essays by Davide Zani.
+nav_section: writings
+---
+<section class="wrap subpage" aria-labelledby="page-title">
+  <div class="page-intro">
+    <p class="eyebrow">Writings / Notes &amp; essays</p>
+    <h1 id="page-title">Writings<span style="color:#d3a944">.</span></h1>
+    <p class="lead">Notes and reflections on psychiatry, ethics and philosophy.</p>
+  </div>
+  {% if site.posts.size > 0 %}
+  <ul class="entry-list">
+    {% for post in site.posts %}
+    <li>
+      <time class="entry-meta" datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%d %B %Y" }}</time>
+      <h2><a class="institution-link" href="{{ post.url | relative_url }}">{{ post.title | escape }}</a></h2>
+      <p>{{ post.description | default: post.excerpt | strip_html | truncatewords: 45 | escape }}</p>
+    </li>
+    {% endfor %}
+  </ul>
+  {% else %}
+  <p class="empty-state">No articles published here yet.</p>
+  {% endif %}
+</section>

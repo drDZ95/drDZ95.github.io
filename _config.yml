@@ -1,0 +1,25 @@
+title: "Davide Zani — Psychiatry & Ethics"
+description: "Davide Zani — psychiatry, forensic mental health and biomedical ethics."
+url: "https://davidezani.com"
+baseurl: ""
+lang: en
+timezone: Europe/Zurich
+markdown: kramdown
+permalink: /writings/:year/:month/:day/:title/
+collections:
+  projects:
+    output: true
+    permalink: /projects/:name/
+defaults:
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: post
+      nav_section: writings
+  - scope:
+      path: ""
+      type: projects
+    values:
+      layout: project
+      nav_section: projects

@@ -1,0 +1,9 @@
+<ul class="entry-list">
+  {% for project in include.projects %}
+  <li>
+    {% if project.status %}<p class="entry-meta">{{ project.status | escape }}</p>{% endif %}
+    <h3><a class="institution-link" href="{{ project.url | relative_url }}">{{ project.title | escape }}</a></h3>
+    <p>{{ project.description | default: project.excerpt | strip_html | truncatewords: 45 | escape }}</p>
+  </li>
+  {% endfor %}
+</ul>
