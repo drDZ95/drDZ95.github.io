@@ -1,0 +1,124 @@
+---
+layout: default
+title: Research
+description: Research interests and selected scientific publications by Davide Zani.
+nav_section: research
+---
+<style>
+.research-page .research-section + .research-section{margin-top:82px}
+.research-page .research-section > h2{font-size:clamp(32px,4vw,48px);margin:0 0 28px}
+.research-page .research-section > .eyebrow{margin-bottom:12px}
+.research-page .research-profiles{margin-top:30px}
+.research-page .publication-list{max-width:960px;gap:44px}
+.research-page .publication-list h3{font-size:clamp(24px,3vw,34px);line-height:1.25;margin:8px 0 10px}
+.research-page .publication-list .entry-meta{text-transform:uppercase;color:#8b681d}
+.research-page .publication-list .publication-description{max-width:820px}
+.research-page .publication-doi{font-size:14px;margin-top:8px!important;overflow-wrap:anywhere}
+.research-page .publication-filter{margin:0 0 34px}
+.research-page .publication-filter[hidden],.research-page .publication-list > li[hidden]{display:none!important}
+.research-page .filter-buttons,.research-page .publication-tags{display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center}
+.research-page .filter-buttons{margin-top:12px}
+.research-page .filter-label{margin:0;color:var(--muted);font-size:14px}
+.research-page .filter-btn,.research-page .tag-btn{font:inherit;cursor:pointer;border:1px solid var(--line);background:transparent;color:var(--muted);border-radius:2px;padding:6px 12px;font-size:13px;line-height:1.5;transition:background .22s var(--ease),color .22s var(--ease),border-color .22s var(--ease)}
+.research-page .filter-btn[aria-pressed="true"]{background:var(--ink);border-color:var(--ink);color:var(--paper)}
+.research-page .tag-btn{padding:2px 0;border:0;border-bottom:2px solid transparent;border-radius:0}
+.research-page .tag-btn.is-active{color:#805e18;border-bottom-color:var(--accent)}
+.research-page .publication-tags{margin-top:13px}
+.research-page .tag-btn:disabled{cursor:default}
+.research-page button:focus-visible{outline:2px solid #8b681d;outline-offset:4px}
+.research-page .filter-count{color:var(--muted);font-size:13px;margin:12px 0 0}
+@media(hover:hover) and (pointer:fine){.research-page .filter-btn:hover:not([aria-pressed="true"]){border-color:#8b681d;color:#805e18}.research-page .tag-btn:hover:not(:disabled){color:#805e18;border-bottom-color:var(--accent)}}
+@media(max-width:760px){.research-page .research-section + .research-section{margin-top:56px}.research-page .publication-list{gap:36px}}
+</style>
+<section class="wrap subpage research-page" aria-labelledby="page-title">
+  <div class="page-intro">
+    <p class="eyebrow">Research / Areas of inquiry &amp; scientific output</p>
+    <h1 id="page-title">Research<span style="color:#d3a944">.</span></h1>
+  </div>
+  <section class="research-section" aria-labelledby="areas-title">
+    <p class="eyebrow">01 / Areas of inquiry</p>
+    <h2 id="areas-title">Research interests</h2>
+        <div class="themes">
+          <article class="theme">
+            <span class="num">01</span>
+            <h3>Coercion in psychiatry</h3>
+            <p>The gap between formal human-rights principles and everyday psychiatric practice, especially in situations involving suicide risk, involuntary admission, and institutional responsibility.</p>
+          </article>
+          <article class="theme">
+            <span class="num">02</span>
+            <h3>Suicide, autonomy, and decision-making</h3>
+            <p>How should clinicians respond to suicide risk while respecting autonomy? My work examines decision-making capacity, the limits of protective intervention, and the moral weight of uncertainty in clinical care.</p>
+          </article>
+          <article class="theme">
+            <span class="num">03</span>
+            <h3>Philosophy of psychiatry</h3>
+            <p>How psychiatric categories shape clinical reality, moral responsibility, and the ways suffering is recognised or dismissed.</p>
+          </article>
+        </div>
+    <ul class="links research-profiles" aria-label="Research profiles">
+      <li><a href="https://scholar.google.com/citations?user=CU69DuoAAAAJ" target="_blank" rel="noopener noreferrer">Google Scholar</a></li>
+      <li><a href="https://orcid.org/0000-0002-5087-7025" target="_blank" rel="noopener noreferrer">ORCID</a></li>
+      <li><a href="https://www.researchgate.net/profile/Davide-Zani-4" target="_blank" rel="noopener noreferrer">ResearchGate</a></li>
+    </ul>
+  </section>
+  <section class="research-section" id="publications" aria-labelledby="selected-publications-title">
+    <p class="eyebrow">02 / Scientific output</p>
+    <h2 id="selected-publications-title">Selected publications</h2>
+    <div class="publication-filter" hidden>
+      <p class="filter-label" id="filter-label">Filter by topic</p>
+      <div class="filter-buttons" role="group" aria-labelledby="filter-label"></div>
+      <p class="filter-count" role="status" aria-live="polite"></p>
+    </div>
+    {% assign publications = site.data.publications | sort: 'year' | reverse %}
+    <ul class="entry-list publication-list">
+      {% for publication in publications %}
+      <li>
+        <p class="entry-meta">{{ publication.year }}{% if publication.journal %} · {{ publication.journal | escape }}{% endif %}</p>
+        <h3>{% if publication.doi %}<a class="institution-link" href="https://doi.org/{{ publication.doi | escape }}" target="_blank" rel="noopener noreferrer">{{ publication.title | escape }}</a>{% else %}{{ publication.title | escape }}{% endif %}</h3>
+        <p class="publication-description">{{ publication.description | escape }}</p>
+        {% if publication.doi %}<p class="publication-doi"><a class="institution-link" href="https://doi.org/{{ publication.doi | escape }}" target="_blank" rel="noopener noreferrer">DOI: {{ publication.doi | escape }}</a></p>{% endif %}
+        <div class="publication-tags" aria-label="Publication topics">
+          {% for tag in publication.tags %}<button type="button" class="tag-btn" disabled>{{ tag | escape }}</button>{% endfor %}
+        </div>
+      </li>
+      {% endfor %}
+    </ul>
+    {% if publications.size == 0 %}<p class="empty-state">No publications listed yet.</p>{% endif %}
+  </section>
+</section>
+<script>
+(() => {
+  const page = document.querySelector('.research-page');
+  const panel = page.querySelector('.publication-filter');
+  const controls = panel.querySelector('.filter-buttons');
+  const count = panel.querySelector('.filter-count');
+  const entries = [...page.querySelectorAll('.publication-list > li')].map(el => ({el, buttons:[...el.querySelectorAll('.tag-btn')]}));
+  const topics = [...new Set(entries.flatMap(entry => entry.buttons.map(b => b.textContent.trim())))].sort((a,b) => a.localeCompare(b, 'en'));
+  if (!topics.length) return;
+  let selected = null;
+  const filters = [];
+  function apply(tag) {
+    selected = tag;
+    let visible = 0;
+    entries.forEach(entry => {
+      const show = tag === null || entry.buttons.some(b => b.textContent.trim() === tag);
+      entry.el.hidden = !show;
+      if (show) visible++;
+      entry.buttons.forEach(b => { const active = tag !== null && b.textContent.trim() === tag; b.classList.toggle('is-active', active); b.setAttribute('aria-pressed', String(active)); });
+    });
+    filters.forEach(({button, value}) => button.setAttribute('aria-pressed', String(value === tag)));
+    count.textContent = `${visible} of ${entries.length} publications`;
+  }
+  [null, ...topics].forEach(value => {
+    const button = document.createElement('button');
+    button.type = 'button'; button.className = 'filter-btn'; button.textContent = value === null ? 'All' : value;
+    button.addEventListener('click', () => apply(value === selected ? null : value));
+    controls.append(button); filters.push({button, value});
+  });
+  entries.forEach(entry => entry.buttons.forEach(button => {
+    button.disabled = false;
+    button.addEventListener('click', () => {const tag = button.textContent.trim(); apply(tag === selected ? null : tag);});
+  }));
+  apply(null); panel.hidden = false;
+})();
+</script>

@@ -3,7 +3,7 @@
       <a class="brand" href="{% if page.url == "/" %}#top{% else %}{{ "/" | relative_url }}{% endif %}" aria-label="Davide Zani, back to top">Davide Zani<span aria-hidden="true">.</span></a>
       <nav aria-label="Main navigation">
         <a href="{% unless page.url == '/' %}{{ '/' | relative_url }}{% endunless %}#about">About me</a>
-        <a href="{% unless page.url == '/' %}{{ '/' | relative_url }}{% endunless %}#research">Research</a>
+        <a href="{{ '/research/' | relative_url }}"{% if page.nav_section == 'research' %} aria-current="page"{% endif %}>Research</a>
         <a href="{{ '/projects/' | relative_url }}"{% if page.nav_section == 'projects' %} aria-current="page"{% endif %}>Projects</a>
         <a href="{% unless page.url == '/' %}{{ '/' | relative_url }}{% endunless %}#cv">CV</a>
         <a href="{{ '/writings/' | relative_url }}"{% if page.nav_section == 'writings' %} aria-current="page"{% endif %}>Writings</a>
