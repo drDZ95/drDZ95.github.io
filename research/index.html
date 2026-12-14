@@ -6,8 +6,6 @@ nav_section: research
 ---
 <style>
 .research-page .research-section + .research-section{margin-top:82px}
-.research-page .research-section > h2{font-size:clamp(32px,4vw,48px);margin:0 0 28px}
-.research-page .research-section > .eyebrow{margin-bottom:12px}
 .research-page .research-profiles{margin-top:30px}
 .research-page .publication-list{max-width:960px;gap:44px}
 .research-page .publication-list h3{font-size:clamp(24px,3vw,34px);line-height:1.25;margin:8px 0 10px}
@@ -31,13 +29,15 @@ nav_section: research
 @media(max-width:760px){.research-page .research-section + .research-section{margin-top:56px}.research-page .publication-list{gap:36px}}
 </style>
 <section class="wrap subpage research-page" aria-labelledby="page-title">
-  <div class="page-intro">
+  <div class="page-intro section-head">
     <p class="eyebrow">Research / Areas of inquiry &amp; scientific output</p>
     <h1 id="page-title">Research<span style="color:#d3a944">.</span></h1>
   </div>
   <section class="research-section" aria-labelledby="areas-title">
-    <p class="eyebrow">01 / Areas of inquiry</p>
-    <h2 id="areas-title">Research interests</h2>
+    <div class="section-head">
+      <p class="eyebrow">01 / Areas of inquiry</p>
+      <h2 id="areas-title">Research interests</h2>
+    </div>
         <div class="themes">
           <article class="theme">
             <span class="num">01</span>
@@ -62,8 +62,10 @@ nav_section: research
     </ul>
   </section>
   <section class="research-section" id="publications" aria-labelledby="selected-publications-title">
-    <p class="eyebrow">02 / Scientific output</p>
-    <h2 id="selected-publications-title">Selected publications</h2>
+    <div class="section-head">
+      <p class="eyebrow">02 / Scientific output</p>
+      <h2 id="selected-publications-title">Selected publications</h2>
+    </div>
     <div class="publication-filter" hidden>
       <p class="filter-label" id="filter-label">Filter by topic</p>
       <div class="filter-buttons" role="group" aria-labelledby="filter-label"></div>
