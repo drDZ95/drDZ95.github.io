@@ -10,7 +10,7 @@ tags:
   - Research Literacy
   - Medical Training
   - Physician-Scientist
-thumbnail: /assets/images/writings/between-the-ward-and-the-dataset.webp
+thumbnail: /assets/images/writings/between-the-ward-and-the-dataset.png
 thumbnail_alt: "The intersection of clinical medicine and scientific research"
 ---
 
