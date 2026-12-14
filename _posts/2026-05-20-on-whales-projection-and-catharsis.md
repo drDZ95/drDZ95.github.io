@@ -4,6 +4,7 @@ title: "On Whales, Projection, and Catharsis: Why Timmy Became a Moral Event"
 date: 2026-05-20
 author: "Davide Zani"
 description: "A reflection on collective catharsis, moral projection, and the limits of human empathy through the case of Timmy, the stranded humpback whale."
+categories: [Moral Psychology]
 tags: [Moral Psychology]
 thumbnail: /assets/images/writings/on-whales-projection-and-catharsis.png
 thumbnail_alt: "Abstract geometric composition exploring moral projection and collective catharsis"
