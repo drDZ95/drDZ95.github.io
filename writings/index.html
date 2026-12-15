@@ -17,7 +17,16 @@ nav_section: writings
         {% if post.thumbnail and post.thumbnail != empty %}
         <div class="writing-image"><img src="{{ post.thumbnail | relative_url | escape }}" alt="{{ post.thumbnail_alt | default: '' | escape }}" loading="lazy" decoding="async"></div>
         {% endif %}
-        <p class="entry-meta">{% if post.categories.size > 0 %}{{ post.categories | first | escape }} · {% endif %}<time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%d %B %Y" }}</time></p>
+        {% assign reading_time = post.content | markdownify | strip_html | number_of_words | divided_by: 220.0 | ceil | at_least: 1 %}
+        <p class="entry-meta">
+          {% if post.categories.size > 0 %}
+            {{ post.categories | first | escape }} ·
+          {% endif %}
+          <time datetime="{{ post.date | date_to_xmlschema }}">
+            {{ post.date | date: "%d %B %Y" }}
+          </time>
+          · {{ reading_time }} min read
+        </p>
         <h2><span>{{ post.title | escape }}</span></h2>
         <p class="writing-description">{{ post.description | default: post.excerpt | strip_html | truncatewords: 45 | escape }}</p>
         <span class="writing-read" aria-hidden="true">Read article →</span>
