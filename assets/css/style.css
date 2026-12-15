@@ -107,8 +107,8 @@
     .brand span{color:#b18a32;display:inline-block;transition:transform .25s var(--ease)}
     nav a{position:relative;padding:5px 0;white-space:nowrap;transition:color .22s var(--ease)}
     nav a::after,.links a::after{content:"";position:absolute;left:0;right:0;bottom:0;height:2px;background:var(--accent);transform:scaleX(0);transform-origin:left;transition:transform .25s var(--ease)}
-    nav a[aria-current="location"],nav a:focus-visible,.links a:focus-visible{color:#805e18}
-    nav a[aria-current="location"]::after,nav a:focus-visible::after,.links a:focus-visible::after,.links a:active::after{transform:scaleX(1)}
+    nav a:focus-visible,.links a:focus-visible{color:#805e18}
+    nav a:focus-visible::after,.links a:focus-visible::after,.links a:active::after{transform:scaleX(1)}
     a:focus-visible{outline:2px solid #8b681d;outline-offset:5px;border-radius:2px}
     .hero-portrait{transition:transform .55s var(--ease)}
     .theme{position:relative;transition:transform .3s var(--ease),box-shadow .3s var(--ease),border-color .3s var(--ease),background .3s var(--ease)}
