@@ -102,7 +102,14 @@ layout: default
   <div class="wrap">
     <div class="post-column">
       <div class="post-intro">
-        <p class="eyebrow">Writings / <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%d %B %Y" }}</time></p>
+        {% assign reading_time = content | strip_html | number_of_words | divided_by: 220.0 | ceil | at_least: 1 %}
+        <p class="eyebrow">
+          Writings /
+          <time datetime="{{ page.date | date_to_xmlschema }}">
+            {{ page.date | date: "%d %B %Y" }}
+          </time>
+          · {{ reading_time }} min read
+        </p>
         <h1 id="page-title">{{ page.title | escape }}</h1>
         {% if page.description %}<p class="lead">{{ page.description | escape }}</p>{% endif %}
       </div>
