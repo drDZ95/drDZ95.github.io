@@ -1,0 +1,142 @@
+{% assign home_url = '/' | absolute_url %}
+{% assign person_id = home_url | append: '#person' %}
+{% assign website_id = home_url | append: '#website' %}
+{% assign current_url = page.url | absolute_url %}
+
+{% if page.url == '/' %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Person",
+      "@id": {{ person_id | jsonify }},
+      "name": "Davide Zani",
+      "url": {{ home_url | jsonify }},
+      "jobTitle": "Physician and PhD Candidate in Biomedical Ethics",
+      "description": {{ site.description | jsonify }},
+      "knowsAbout": [
+        "Psychiatry",
+        "Psychotherapy",
+        "Biomedical Ethics",
+        "Forensic Psychiatry",
+        "Psychiatric Coercion",
+        "Medical Education"
+      ],
+      "alumniOf": {
+        "@type": "CollegeOrUniversity",
+        "name": "University of Brescia",
+        "url": "https://www.unibs.it/"
+      },
+      "affiliation": {
+        "@type": "CollegeOrUniversity",
+        "name": "University of Zurich",
+        "url": "https://www.uzh.ch/"
+      },
+      "sameAs": [
+        "https://orcid.org/0000-0002-5087-7025",
+        "https://www.researchgate.net/profile/Davide-Zani-4",
+        "https://scholar.google.com/citations?user=CU69DuoAAAAJ"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": {{ website_id | jsonify }},
+      "url": {{ home_url | jsonify }},
+      "name": "Davide Zani",
+      "description": {{ site.description | jsonify }},
+      "inLanguage": "en",
+      "publisher": {
+        "@id": {{ person_id | jsonify }}
+      }
+    },
+    {
+      "@type": "ProfilePage",
+      "@id": {{ home_url | append: '#profile' | jsonify }},
+      "url": {{ home_url | jsonify }},
+      "mainEntity": {
+        "@id": {{ person_id | jsonify }}
+      },
+      "isPartOf": {
+        "@id": {{ website_id | jsonify }}
+      }
+    }
+  ]
+}
+</script>
+
+{% elsif page.layout == 'post' %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "@id": {{ current_url | append: '#article' | jsonify }},
+  "url": {{ current_url | jsonify }},
+  "headline": {{ page.title | jsonify }},
+  "description": {{ page.description | default: site.description | jsonify }},
+  "datePublished": {{ page.date | date_to_xmlschema | jsonify }},
+  "inLanguage": "en",
+  "author": {
+    "@type": "Person",
+    "@id": {{ person_id | jsonify }},
+    "name": "Davide Zani",
+    "url": {{ home_url | jsonify }}
+  },
+  "isPartOf": {
+    "@id": {{ website_id | jsonify }}
+  },
+  "mainEntityOfPage": {{ current_url | jsonify }},
+  "keywords": {{ page.tags | jsonify }},
+  "image": {{ page.thumbnail | default: '/assets/images/social-preview.png' | absolute_url | jsonify }}
+}
+</script>
+
+{% elsif page.url == '/research/' %}
+{% assign publications = site.data.publications | sort: 'year' | reverse %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "name": "Research — Davide Zani",
+  "url": {{ current_url | jsonify }},
+  "about": {
+    "@id": {{ person_id | jsonify }}
+  },
+  "isPartOf": {
+    "@id": {{ website_id | jsonify }}
+  },
+  "mainEntity": {
+    "@type": "ItemList",
+    "name": "Selected publications",
+    "numberOfItems": {{ publications.size }},
+    "itemListElement": [
+      {% for publication in publications %}
+      {
+        "@type": "ListItem",
+        "position": {{ forloop.index }},
+        "item": {
+          {% if publication.journal contains 'Book Chapter' %}
+          "@type": "Chapter",
+          "genre": "Book chapter",
+          {% elsif publication.journal contains 'Conference Abstract' %}
+          "@type": "CreativeWork",
+          "genre": "Conference abstract",
+          {% else %}
+          "@type": "ScholarlyArticle",
+          {% endif %}
+          "name": {{ publication.title | jsonify }},
+          "description": {{ publication.description | jsonify }},
+          "datePublished": {{ publication.year | append: '' | jsonify }},
+          {% if publication.doi %}
+          "url": {{ publication.doi | prepend: 'https://doi.org/' | jsonify }},
+          "identifier": {{ publication.doi | jsonify }},
+          {% endif %}
+          "keywords": {{ publication.tags | jsonify }}
+        }
+      }{% unless forloop.last %},{% endunless %}
+      {% endfor %}
+    ]
+  }
+}
+</script>
+{% endif %}
