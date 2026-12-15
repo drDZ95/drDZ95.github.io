@@ -229,3 +229,13 @@
         else if (reducedMotion.addListener) reducedMotion.addListener(disableMotion);
       }
     })();
+// Open external links in a new tab
+document.querySelectorAll('a[href]').forEach(link => {
+  if (
+    ['http:', 'https:'].includes(link.protocol) &&
+    link.origin !== window.location.origin
+  ) {
+    link.target = '_blank';
+    link.relList.add('noopener', 'noreferrer');
+  }
+});
