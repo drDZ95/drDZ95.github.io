@@ -24,7 +24,7 @@ In my view, this suffering majesty was interpreted as unacceptable by part of th
 
 Timmy was probably already dying. Healthy and biologically fit whales do not remain trapped while repeatedly beaching themselves in the Baltic Sea. Marine experts and biologists said this openly and opposed the rescue attempt, considering it unnecessary. And yet, private individuals spent the money, and the public celebrated the effort.
 
-Even now, despite the loss of the tracking signals and the increasingly concrete possibility that Timmy has died, the catharsis is already over [*Update, 28 August 2026: Timmy’s body was recovered off the Danish coast on 14 May 2026, and her identity was subsequently confirmed through DNA analysis*]. The symbolic theatricalisation of the rescue has exhausted itself, and I suspect that those who went to the shore to watch Timmy and hoped for its salvation will not frantically monitor the tracking data to ensure that it lives a long and healthy life, because the dramatic conflict has already reached its symbolic resolution.
+Even now, despite the loss of the tracking signals and the increasingly concrete possibility that Timmy has died, the catharsis is already over. The symbolic theatricalisation of the rescue has exhausted itself, and I suspect that those who went to the shore to watch Timmy and hoped for its salvation will not frantically monitor the tracking data to ensure that it lives a long and healthy life, because the dramatic conflict has already reached its symbolic resolution. [*Update, 28 August 2026: Timmy’s body was recovered off the Danish coast on 14 May 2026, and her identity was subsequently confirmed through DNA analysis*]
 
 ## Do we need stranded whales in order to feel human?
 
