@@ -276,4 +276,32 @@ nav a[aria-current="page"]::after{transform:scaleX(1)}
   --status-dot: #c49a32;
   --status-text: #806019;
 }
+/* Directional link arrows */
+.link-arrow {
+  display:inline-block;
+  color:#9a751f;
+  font-size:.85em;
+  margin-left:.15em;
+  transition:transform .25s var(--ease);
+}
 
+@media (hover:hover) and (pointer:fine) {
+  a:hover .link-arrow {
+    transform:translateX(3px);
+  }
+
+  a:hover .link-arrow.external {
+    transform:translate(2px,-2px);
+  }
+}
+
+@media (prefers-reduced-motion:reduce) {
+  .link-arrow {
+    transition:none;
+  }
+
+  a:hover .link-arrow,
+  a:hover .link-arrow.external {
+    transform:none;
+  }
+}
