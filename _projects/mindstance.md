@@ -4,8 +4,8 @@ title: Mindstance
 description: An exploratory framework for mapping philosophical positions on the nature of consciousness and its explanation.
 category: independent
 discipline: Philosophy of Mind
-status: Concept development
-started: 2026
+status: Conceptualisation
+started: 12/2026
 period: 2026–present
 role: Project initiator
 methods: Conceptual analysis · Philosophical mapping
