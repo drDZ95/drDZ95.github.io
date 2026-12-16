@@ -230,3 +230,50 @@ nav a[aria-current="page"]::after{transform:scaleX(1)}
 @media(hover:hover) and (pointer:fine){.writing-link:hover h2 span{background-size:100% 2px;color:#805e18}.writing-link:hover img{transform:scale(1.035)}}
 @media(max-width:760px){.writings-grid{grid-template-columns:1fr;gap:40px}}
 @media(prefers-reduced-motion:reduce){.writing-link:hover img{transform:none}}
+/* Project status — shared badges */
+.project-status-badge {
+  --status-bg: #e9e8e4;
+  --status-dot: #777b80;
+  --status-text: #51555a;
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 4px 11px;
+  border-radius: 999px;
+  background: var(--status-bg);
+  color: var(--status-text);
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 1.5;
+  max-width: 100%;
+  box-sizing: border-box;
+}
+.project-status-badge::before {
+  content: "";
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--status-dot);
+  flex: none;
+}
+.project-status--conceptualisation {
+  --status-bg: #e9e8e4;
+  --status-dot: #777b80;
+  --status-text: #51555a;
+}
+.project-status--in-development {
+  --status-bg: #e3ebf4;
+  --status-dot: #527eae;
+  --status-text: #355778;
+}
+.project-status--live {
+  --status-bg: #e3eee3;
+  --status-dot: #49935b;
+  --status-text: #326841;
+}
+.project-status--completed {
+  --status-bg: #f3e8cb;
+  --status-dot: #c49a32;
+  --status-text: #806019;
+}
+
