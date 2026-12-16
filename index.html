@@ -48,9 +48,44 @@ title: Home
         <ul class="links" aria-label="Research page"><li><a href="{{ '/research/' | relative_url }}">Research &amp; selected publications →</a></li></ul>
       </div>
     </section>
+    <style>
+      #projects .home-projects-grid{grid-template-columns:repeat(var(--project-columns),minmax(0,1fr))}
+      #projects .home-project-link{display:flex;flex-direction:column;align-items:flex-start;color:var(--ink);text-decoration:none}
+      #projects .home-project-link .home-project-title,#projects .home-project-cta{background:linear-gradient(var(--accent),var(--accent)) no-repeat left bottom;background-size:0 2px;padding-bottom:3px;transition:background-size .25s var(--ease),color .22s var(--ease)}
+      #projects .home-project-cta{margin-top:auto;font-size:14px;color:#8b681d;font-weight:600}
+      #projects .home-project-link p{margin-bottom:20px}
+      #projects .home-project-link:focus-visible .home-project-title,#projects .home-project-link:focus-visible .home-project-cta,#projects .home-project-link:active .home-project-title,#projects .home-project-link:active .home-project-cta{background-size:100% 2px;color:#805e18}
+      #projects .home-project-link:focus-visible{outline:2px solid var(--accent);outline-offset:4px}
+      @media(hover:hover) and (pointer:fine){#projects .home-project-link:hover .home-project-title,#projects .home-project-link:hover .home-project-cta{background-size:100% 2px;color:#805e18}}
+      @media(max-width:760px){#projects .home-projects-grid{grid-template-columns:1fr}}
+      @media(prefers-reduced-motion:reduce){#projects .home-project-link .home-project-title,#projects .home-project-cta{transition:none}}
+    </style>
+    <section class="section" id="projects" aria-labelledby="projects-title">
+      <div class="wrap">
+        <div class="section-head"><p class="eyebrow">03 / Ideas into practice</p><h2 id="projects-title">Projects</h2></div>
+        {% assign home_projects = site.projects | where_exp: 'project', 'project.category != "current-work"' | sort: 'title' %}
+        {% assign project_columns = home_projects.size | plus: 1 | at_most: 3 %}
+        <div class="themes home-projects-grid" style="--project-columns:{{ project_columns }}">
+          <article class="theme">
+            <span class="num">01 / CURRENT WORK</span>
+            <h3>Coercion and autonomy</h3>
+            <p>Research on the justification, limitation and potential replacement of coercive psychiatric practices.</p>
+          </article>
+          {% for project in home_projects limit:2 %}
+          <a class="theme home-project-link" href="{{ project.url | relative_url | escape }}">
+            <span class="num">0{{ forloop.index | plus: 1 }}{% if project.discipline and project.discipline != empty %} / {{ project.discipline | upcase | escape }}{% endif %}</span>
+            <h3><span class="home-project-title">{{ project.title | escape }}<span aria-hidden="true" style="color:#d3a944">.</span></span></h3>
+            <p>{{ project.description | default: project.excerpt | strip_html | truncatewords: 35 | escape }}</p>
+            <span class="home-project-cta" aria-hidden="true">Explore project →</span>
+          </a>
+          {% endfor %}
+        </div>
+        <ul class="links" aria-label="Projects page"><li><a href="{{ '/projects/' | relative_url }}">View all projects →</a></li></ul>
+      </div>
+    </section>
     <section class="section" id="cv" aria-labelledby="cv-title">
       <div class="wrap">
-        <div class="section-head"><p class="eyebrow">03 / Background</p><h2 id="cv-title">Education &amp; experience</h2></div>
+        <div class="section-head"><p class="eyebrow">04 / Background</p><h2 id="cv-title">Education &amp; experience</h2></div>
         <div class="cv-timeline">
           <div class="cv-headings">
             <h3 class="left">Education</h3>
@@ -100,13 +135,13 @@ title: Home
     <section class="section" aria-label="Writings and contact">
       <div class="wrap closing">
         <div id="writing">
-          <p class="eyebrow">04 / Writings</p>
+          <p class="eyebrow">05 / Writings</p>
           <h2>Notes &amp; essays</h2>
           <ul class="links" aria-label="Writings">
             <li><a href="{{ '/writings/' | relative_url }}">Read my writings</a></li>
           </ul>
         </div>
-        <div id="contact"><p class="eyebrow">05 / Connect</p><h2>Find me online</h2>
+        <div id="contact"><p class="eyebrow">06 / Connect</p><h2>Find me online</h2>
           <ul class="links" aria-label="Profiles and contact">
             <li><a href="https://www.linkedin.com/in/dr-davide-zani/">LinkedIn</a></li>
             <li><a href="https://scholar.google.com/citations?user=CU69DuoAAAAJ&hl">Google Scholar</a></li>
