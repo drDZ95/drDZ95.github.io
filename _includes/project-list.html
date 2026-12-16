@@ -3,7 +3,7 @@
   <li class="project-card">
     <div class="project-card-top">
       <p class="eyebrow">{% if forloop.index < 10 %}0{% endif %}{{ forloop.index }}{% if project.discipline and project.discipline != empty %} / {{ project.discipline | escape }}{% endif %}</p>
-      {% if project.status and project.status != empty %}<span class="project-card-status">{{ project.status | escape }}</span>{% endif %}
+      {% if project.status and project.status != empty %}<span class="project-status-badge project-status--{{ project.status | slugify | escape }}">{{ project.status | escape }}</span>{% endif %}
     </div>
     {% if project.thumbnail and project.thumbnail != empty %}
     <div class="project-card-image"><img src="{{ project.thumbnail | relative_url | escape }}" alt="{{ project.thumbnail_alt | default: '' | escape }}" loading="lazy" decoding="async"></div>
