@@ -11,8 +11,6 @@ layout: default
   .project-page .project-facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 36px;margin:0 0 50px;padding:24px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
   .project-page .project-facts dt{font-size:12px;letter-spacing:.12em;font-weight:750;text-transform:uppercase;color:var(--muted);margin:0 0 5px}
   .project-page .project-facts dd{margin:0;overflow-wrap:anywhere}
-  .project-page .project-status{display:inline-flex;align-items:center;gap:9px}
-  .project-page .project-status::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--accent);flex:none}
   .project-page .project-resources{margin:0 0 42px}
   .project-page .project-resources .eyebrow{margin:0 0 8px}
   .project-page .project-resources .links{margin-top:0}
@@ -39,7 +37,7 @@ layout: default
     {% if page.status or page.period or page.started or page.role or page.methods or page.collaborators or page.version or page.license %}
     <dl class="project-facts">
       {% if page.status and page.status != empty %}
-      <div><dt>Status</dt><dd class="project-status">{{ page.status | escape }}</dd></div>
+      <div><dt>Status</dt><dd><span class="project-status-badge project-status--{{ page.status | slugify | escape }}">{{ page.status | escape }}</span></dd></div>
       {% endif %}
       {% if page.period and page.period != empty %}
       <div><dt>Period</dt><dd>{{ page.period | escape }}</dd></div>
