@@ -204,7 +204,28 @@ nav a[aria-current="page"]::after{transform:scaleX(1)}
 .writing-link h2{font-size:clamp(28px,3.2vw,42px);line-height:1.14;margin:0 0 12px}
 .writing-link h2 span{background:linear-gradient(var(--accent),var(--accent)) no-repeat left bottom;background-size:0 2px;padding-bottom:3px;transition:background-size .25s var(--ease),color .22s var(--ease)}
 .writing-description{color:var(--muted);margin:0 0 14px}
-.writing-read{font-size:14px;color:#8b681d;font-weight:600}
+.writing-read{
+  font-size:14px;
+  color:#8b681d;
+  font-weight:600;
+  background:linear-gradient(var(--accent),var(--accent)) no-repeat left bottom;
+  background-size:0 2px;
+  padding-bottom:3px;
+  transition:background-size .25s var(--ease),color .22s var(--ease);
+}
+
+.writing-link:focus-visible .writing-read,
+.writing-link:active .writing-read{
+  background-size:100% 2px;
+  color:#805e18;
+}
+
+@media(hover:hover) and (pointer:fine){
+  .writing-link:hover .writing-read{
+    background-size:100% 2px;
+    color:#805e18;
+  }
+}
 .writing-link:focus-visible h2 span,.writing-link:active h2 span{background-size:100% 2px;color:#805e18}
 @media(hover:hover) and (pointer:fine){.writing-link:hover h2 span{background-size:100% 2px;color:#805e18}.writing-link:hover img{transform:scale(1.035)}}
 @media(max-width:760px){.writings-grid{grid-template-columns:1fr;gap:40px}}
