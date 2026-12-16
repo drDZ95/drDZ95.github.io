@@ -1,21 +1,30 @@
+
 # Davide Zani — Personal website
 
-Personal website about my work and research in psychiatry, forensic mental health, biomedical ethics, and human rights.
+Personal academic website dedicated to psychiatry, psychotherapy, biomedical ethics, and the intersection of science, philosophy and lived experience.
 
-The site is built as a single HTML file and published with GitHub Pages.
+**[davidezani.com](https://davidezani.com/)**
 
-## Research interests
+## Contents
 
-- Psychiatric coercion and human rights
-- Suicide, autonomy, and decision-making capacity
-- Forensic psychiatry and legal responsibility
-- Precision psychiatry and justice
-- Philosophy of psychiatry
+- **About me** — Professional and academic profile.
+- **Research** — Research interests and scientific publications.
+- **Projects** — Ongoing research and independent initiatives.
+- **CV** — Education and professional experience.
+- **Writings** — Notes, essays and reflections.
 
-## Website
+## Architecture
 
-[Visit the website](https://davidezani.com/)
+Built with Jekyll and hosted on GitHub Pages.
 
-## Status
+A lightweight, static website using HTML, CSS, JavaScript, Markdown, YAML and Liquid templates, with automated publication catalogues, article pages and project collections.
 
-Work in progress.
+## Licence
+
+Original content is licensed under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/), unless otherwise indicated.
+
+[Legal & Privacy](https://davidezani.com/legal/)
+
+---
+
+*In pursuit of meaning. Results pending...*
