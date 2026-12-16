@@ -1,12 +1,87 @@
 ---
 layout: default
 ---
-<article class="wrap subpage" aria-labelledby="page-title">
-  <div class="page-intro">
-    <p class="eyebrow">Projects{% if page.status %} / {{ page.status | escape }}{% endif %}</p>
-    <h1 id="page-title">{{ page.title | escape }}</h1>
-    {% if page.description %}<p class="lead">{{ page.description | escape }}</p>{% endif %}
+<style>
+  .project-page .project-column{max-width:860px;margin:0 auto;min-width:0}
+  .project-page .project-intro{max-width:none;margin-bottom:38px}
+  .project-page .project-intro h1{font-size:clamp(40px,6vw,76px);line-height:1.04;overflow-wrap:break-word}
+  .project-page .project-intro .lead{font-size:clamp(18px,2vw,24px);line-height:1.55;margin:0}
+  .project-page .project-banner{margin:0 0 38px;height:clamp(120px,18vw,250px);overflow:hidden;background:var(--card)}
+  .project-page .project-banner img{display:block;width:100%;height:100%;object-fit:cover}
+  .project-page .project-facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 36px;margin:0 0 50px;padding:24px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+  .project-page .project-facts dt{font-size:12px;letter-spacing:.12em;font-weight:750;text-transform:uppercase;color:var(--muted);margin:0 0 5px}
+  .project-page .project-facts dd{margin:0;overflow-wrap:anywhere}
+  .project-page .project-status{display:inline-flex;align-items:center;gap:9px}
+  .project-page .project-status::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--accent);flex:none}
+  .project-page .project-resources{margin:0 0 42px}
+  .project-page .project-resources .eyebrow{margin:0 0 8px}
+  .project-page .project-resources .links{margin-top:0}
+  .project-page .article-content{max-width:none;line-height:1.85;overflow-wrap:anywhere}
+  .project-page .article-content h2{font-size:clamp(28px,3.5vw,38px);line-height:1.2;margin:44px 0 18px}
+  .project-page .article-content h2:first-child{margin-top:0}
+  .project-page .article-content h3{font-size:clamp(22px,2.6vw,28px)}
+  .project-page .project-back{justify-content:flex-end;margin-top:50px}
+  .project-page .project-back a{font-weight:600}
+  @media(max-width:600px){.project-page .project-facts{grid-template-columns:1fr;gap:18px;margin-bottom:34px}.project-page .project-intro{margin-bottom:28px}.project-page .project-banner{margin-bottom:28px}}
+</style>
+<article class="wrap subpage project-page" aria-labelledby="page-title">
+  <div class="project-column">
+    {% if page.thumbnail and page.thumbnail != empty %}
+    <div class="project-banner">
+      <img src="{{ page.thumbnail | relative_url | escape }}" alt="{{ page.thumbnail_alt | default: '' | escape }}" decoding="async">
+    </div>
+    {% endif %}
+    <div class="page-intro project-intro">
+      <p class="eyebrow">Projects{% if page.discipline and page.discipline != empty %} / {{ page.discipline | escape }}{% endif %}</p>
+      <h1 id="page-title">{{ page.title | escape }}<span style="color:#d3a944">.</span></h1>
+      {% if page.description and page.description != empty %}<p class="lead">{{ page.description | escape }}</p>{% endif %}
+    </div>
+    {% if page.status or page.period or page.started or page.role or page.methods or page.collaborators or page.version or page.license %}
+    <dl class="project-facts">
+      {% if page.status and page.status != empty %}
+      <div><dt>Status</dt><dd class="project-status">{{ page.status | escape }}</dd></div>
+      {% endif %}
+      {% if page.period and page.period != empty %}
+      <div><dt>Period</dt><dd>{{ page.period | escape }}</dd></div>
+      {% elsif page.started and page.started != empty %}
+      <div><dt>Started</dt><dd>{{ page.started | escape }}</dd></div>
+      {% endif %}
+      {% if page.role and page.role != empty %}
+      <div><dt>Role</dt><dd>{{ page.role | escape }}</dd></div>
+      {% endif %}
+      {% if page.methods and page.methods != empty %}
+      <div><dt>Approach</dt><dd>{{ page.methods | escape }}</dd></div>
+      {% endif %}
+      {% if page.version and page.version != empty %}
+      <div><dt>Version</dt><dd>{{ page.version | escape }}</dd></div>
+      {% endif %}
+      {% if page.license and page.license != empty %}
+      <div><dt>License</dt><dd>{{ page.license | escape }}</dd></div>
+      {% endif %}
+      {% if page.collaborators and page.collaborators != empty %}
+      <div><dt>Collaborators</dt><dd>{{ page.collaborators | join: ' · ' | escape }}</dd></div>
+      {% endif %}
+    </dl>
+    {% endif %}
+    {% if page.links and page.links != empty %}
+    <div class="project-resources">
+      <p class="eyebrow">Project links</p>
+      <ul class="links">
+        {% for link in page.links %}
+        {% if link.url and link.url != empty and link.label and link.label != empty %}
+        {% assign prefix = link.url | slice: 0, 8 %}
+        {% assign prefix_http = link.url | slice: 0, 7 %}
+        {% if prefix == 'https://' or prefix_http == 'http://' %}
+        <li><a href="{{ link.url | escape }}" target="_blank" rel="noopener noreferrer">{{ link.label | escape }} &rarr;</a></li>
+        {% else %}
+        <li><a href="{{ link.url | relative_url | escape }}">{{ link.label | escape }} &rarr;</a></li>
+        {% endif %}
+        {% endif %}
+        {% endfor %}
+      </ul>
+    </div>
+    {% endif %}
+    <div class="article-content">{{ content }}</div>
+    <ul class="links project-back"><li><a href="{{ '/projects/' | relative_url }}{% if page.category == 'current-work' %}#current-work{% endif %}">&larr; Back to Projects</a></li></ul>
   </div>
-  <div class="article-content">{{ content }}</div>
-  <ul class="links"><li><a href="{{ '/projects/' | relative_url }}{% if page.category == 'current-work' %}#current-work{% endif %}">Back to Projects</a></li></ul>
 </article>
