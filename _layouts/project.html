@@ -15,9 +15,21 @@ layout: default
   .project-page .project-resources .eyebrow{margin:0 0 8px}
   .project-page .project-resources .links{margin-top:0}
   .project-page .article-content{max-width:none;line-height:1.85;overflow-wrap:anywhere}
-  .project-page .article-content h2{font-family:inherit;font-size:12px;font-weight:750;letter-spacing:.17em;text-transform:uppercase;color:#8b681d;line-height:1.5;margin:44px 0 25px;}
+  .project-page .article-content h2{font-size:clamp(26px,3vw,34px);line-height:1.2;margin:36px 0 18px}
   .project-page .article-content h2:first-child{margin-top:0}
   .project-page .article-content h3{font-size:clamp(22px,2.6vw,28px)}
+  .project-page .project-interactive{margin-bottom:64px;min-width:0}
+  .project-page .project-section + .project-section{margin-top:64px}
+  .project-page .project-section .section-head{margin-bottom:26px}
+  .project-page .project-section .section-head h2{font-size:clamp(28px,3.5vw,44px);line-height:1.15;overflow-wrap:anywhere}
+  .project-page .project-section .article-content{margin-left:calc((100% + 100px)/3)}
+  .project-page .project-section .article-content > :last-child{margin-bottom:0}
+  @media(max-width:760px){
+    .project-page .project-interactive{margin-bottom:48px}
+    .project-page .project-section + .project-section{margin-top:48px}
+    .project-page .project-section .article-content{margin-left:0}
+    .project-page .project-section .section-head{margin-bottom:20px}
+  }
   .project-page .project-back{justify-content:flex-end;margin-top:50px}
   .project-page .project-back a{font-weight:600}
   @media(max-width:600px){.project-page .project-facts{grid-template-columns:1fr;gap:18px;margin-bottom:34px}.project-page .project-intro{margin-bottom:28px}.project-page .project-banner{margin-bottom:28px}}
@@ -79,7 +91,28 @@ layout: default
       </ul>
     </div>
     {% endif %}
-    <div class="article-content">{{ content }}</div>
+    {% assign project_body = content | strip %}
+    {% if project_body != empty %}
+    <div class="article-content{% if page.sections %} project-interactive{% endif %}">{{ content }}</div>
+    {% endif %}
+    {% assign section_keys = 'concept,methods,outputs' | split: ',' %}
+    {% assign section_labels = 'Concept,Methods,Outputs' | split: ',' %}
+    {% for key in section_keys %}
+      {% assign project_section = page.sections[key] %}
+      {% assign section_body = project_section.body | default: '' | strip %}
+      {% if section_body != empty %}
+      {% assign section_label = section_labels[forloop.index0] %}
+      <section class="project-section" aria-labelledby="project-{{ key }}-title">
+        <div class="section-head">
+          <p class="eyebrow">0{{ forloop.index }} / {{ section_label }}</p>
+          <h2 id="project-{{ key }}-title">{{ project_section.title | default: section_label | escape }}</h2>
+        </div>
+        <div class="article-content">
+          {{ section_body | markdownify }}
+        </div>
+      </section>
+      {% endif %}
+    {% endfor %}
     <ul class="links project-back"><li><a href="{{ '/projects/' | relative_url }}{% if page.category == 'current-work' %}#current-work{% endif %}">&larr; Back to Projects</a></li></ul>
   </div>
 </article>
