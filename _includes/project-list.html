@@ -1,9 +1,48 @@
-<ul class="entry-list">
+<ul class="project-cards">
   {% for project in include.projects %}
-  <li>
-    {% if project.status %}<p class="entry-meta">{{ project.status | escape }}</p>{% endif %}
-    <h3><a class="institution-link" href="{{ project.url | relative_url }}">{{ project.title | escape }}</a></h3>
-    <p>{{ project.description | default: project.excerpt | strip_html | truncatewords: 45 | escape }}</p>
+  <li class="project-card">
+    <div class="project-card-top">
+      <p class="eyebrow">{% if forloop.index < 10 %}0{% endif %}{{ forloop.index }}{% if project.discipline and project.discipline != empty %} / {{ project.discipline | escape }}{% endif %}</p>
+      {% if project.status and project.status != empty %}<span class="project-card-status">{{ project.status | escape }}</span>{% endif %}
+    </div>
+    {% if project.thumbnail and project.thumbnail != empty %}
+    <div class="project-card-image"><img src="{{ project.thumbnail | relative_url | escape }}" alt="{{ project.thumbnail_alt | default: '' | escape }}" loading="lazy" decoding="async"></div>
+    {% endif %}
+    <h3 class="project-card-title"><a class="institution-link" href="{{ project.url | relative_url | escape }}">{{ project.title | escape }}<span aria-hidden="true">.</span></a></h3>
+    <p class="project-card-description">{{ project.description | default: project.excerpt | strip_html | truncatewords: 45 | escape }}</p>
+    {% assign card_fields = 'role,started,methods,status' | split: ',' %}
+    {% assign card_labels = 'Role,Started,Approach,Status' | split: ',' %}
+    {% capture facts %}
+      {% for field in card_fields %}
+        {% assign value = project[field] %}
+        {% assign field_label = card_labels[forloop.index0] %}
+        {% if field == 'started' %}
+          {% unless value and value != empty %}
+            {% assign value = project.period %}
+            {% assign field_label = 'Period' %}
+          {% endunless %}
+        {% endif %}
+        {% if value and value != empty %}
+        <div><dt>{{ field_label }}</dt><dd>{{ value | escape }}</dd></div>
+        {% endif %}
+      {% endfor %}
+    {% endcapture %}
+    {% assign facts = facts | strip %}
+    {% if facts != empty %}<dl class="project-card-facts">{{ facts }}</dl>{% endif %}
+    <ul class="links project-card-links">
+      <li><a href="{{ project.url | relative_url | escape }}">Explore project &rarr;</a></li>
+      {% for link in project.links %}
+      {% if link.url and link.url != empty and link.label and link.label != empty %}
+      {% assign prefix = link.url | slice: 0, 8 %}
+      {% assign prefix_http = link.url | slice: 0, 7 %}
+      {% if prefix == 'https://' or prefix_http == 'http://' %}
+      <li><a href="{{ link.url | escape }}" target="_blank" rel="noopener noreferrer">{{ link.label | escape }} &rarr;</a></li>
+      {% else %}
+      <li><a href="{{ link.url | relative_url | escape }}">{{ link.label | escape }} &rarr;</a></li>
+      {% endif %}
+      {% endif %}
+      {% endfor %}
+    </ul>
   </li>
   {% endfor %}
 </ul>
