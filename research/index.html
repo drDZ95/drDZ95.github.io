@@ -76,9 +76,9 @@ nav_section: research
     <p class="eyebrow">Areas of inquiry & scientific output</p>
     <h1 id="page-title">Research<span style="color:#d3a944">.</span></h1>
     <ul class="links research-profiles" aria-label="Research profiles">
-      <li><a href="https://scholar.google.com/citations?user=CU69DuoAAAAJ" target="_blank" rel="noopener noreferrer">Google Scholar</a></li>
-      <li><a href="https://orcid.org/0000-0002-5087-7025" target="_blank" rel="noopener noreferrer">ORCID</a></li>
-      <li><a href="https://www.researchgate.net/profile/Davide-Zani-4" target="_blank" rel="noopener noreferrer">ResearchGate</a></li>
+      <li><a href="https://scholar.google.com/citations?user=CU69DuoAAAAJ" target="_blank" rel="noopener noreferrer">Google Scholar <span class="link-arrow external" aria-hidden="true">↗</span></a></li>
+      <li><a href="https://orcid.org/0000-0002-5087-7025" target="_blank" rel="noopener noreferrer">ORCID <span class="link-arrow external" aria-hidden="true">↗</span></a></li>
+      <li><a href="https://www.researchgate.net/profile/Davide-Zani-4" target="_blank" rel="noopener noreferrer">ResearchGate <span class="link-arrow external" aria-hidden="true">↗</span></a></li>
     </ul>
   </div>
   <div style="height: 30px;"></div>
@@ -123,7 +123,7 @@ nav_section: research
           <p class="entry-meta">{{ publication.year }}{% if publication.journal %} · {{ publication.journal | escape }}{% endif %}</p>
           <h3>{% if publication.doi %}<a class="institution-link" href="https://doi.org/{{ publication.doi | escape }}" target="_blank" rel="noopener noreferrer">{{ publication.title | escape }}</a>{% else %}{{ publication.title | escape }}{% endif %}</h3>
           <p class="publication-description">{{ publication.description | escape }}</p>
-          {% if publication.doi %}<p class="publication-doi"><a class="institution-link" href="https://doi.org/{{ publication.doi | escape }}" target="_blank" rel="noopener noreferrer">DOI: {{ publication.doi | escape }}</a></p>{% endif %}
+          {% if publication.doi %}<p class="publication-doi"><a class="institution-link" href="https://doi.org/{{ publication.doi | escape }}" target="_blank" rel="noopener noreferrer">DOI: {{ publication.doi | escape }} <span class="link-arrow external" aria-hidden="true">↗</span></a></p>{% endif %}
           <div class="publication-tags" aria-label="Publication topics">
             {% for tag in publication.tags %}<button type="button" class="tag-btn" disabled>{{ tag | escape }}</button>{% endfor %}
           </div>
