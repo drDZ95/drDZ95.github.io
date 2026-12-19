@@ -45,7 +45,7 @@ title: Home
             <p>How psychiatric categories shape clinical reality, moral responsibility, and the ways suffering is recognised or dismissed.</p>
           </article>
         </div>
-        <ul class="links" aria-label="Research page"><li><a href="{{ '/research/' | relative_url }}">Research &amp; selected publications <span class="link-arrow" aria-hidden="true">→</span>
+        <ul class="links" aria-label="Research page"><li><a href="{{ '/research/' | relative_url }}">Research &amp; selected publications <span class="link-arrow" aria-hidden="true">→</span></a></li></ul>
       </div>
     </section>
     <style>
@@ -76,11 +76,11 @@ title: Home
             <span class="num">0{{ forloop.index | plus: 1 }}{% if project.discipline and project.discipline != empty %} / {{ project.discipline | upcase | escape }}{% endif %}</span>
             <h3><span class="home-project-title">{{ project.title | escape }}<span aria-hidden="true" style="color:#d3a944">.</span></span></h3>
             <p>{{ project.description | default: project.excerpt | strip_html | truncatewords: 35 | escape }}</p>
-            <span class="home-project-cta" aria-hidden="true">Explore project <span class="link-arrow" aria-hidden="true">→</span>
+            <span class="home-project-cta" aria-hidden="true">Explore project <span class="link-arrow" aria-hidden="true">→</span></span>
           </a>
           {% endfor %}
         </div>
-        <ul class="links" aria-label="Projects page"><li><a href="{{ '/projects/' | relative_url }}">View all projects <span class="link-arrow" aria-hidden="true">→</span>
+        <ul class="links" aria-label="Projects page"><li><a href="{{ '/projects/' | relative_url }}">View all projects <span class="link-arrow" aria-hidden="true">→</span></a></li></ul>
       </div>
     </section>
     <section class="section" id="cv" aria-labelledby="cv-title">
