@@ -305,3 +305,14 @@ nav a[aria-current="page"]::after{transform:scaleX(1)}
     transform:none;
   }
 }
+.link-arrow.backward {
+  margin-left: 0;
+  margin-right: .15em;
+}
+
+@media (hover:hover) and (pointer:fine)
+and (prefers-reduced-motion:no-preference) {
+  a:hover .link-arrow.backward {
+    transform: translateX(-3px);
+  }
+}
