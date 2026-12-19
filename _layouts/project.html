@@ -113,6 +113,6 @@ layout: default
       </section>
       {% endif %}
     {% endfor %}
-    <ul class="links project-back"><li><a href="{{ '/projects/' | relative_url }}{% if page.category == 'current-work' %}#current-work{% endif %}">&larr; Back to Projects</a></li></ul>
+    <ul class="links project-back"><li><a href="{{ '/projects/' | relative_url }}{% if page.category == 'current-work' %}#current-work{% endif %}"><span class="link-arrow backward" aria-hidden="true">←</span> Back to Projects</a></li></ul>
   </div>
 </article>
