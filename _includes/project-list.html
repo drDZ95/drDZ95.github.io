@@ -30,7 +30,7 @@
     {% assign facts = facts | strip %}
     {% if facts != empty %}<dl class="project-card-facts">{{ facts }}</dl>{% endif %}
     <ul class="links project-card-links">
-      <li><a href="{{ project.url | relative_url | escape }}">Explore project &rarr;</a></li>
+      <li><a href="{{ project.url | relative_url | escape }}">Explore project <span class="link-arrow" aria-hidden="true">→</span></a></li>
       {% for link in project.links %}
       {% if link.url and link.url != empty and link.label and link.label != empty %}
       {% assign prefix = link.url | slice: 0, 8 %}
