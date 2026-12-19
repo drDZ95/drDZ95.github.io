@@ -29,7 +29,7 @@ nav_section: writings
         </p>
         <h2><span>{{ post.title | escape }}</span></h2>
         <p class="writing-description">{{ post.description | default: post.excerpt | strip_html | truncatewords: 45 | escape }}</p>
-        <span class="writing-read" aria-hidden="true">Read article →</span>
+        <span class="writing-read" aria-hidden="true">Read article <span class="link-arrow" aria-hidden="true">→</span></span>
       </a>
     </li>
     {% endfor %}
