@@ -65,6 +65,16 @@ layout: default
       {% if page.version and page.version != empty %}
       <div><dt>Version</dt><dd>{{ page.version | escape }}</dd></div>
       {% endif %}
+      {% if page.documentation and page.sections.methods.body %}
+      <div>
+        <dt>Documentation</dt>
+        <dd>
+          <a href="#project-methods" class="project-documentation-link">
+            Scroll down <span class="link-arrow down" aria-hidden="true">↓</span>
+          </a>
+        </dd>
+      </div>
+      {% endif %}
       {% if page.license and page.license != empty %}
       <div><dt>License</dt><dd>{{ page.license | escape }}</dd></div>
       {% endif %}
