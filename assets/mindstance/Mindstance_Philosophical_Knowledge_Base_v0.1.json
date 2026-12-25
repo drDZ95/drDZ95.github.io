@@ -1,0 +1,3720 @@
+{
+  "project": "Mindstance",
+  "version": "0.1",
+  "language": "en",
+  "status": "editorial_draft_for_philosophical_review",
+  "inference_database_version": "0.1",
+  "purpose": "Educational content to enrich the outcome report independently of inference. No field here changes scores, adaptive routing, diagnostic gates or assignment status.",
+  "methodology": {
+    "taxonomy_acknowledgements": [
+      "ATLAS",
+      "KUHN2024"
+    ],
+    "academic_reference_policy": "SEP entries are further-reading anchors, supplemented with selected primary literature. Definitions, reasons, objections and prompts are original editorial syntheses, not quotations or literal reconstructions of source authors. Source links indicate relevant discussions; they do not establish that every source endorses the exact operational standpoint.",
+    "philosopher_roles": {
+      "representative": "Explicit defender or major exponent of this family, not necessarily every operational proposition.",
+      "historical_related": "Historical precursor, former advocate, or comparison; may diverge from the current operational definition.",
+      "related": "Relevant thinker associated with the debate; not necessarily a defender.",
+      "critic": "Critic of a claim or its formulation.",
+      "interlocutor": "Relevant contrasting or probing account."
+    },
+    "model_predictions": "Lists reference signed cells in the inference database. These are Mindstance operational scoring commitments, not exhaustive or universally necessary philosophical conditions. Indicative disagreement is not a logical contradiction, and even constitutive cells depend on the operational interpretation.",
+    "relationships": "Editorial pathways, not a formal compatibility graph. Conditional overlap does not imply automatic consistency or entailment; contrast identifies a point of difference without assuming global mutual exclusion.",
+    "challenge_policy": "Present reasons for and objections against the actual attributed position with equal attention. A counterargument title is not a demonstrated refutation. Thought experiments are educational illustrations, not verification items or empirical proofs.",
+    "review_limits": "Coverage of all 29 operational standpoints is complete, but scholarly and editorial review is pending. Exploratory labels are not promoted to specific results. A source can be relevant without directly substantiating the exact operational label. Some article links may be paywalled; linked SEP entries provide freely accessible context."
+  },
+  "standpoint_count": 29,
+  "thought_experiment_count": 23,
+  "source_count": 33,
+  "standpoints": {
+    "O01": {
+      "id": "O01",
+      "name": "Reductive Physicalism",
+      "axis": "Ontology",
+      "family": "Physicalism",
+      "definition": "Mental states and properties are wholly physical and can, in principle, be identified with or reduced to physical states and properties.",
+      "scope_note": "Ontological reduction does not require abandoning psychological vocabulary or explaining every phenomenon today. Identity theory is one possible reductive strategy.",
+      "operational_scope": "All mental reality is physical and mental states are reducible in the ontological sense used by S01.1.",
+      "core_propositions": [
+        "Mental reality requires no independent nonphysical foundation.",
+        "Mental properties are reducible to their physical basis."
+      ],
+      "assignment_gate": "Q01 and S01.1 agree",
+      "specific_assignment": "conditional_on_gate",
+      "model_predictions": {
+        "constitutive_agreement": [
+          "Q01",
+          "S01.1"
+        ],
+        "constitutive_disagreement": [
+          "Q02",
+          "Q03",
+          "Q04",
+          "S04.1",
+          "S05.1",
+          "S09.3"
+        ],
+        "indicative_agreement": [
+          "S08.1",
+          "S08.2",
+          "S09.2",
+          "V01.2"
+        ],
+        "indicative_disagreement": [
+          "S03.1",
+          "S05.2",
+          "S07.1",
+          "S07.2",
+          "V01.1",
+          "V04.1"
+        ]
+      },
+      "philosophers": [
+        {
+          "name": "J. J. C. Smart",
+          "role": "representative",
+          "connection": "Classical mind–brain identity theorist.",
+          "source_ids": [
+            "SEP_IDT"
+          ]
+        },
+        {
+          "name": "David Papineau",
+          "role": "related",
+          "connection": "Physicalist arguments concerning consciousness and causation; his account is not identical to classical type identity.",
+          "source_ids": [
+            "SEP_PHY",
+            "SEP_MCA"
+          ]
+        }
+      ],
+      "supporting_arguments": [
+        {
+          "title": "Ontological economy",
+          "text": "If the relevant mental and physical processes are identical or reducible, no second fundamental inventory is needed.",
+          "source_ids": [
+            "SEP_PHY",
+            "SEP_IDT"
+          ]
+        },
+        {
+          "title": "Causal integration",
+          "text": "A reductive account can explain mental efficacy without introducing competing sufficient causes.",
+          "source_ids": [
+            "SEP_MCA"
+          ]
+        }
+      ],
+      "counterarguments": [
+        {
+          "title": "Multiple realization",
+          "text": "If the same mental capacity can occur in very different physical systems, how general can a reduction to one physical kind be?",
+          "source_ids": [
+            "SEP_MUL"
+          ]
+        },
+        {
+          "title": "Phenomenal explanation",
+          "text": "Why should knowing a physical mechanism suffice to understand what it is like to undergo a conscious state?",
+          "source_ids": [
+            "SEP_KNO",
+            "SEP_CON"
+          ]
+        }
+      ],
+      "thought_experiment_ids": [
+        "T_MARY",
+        "T_SILICON"
+      ],
+      "open_problem": "What kind of reduction would explain both the causal role and qualitative character of a mental state?",
+      "related_theories": [
+        {
+          "standpoint_id": "E01",
+          "relationship": "related",
+          "note": "Identity is one reductive strategy."
+        },
+        {
+          "standpoint_id": "O02",
+          "relationship": "contrast",
+          "note": "Differs over the reducibility of mental properties."
+        },
+        {
+          "standpoint_id": "E04",
+          "relationship": "conditional_overlap",
+          "note": "Reductive functionalism is possible."
+        }
+      ],
+      "source_ids": [
+        "SEP_PHY",
+        "SEP_IDT",
+        "SEP_MCA",
+        "SEP_MUL",
+        "SEP_KNO",
+        "SEP_CON",
+        "SEP_FUN"
+      ],
+      "editorial_status": "draft_for_expert_review"
+    },
+    "O02": {
+      "id": "O02",
+      "name": "Non-Reductive Physicalism",
+      "axis": "Ontology",
+      "family": "Physicalism",
+      "definition": "Mental phenomena depend wholly on physical reality, while at least some mental kinds or properties are not reducible to physical kinds or properties.",
+      "scope_note": "Distinguish ontological non-reduction from the weaker claim that psychological explanations are useful. The instrument uses a particular operational distinction; non-reductive physicalism has several formulations.",
+      "operational_scope": "Mental reality is physically constituted but is not fully reducible in the ontological sense used by S01.1.",
+      "core_propositions": [
+        "No independently existing nonphysical substance is needed.",
+        "Mental properties or kinds need not be reducible to physical kinds."
+      ],
+      "assignment_gate": "Q01 agree and S01.1 disagree; resolve interpretation of reduction",
+      "specific_assignment": "conditional_on_gate",
+      "model_predictions": {
+        "constitutive_agreement": [
+          "Q01"
+        ],
+        "constitutive_disagreement": [
+          "Q02",
+          "Q03",
+          "Q04",
+          "S01.1",
+          "S04.1",
+          "S05.1",
+          "S09.3"
+        ],
+        "indicative_agreement": [
+          "S01.2",
+          "S09.2",
+          "V01.2"
+        ],
+        "indicative_disagreement": [
+          "S03.1",
+          "S05.2",
+          "S07.1",
+          "S07.2",
+          "S08.2",
+          "V01.1",
+          "V04.1"
+        ]
+      },
+      "philosophers": [
+        {
+          "name": "Donald Davidson",
+          "role": "related",
+          "connection": "Anomalous monism combines token identity with resistance to strict psychophysical laws.",
+          "source_ids": [
+            "SEP_MCA",
+            "SEP_EME"
+          ]
+        },
+        {
+          "name": "Jerry Fodor",
+          "role": "related",
+          "connection": "Multiple realization and the autonomy of special sciences motivate resistance to type reduction.",
+          "source_ids": [
+            "SEP_MUL",
+            "SEP_EME"
+          ]
+        }
+      ],
+      "supporting_arguments": [
+        {
+          "title": "Explanatory generality",
+          "text": "Shared psychological patterns can be explanatory across different physical implementations.",
+          "source_ids": [
+            "SEP_MUL"
+          ]
+        },
+        {
+          "title": "Physical dependence with autonomy",
+          "text": "A mental description can add information at a higher level without positing a separate substance.",
+          "source_ids": [
+            "SEP_EME",
+            "SEP_PHY"
+          ]
+        }
+      ],
+      "counterarguments": [
+        {
+          "title": "Causal exclusion",
+          "text": "If a physical cause is already sufficient, what makes an irreducible mental property causally relevant?",
+          "source_ids": [
+            "SEP_MCA"
+          ]
+        },
+        {
+          "title": "Metaphysical boundary",
+          "text": "Does irreducibility amount to a genuinely different property, or only a distinction between useful descriptions?",
+          "source_ids": [
+            "SEP_PHY"
+          ]
+        }
+      ],
+      "thought_experiment_ids": [
+        "T_ACTION",
+        "T_SILICON"
+      ],
+      "open_problem": "How can mental properties remain non-reducible without becoming causally redundant?",
+      "related_theories": [
+        {
+          "standpoint_id": "O01",
+          "relationship": "contrast",
+          "note": "Differs over reduction."
+        },
+        {
+          "standpoint_id": "E02",
+          "relationship": "conditional_overlap",
+          "note": "Weak emergence can support an account of higher-level autonomy."
+        },
+        {
+          "standpoint_id": "O10",
+          "relationship": "contrast",
+          "note": "Non-reductive physicalism does not by itself posit nonphysical properties."
+        }
+      ],
+      "source_ids": [
+        "SEP_PHY",
+        "SEP_EME",
+        "SEP_MCA",
+        "SEP_MUL",
+        "SEP_DUA",
+        "SEP_FUN"
+      ],
+      "editorial_status": "draft_for_expert_review"
+    },
+    "O03": {
+      "id": "O03",
+      "name": "Eliminative Materialism",
+      "axis": "Ontology",
+      "family": "Physicalism",
+      "definition": "At least some categories in everyday psychology may be so mistaken that mature science will replace rather than reduce them.",
+      "scope_note": "This is not necessarily denial of all experience, behaviour or cognition. The target could be propositional attitudes, or other particular mental categories; the Mindstance gate also requires a physicalist setting.",
+      "operational_scope": "At least some ordinary mental kinds fail to refer to actual entities or states; physicalist ontology.",
+      "core_propositions": [
+        "Ordinary psychological categories are open to radical theoretical correction.",
+        "At least some proposed mental kinds fail to correspond to real kinds."
+      ],
+      "assignment_gate": "Q01 agree and S02.2 agree; S02.1 may clarify",
+      "specific_assignment": "conditional_on_gate",
+      "model_predictions": {
+        "constitutive_agreement": [
+          "Q01",
+          "S02.2"
+        ],
+        "constitutive_disagreement": [
+          "Q02",
+          "Q03",
+          "Q04",
+          "S04.1",
+          "S05.1",
+          "S09.3"
+        ],
+        "indicative_agreement": [
+          "S02.1",
+          "V01.2"
+        ],
+        "indicative_disagreement": [
+          "S03.1",
+          "S05.2",
+          "S07.1",
+          "S07.2",
+          "V01.1",
+          "V04.1"
+        ]
+      },
+      "philosophers": [
+        {
+          "name": "Paul Churchland",
+          "role": "representative",
+          "connection": "Argues that parts of common-sense psychology may be replaced by neuroscience.",
+          "source_ids": [
+            "SEP_ELI"
+          ]
+        },
+        {
+          "name": "Patricia Churchland",
+          "role": "representative",
+          "connection": "Develops neurophilosophical approaches to the revision of mental concepts.",
+          "source_ids": [
+            "SEP_ELI"
+          ]
+        }
+      ],
+      "supporting_arguments": [
+        {
+          "title": "Conceptual revision",
+          "text": "A successful scientific framework may reveal that a familiar category groups together processes without a shared explanatory kind.",
+          "source_ids": [
+            "SEP_ELI"
+          ]
+        },
+        {
+          "title": "Research opportunity",
+          "text": "Dropping a poorly specified category may allow models that make more discriminating predictions.",
+          "source_ids": [
+            "SEP_ELI"
+          ]
+        }
+      ],
+      "counterarguments": [
+        {
+          "title": "Self-reference",
+          "text": "Can the thesis that beliefs do not exist be asserted as a belief, or is the apparent objection dependent on the very theory under dispute?",
+          "source_ids": [
+            "SEP_ELI"
+          ]
+        },
+        {
+          "title": "Predictive usefulness",
+          "text": "If everyday psychological categories work well in many contexts, what would justify elimination rather than refinement?",
+          "source_ids": [
+            "SEP_ELI"
+          ]
+        }
+      ],
+      "thought_experiment_ids": [
+        "T_REPLACE"
+      ],
+      "open_problem": "Which mental categories, if any, should be abandoned rather than reinterpreted?",
+      "related_theories": [
+        {
+          "standpoint_id": "O01",
+          "relationship": "related",
+          "note": "Reduction preserves a kind where elimination rejects it."
+        },
+        {
+          "standpoint_id": "C04",
+          "relationship": "conditional_overlap",
+          "note": "Eliminating certain mental categories can overlap with illusionism, but neither entails the other."
+        }
+      ],
+      "source_ids": [
+        "SEP_ELI",
+        "SEP_PHY"
+      ],
+      "editorial_status": "draft_for_expert_review"
+    },
+    "O04": {
+      "id": "O04",
+      "name": "Subjective Idealism",
+      "axis": "Ontology",
+      "family": "Idealism",
+      "definition": "The reality of ordinary physical objects is dependent on perception or minds, rather than on mind-independent material substance.",
+      "scope_note": "The label is used in a broadly Berkeleyan sense. This does not mean that only one individual mind exists, or that an individual invents reality at will.",
+      "operational_scope": "Operational Berkeleyan orientation: physical objects are ideas or perceptions dependent on minds; not necessarily a single personal mind.",
+      "core_propositions": [
+        "Physical objects are grounded in mind or perceptual contents.",
+        "Material substance independent of mind is not fundamental."
+      ],
+      "assignment_gate": "Q02 and S03.1 agree; distinguish perception dependence from solipsism",
+      "specific_assignment": "conditional_on_gate",
+      "model_predictions": {
+        "constitutive_agreement": [
+          "Q02",
+          "S03.1"
+        ],
+        "constitutive_disagreement": [
+          "Q01",
+          "Q03",
+          "Q04",
+          "S04.1"
+        ],
+        "indicative_agreement": [],
+        "indicative_disagreement": [
+          "S07.1",
+          "S07.2"
+        ]
+      },
+      "philosophers": [
+        {
+          "name": "George Berkeley",
+          "role": "representative",
+          "connection": "Historically central immaterialist; posits finite minds and God rather than an isolated subject.",
+          "source_ids": [
+            "SEP_BER",
+            "SEP_IDE"
+          ]
+        },
+        {
+          "name": "David Hume",
+          "role": "interlocutor",
+          "connection": "Explores limitations of inferring an external world from perceptions; his wider skeptical project is distinct.",
+          "source_ids": [
+            "SEP_IDE"
+          ]
+        }
+      ],
+      "supporting_arguments": [
+        {
+          "title": "Epistemic starting point",
+          "text": "Perception supplies our immediate evidence about the world; the idealist asks whether an additional material substrate is necessary.",
+          "source_ids": [
+            "SEP_BER"
+          ]
+        },
+        {
+          "title": "Coherent order of perception",
+          "text": "An idealist can seek to account for object persistence through stable patterns and a mind-grounded order.",
+          "source_ids": [
+            "SEP_BER",
+            "SEP_IDE"
+          ]
+        }
+      ],
+      "counterarguments": [
+        {
+          "title": "Public reality",
+          "text": "What secures a common world for several observers, including cases in which they disagree?",
+          "source_ids": [
+            "SEP_BER"
+          ]
+        },
+        {
+          "title": "Independence from observation",
+          "text": "How does a mind-dependent ontology explain apparently determinate events that no finite subject perceives?",
+          "source_ids": [
+            "SEP_BER"
+          ]
+        }
+      ],
+      "thought_experiment_ids": [
+        "T_ROOM_EMPTY"
+      ],
+      "open_problem": "Can observer-independent regularities be fully explained without observer-independent material substance?",
+      "related_theories": [
+        {
+          "standpoint_id": "O05",
+          "relationship": "contrast",
+          "note": "Mind dependence need not amount to dependence on any finite individual subject."
+        },
+        {
+          "standpoint_id": "O06",
+          "relationship": "contrast",
+          "note": "Neutral monism does not make mind fundamental in this way."
+        }
+      ],
+      "source_ids": [
+        "SEP_IDE",
+        "SEP_BER"
+      ],
+      "editorial_status": "draft_for_expert_review"
+    },
+    "O05": {
+      "id": "O05",
+      "name": "Objective Idealism",
+      "axis": "Ontology",
+      "family": "Idealism",
+      "definition": "Reality has a fundamentally mental or ideal character that does not depend on the contingent experiences of finite individuals.",
+      "scope_note": "A broad operational category, not a precise attribution of Hegelian absolute idealism or any specific contemporary view. Some subjective idealisms also posit a mental ground independent of finite human observers.",
+      "operational_scope": "Operational impersonal/objective idealist orientation: mental ground is not dependent on individual experiences. Existing item is suggestive but not distinctive from every subjective variant.",
+      "core_propositions": [
+        "Reality is ultimately ideal or mental.",
+        "Its ground is not exhausted by finite individual perceptions."
+      ],
+      "assignment_gate": "Q02 and S03.2 agree; provisional affinity only until stronger discriminating item",
+      "specific_assignment": "exploratory_only",
+      "model_predictions": {
+        "constitutive_agreement": [
+          "Q02"
+        ],
+        "constitutive_disagreement": [
+          "Q01",
+          "Q03",
+          "Q04",
+          "S04.1"
+        ],
+        "indicative_agreement": [
+          "S03.2"
+        ],
+        "indicative_disagreement": [
+          "S07.1",
+          "S07.2"
+        ]
+      },
+      "philosophers": [
+        {
+          "name": "G. W. F. Hegel",
+          "role": "historical_related",
+          "connection": "Absolute idealism is an important but interpretively contested historical comparison; it is not simply a cosmic individual mind.",
+          "source_ids": [
+            "SEP_HEG",
+            "SEP_IDE"
+          ]
+        },
+        {
+          "name": "F. W. J. Schelling",
+          "role": "historical_related",
+          "connection": "German idealist debates about nature and mind provide a related route to objective idealism.",
+          "source_ids": [
+            "SEP_IDE"
+          ]
+        }
+      ],
+      "supporting_arguments": [
+        {
+          "title": "Beyond individual subjectivity",
+          "text": "A common ideal ground could account for a shared world without making its existence depend on any one observer.",
+          "source_ids": [
+            "SEP_IDE"
+          ]
+        },
+        {
+          "title": "Unity of mind and world",
+          "text": "A theory with one ideal foundation promises to explain why cognition and reality are intelligibly related.",
+          "source_ids": [
+            "SEP_IDE",
+            "SEP_HEG"
+          ]
+        }
+      ],
+      "counterarguments": [
+        {
+          "title": "Meaning of the ideal",
+          "text": "Does the proposed ground have experience, rational structure, or another feature? The answers define different doctrines.",
+          "source_ids": [
+            "SEP_IDE"
+          ]
+        },
+        {
+          "title": "Explanatory specificity",
+          "text": "What changes in the account of physical regularities when reality is described as ideal rather than neutral or physical?",
+          "source_ids": [
+            "SEP_IDE",
+            "SEP_NEU"
+          ]
+        }
+      ],
+      "thought_experiment_ids": [
+        "T_ROOM_EMPTY"
+      ],
+      "open_problem": "What makes the objective ideal ground explanatory rather than simply a different metaphysical name?",
+      "related_theories": [
+        {
+          "standpoint_id": "O04",
+          "relationship": "contrast",
+          "note": "Finite-mind dependence versus a wider ideal ground; historical variants overlap."
+        },
+        {
+          "standpoint_id": "O13",
+          "relationship": "conditional_overlap",
+          "note": "An idealist cosmopsychism is possible but not required."
+        }
+      ],
+      "source_ids": [
+        "SEP_IDE",
+        "SEP_HEG",
+        "SEP_NEU",
+        "SEP_BER"
+      ],
+      "editorial_status": "draft_for_expert_review"
+    },
+    "O06": {
+      "id": "O06",
+      "name": "Neutral Monism",
+      "axis": "Ontology",
+      "family": "Alternative Monism",
+      "definition": "Mental and physical phenomena arise from a single fundamental reality that is intrinsically neither mental nor physical.",
+      "scope_note": "Mindstance uses the neither-mental-nor-physical interpretation. Broader neutral-monist proposals differ in their account of neutrality and organization.",
+      "operational_scope": "Mind and matter are grounded in one intrinsically neutral kind of reality.",
+      "core_propositions": [
+        "One fundamental kind underlies mental and physical phenomena.",
+        "This basic kind does not itself have a specifically mental or physical nature."
+      ],
+      "assignment_gate": "Q03 or S04.1 agree; no unresolved ontological conflict",
+      "specific_assignment": "conditional_on_gate",
+      "model_predictions": {
+        "constitutive_agreement": [
+          "Q03",
+          "S04.1"
+        ],
+        "constitutive_disagreement": [
+          "Q01",
+          "Q02",
+          "Q04"
+        ],
+        "indicative_agreement": [
+          "S04.2"
+        ],
+        "indicative_disagreement": [
+          "S03.1",
+          "S05.1",
+          "S07.1",
+          "S07.2"
+        ]
+      },
+      "philosophers": [
+        {
+          "name": "William James",
+          "role": "historical_related",
+          "connection": "Radical empiricism provides a historical model of neutral elements grouped in different ways.",
+          "source_ids": [
+            "SEP_NEU"
+          ]
+        },
+        {
+          "name": "Bertrand Russell",
+          "role": "historical_related",
+          "connection": "Developed versions of neutral monism; not every Russellian-monist interpretation is neutral monism.",
+          "source_ids": [
+            "SEP_NEU",
+            "SEP_RUS"
+          ]
+        }
+      ],
+      "supporting_arguments": [
+        {
+          "title": "Common ground",
+          "text": "A single neutral basis may unify apparently different domains without reducing one domain to the other.",
+          "source_ids": [
+            "SEP_NEU"
+          ]
+        },
+        {
+          "title": "Relational differentiation",
+          "text": "Different organizations of basic elements could explain why some complexes are described mentally and others physically.",
+          "source_ids": [
+            "SEP_NEU"
+          ]
+        }
+      ],
+      "counterarguments": [
+        {
+          "title": "Nature of neutrality",
+          "text": "How can a fundamental kind be characterized positively rather than by denying two familiar descriptions?",
+          "source_ids": [
+            "SEP_NEU"
+          ]
+        },
+        {
+          "title": "Derivation of consciousness",
+          "text": "What explains the appearance of subjective experience in one organization of neutral elements but not in another?",
+          "source_ids": [
+            "SEP_NEU",
+            "SEP_CON"
+          ]
+        }
+      ],
+      "thought_experiment_ids": [
+        "T_TWO_VIEWS",
+        "T_PROTO"
+      ],
+      "open_problem": "What properties or relations of neutral elements are sufficient for consciousness?",
+      "related_theories": [
+        {
+          "standpoint_id": "O07",
+          "relationship": "related",
+          "note": "Both seek one basis but differ in how aspects are understood."
+        },
+        {
+          "standpoint_id": "O08",
+          "relationship": "conditional_overlap",
+          "note": "A Russellian account can be neutral, but need not be."
+        }
+      ],
+      "source_ids": [
+        "SEP_NEU",
+        "SEP_RUS",
+        "SEP_CON",
+        "SEP_IDT",
+        "SEP_DUA",
+        "SEP_PAN"
+      ],
+      "editorial_status": "draft_for_expert_review"
+    },
+    "O07": {
+      "id": "O07",
+      "name": "Dual-Aspect Monism",
+      "axis": "Ontology",
+      "family": "Alternative Monism",
+      "definition": "Mental and physical descriptions disclose two aspects of one underlying reality, rather than two independently existing substances.",
+      "scope_note": "The shared ground need not be specified as neutral. Debate remains over whether aspects are properties, perspectives or something else.",
+      "operational_scope": "Mental and physical are two aspects of one underlying reality; its intrinsic nature remains unspecified.",
+      "core_propositions": [
+        "There is one underlying reality.",
+        "Its mental and physical aspects are not simply interchangeable descriptions."
+      ],
+      "assignment_gate": "S04.2 agree; check whether distinction concerns aspects or separate substances",
+      "specific_assignment": "conditional_on_gate",
+      "model_predictions": {
+        "constitutive_agreement": [
+          "S04.2"
+        ],
+        "constitutive_disagreement": [],
+        "indicative_agreement": [
+          "Q03",
+          "S04.1"
+        ],
+        "indicative_disagreement": [
+          "Q02",
+          "S05.1",
+          "S07.1",
+          "S07.2"
+        ]
+      },
+      "philosophers": [
+        {
+          "name": "Baruch Spinoza",
+          "role": "historical_related",
+          "connection": "Often read as a precursor through a single substance and attributes of thought and extension; his doctrine is broader.",
+          "source_ids": [
+            "SEP_NEU",
+            "SEP_DUA"
+          ]
+        },
+        {
+          "name": "Max Velmans",
+          "role": "related",
+          "connection": "Examines relationships between first-person and third-person perspectives in reflexive monism.",
+          "source_ids": [
+            "SEP_NEU"
+          ]
+        }
+      ],
+      "supporting_arguments": [
+        {
+          "title": "Unity without assimilation",
+          "text": "One event might be understood through both subjective and objective access without multiplying substances.",
+          "source_ids": [
+            "SEP_NEU"
+          ]
+        },
+        {
+          "title": "Causal simplicity",
+          "text": "A shared underlying process may avoid a causal transaction between separate substances.",
+          "source_ids": [
+            "SEP_DUA",
+            "SEP_MCA"
+          ]
+        }
+      ],
+      "counterarguments": [
+        {
+          "title": "Aspect ambiguity",
+          "text": "If aspects are genuinely distinct properties, how does the account differ from property dualism?",
+          "source_ids": [
+            "SEP_NEU"
+          ]
+        },
+        {
+          "title": "Relation problem",
+          "text": "What makes the two aspects correspond, and why do some physical processes have a particular mental aspect?",
+          "source_ids": [
+            "SEP_NEU",
+            "SEP_CON"
+          ]
+        }
+      ],
+      "thought_experiment_ids": [
+        "T_TWO_VIEWS"
+      ],
+      "open_problem": "Is an aspect an ontological feature or a way of accessing one feature?",
+      "related_theories": [
+        {
+          "standpoint_id": "O06",
+          "relationship": "related",
+          "note": "Neutral monism makes a stronger claim about the nature of the base."
+        },
+        {
+          "standpoint_id": "O10",
+          "relationship": "conditional_overlap",
+          "note": "Certain property readings approach property dualism."
+        }
+      ],
+      "source_ids": [
+        "SEP_NEU",
+        "SEP_DUA",
+        "SEP_MCA",
+        "SEP_CON",
+        "SEP_IDT"
+      ],
+      "editorial_status": "draft_for_expert_review"
+    },
+    "O08": {
+      "id": "O08",
+      "name": "Russellian Monism",
+      "axis": "Ontology",
+      "family": "Alternative Monism (cross-family)",
+      "definition": "Consciousness is connected to the intrinsic nature of the properties whose structure and dispositions are described by fundamental physics.",
+      "scope_note": "This family permits physicalist, neutral and consciousness-involving variants. It is not automatically panpsychism.",
+      "operational_scope": "Physical science characterizes structural/dispositional features; intrinsic properties relevant to those features also help constitute consciousness. Can overlap physicalism, idealism, or panpsychism.",
+      "core_propositions": [
+        "Physical descriptions may leave the underlying intrinsic nature unspecified.",
+        "Intrinsic properties play a constitutive role in consciousness."
+      ],
+      "assignment_gate": "S04.3 agree; verify both clauses of item if needed",
+      "specific_assignment": "conditional_on_gate",
+      "model_predictions": {
+        "constitutive_agreement": [
+          "S04.3"
+        ],
+        "constitutive_disagreement": [],
+        "indicative_agreement": [
+          "Q03",
+          "S04.1",
+          "S04.2",
+          "S06.2"
+        ],
+        "indicative_disagreement": []
+      },
+      "philosophers": [
+        {
+          "name": "Bertrand Russell",
+          "role": "historical_related",
+          "connection": "His structural view of physics inspired the eponymous contemporary family.",
+          "source_ids": [
+            "SEP_RUS"
+          ]
+        },
+        {
+          "name": "Michael Lockwood",
+          "role": "representative",
+          "connection": "Developed a Russell-inspired account connecting intrinsic physical nature and experience.",
+          "source_ids": [
+            "SEP_RUS"
+          ]
+        }
+      ],
+      "supporting_arguments": [
+        {
+          "title": "An explanatory opening",
+          "text": "If physical equations leave intrinsic nature unspecified, the same reality may admit a more complete account of consciousness.",
+          "source_ids": [
+            "SEP_RUS"
+          ]
+        },
+        {
+          "title": "Integration rather than addition",
+          "text": "The relevant properties can underlie physical dispositions instead of competing with them as extra causes.",
+          "source_ids": [
+            "SEP_RUS",
+            "SEP_MCA"
+          ]
+        }
+      ],
+      "counterarguments": [
+        {
+          "title": "Hidden nature",
+          "text": "Are the supposed intrinsic properties genuinely characterized, or merely introduced to fill an explanatory gap?",
+          "source_ids": [
+            "SEP_RUS"
+          ]
+        },
+        {
+          "title": "Constitution",
+          "text": "Even if intrinsic nature is experiential or experience-relevant, why does its organization yield the specific character of a human subject?",
+          "source_ids": [
+            "SEP_RUS",
+            "SEP_PAN"
+          ]
+        }
+      ],
+      "thought_experiment_ids": [
+        "T_STRUCT",
+        "T_GROUP"
+      ],
+      "open_problem": "How do intrinsic properties explain rather than simply accompany consciousness?",
+      "related_theories": [
+        {
+          "standpoint_id": "O06",
+          "relationship": "conditional_overlap",
+          "note": "A neutral intrinsic ground is one possibility."
+        },
+        {
+          "standpoint_id": "O11",
+          "relationship": "conditional_overlap",
+          "note": "Panpsychist Russellian monism is one variant."
+        },
+        {
+          "standpoint_id": "O12",
+          "relationship": "conditional_overlap",
+          "note": "Protophenomenal versions are also possible."
+        }
+      ],
+      "source_ids": [
+        "SEP_RUS",
+        "SEP_PAN",
+        "SEP_MCA"
+      ],
+      "editorial_status": "draft_for_expert_review"
+    },
+    "O09": {
+      "id": "O09",
+      "name": "Substance Dualism",
+      "axis": "Ontology",
+      "family": "Dualism",
+      "definition": "Mind and physical body belong to distinct fundamental kinds of substance.",
+      "scope_note": "Distinctness does not settle whether a mind can exist independently of any body, or whether it causally interacts with matter.",
+      "operational_scope": "Mental and physical substances are distinct; independent existence and causal interaction are separate questions.",
+      "core_propositions": [
+        "Mental substance is not identical with physical substance.",
+        "Mental reality is not merely a property of physical bearers."
+      ],
+      "assignment_gate": "S05.1 agree; clarify Q04 if disputed",
+      "specific_assignment": "conditional_on_gate",
+      "model_predictions": {
+        "constitutive_agreement": [
+          "Q04",
+          "S05.1"
+        ],
+        "constitutive_disagreement": [
+          "Q01",
+          "S01.1",
+          "S08.1"
+        ],
+        "indicative_agreement": [
+          "V01.1",
+          "V04.1"
+        ],
+        "indicative_disagreement": [
+          "Q03",
+          "S03.1",
+          "S04.1",
+          "S04.2",
+          "S05.2"
+        ]
+      },
+      "philosophers": [
+        {
+          "name": "René Descartes",
+          "role": "representative",
+          "connection": "Classical distinction between thinking and extended substance.",
+          "source_ids": [
+            "SEP_DUA"
+          ]
+        },
+        {
+          "name": "Richard Swinburne",
+          "role": "representative",
+          "connection": "A modern defender of substance dualism.",
+          "source_ids": [
+            "SEP_DUA"
+          ]
+        }
+      ],
+      "supporting_arguments": [
+        {
+          "title": "Different modes of access",
+          "text": "First-person awareness and spatially extended bodily processes appear to have markedly different characteristics.",
+          "source_ids": [
+            "SEP_DUA"
+          ]
+        },
+        {
+          "title": "Modal distinction",
+          "text": "If a mind could exist without the corresponding body, identity would be challenged; whether this possibility is coherent is disputed.",
+          "source_ids": [
+            "SEP_DUA"
+          ]
+        }
+      ],
+      "counterarguments": [
+        {
+          "title": "Causal interaction",
+          "text": "If the mind is nonphysical, how could it make a difference to a physically sufficient causal process?",
+          "source_ids": [
+            "SEP_DUA",
+            "SEP_MCA"
+          ]
+        },
+        {
+          "title": "Dependence on the brain",
+          "text": "Why do changes in the brain so systematically alter mental life if the bearer of mind belongs to another kind?",
+          "source_ids": [
+            "SEP_DUA"
+          ]
+        }
+      ],
+      "thought_experiment_ids": [
+        "T_ACTION",
+        "T_TWO_VIEWS"
+      ],
+      "open_problem": "What makes a separate mental substance necessary beyond irreducible mental properties?",
+      "related_theories": [
+        {
+          "standpoint_id": "O10",
+          "relationship": "contrast",
+          "note": "Property-only dualism rejects the need for a separate mental substance."
+        },
+        {
+          "standpoint_id": "C01",
+          "relationship": "conditional_overlap",
+          "note": "Interactionism is a possible dualist causal account."
+        },
+        {
+          "standpoint_id": "C02",
+          "relationship": "conditional_overlap",
+          "note": "Epiphenomenalism is a different causal option."
+        }
+      ],
+      "source_ids": [
+        "SEP_DUA",
+        "SEP_MCA",
+        "SEP_NEU",
+        "SEP_IDT"
+      ],
+      "editorial_status": "draft_for_expert_review"
+    },
+    "O10": {
+      "id": "O10",
+      "name": "Property Dualism",
+      "axis": "Ontology",
+      "family": "Dualism",
+      "definition": "Physical entities can possess irreducibly nonphysical mental properties, without a separate mental substance.",
+      "scope_note": "This is the property-only version used by Mindstance. The causal status of these properties is a separate commitment.",
+      "operational_scope": "Operational property-only dualism: irreducibly nonphysical mental properties of physical bearers without a separate mental substance.",
+      "core_propositions": [
+        "Mental properties are not reducible to physical properties.",
+        "A separate mental substance need not exist."
+      ],
+      "assignment_gate": "S05.2 agree; distinguish from predicate dualism and substance dualism",
+      "specific_assignment": "conditional_on_gate",
+      "model_predictions": {
+        "constitutive_agreement": [
+          "Q04",
+          "S05.2"
+        ],
+        "constitutive_disagreement": [
+          "Q01",
+          "S01.1",
+          "S05.1"
+        ],
+        "indicative_agreement": [
+          "S09.3",
+          "V01.1"
+        ],
+        "indicative_disagreement": [
+          "Q03",
+          "S03.1",
+          "S04.1",
+          "V04.1"
+        ]
+      },
+      "philosophers": [
+        {
+          "name": "David Chalmers",
+          "role": "related",
+          "connection": "Naturalistic dualism and arguments against reductive physical explanation; his wider work considers other metaphysical options.",
+          "source_ids": [
+            "SEP_DUA",
+            "SEP_ZOM"
+          ]
+        },
+        {
+          "name": "Frank Jackson",
+          "role": "historical_related",
+          "connection": "The early knowledge argument supported an anti-physicalist view; Jackson subsequently defended physicalism.",
+          "source_ids": [
+            "SEP_KNO"
+          ]
+        }
+      ],
+      "supporting_arguments": [
+        {
+          "title": "Respect for experience",
+          "text": "Phenomenal facts may be included in ontology even if they are not deducible from a complete physical description.",
+          "source_ids": [
+            "SEP_KNO",
+            "SEP_ZOM"
+          ]
+        },
+        {
+          "title": "Single bearer",
+          "text": "The theory need not multiply substances to accommodate proposed irreducible qualities.",
+          "source_ids": [
+            "SEP_DUA"
+          ]
+        }
+      ],
+      "counterarguments": [
+        {
+          "title": "Exclusion challenge",
+          "text": "If nonphysical properties have causal powers, how do those fit with physical causal sufficiency?",
+          "source_ids": [
+            "SEP_MCA"
+          ]
+        },
+        {
+          "title": "Bridge principles",
+          "text": "Which principled laws connect specific physical conditions with specific conscious qualities, and why do those laws hold?",
+          "source_ids": [
+            "SEP_CON",
+            "SEP_DUA"
+          ]
+        }
+      ],
+      "thought_experiment_ids": [
+        "T_MARY",
+        "T_ZOMBIE"
+      ],
+      "open_problem": "Can irreducible phenomenal properties be integrated into a coherent account of causation?",
+      "related_theories": [
+        {
+          "standpoint_id": "O09",
+          "relationship": "contrast",
+          "note": "Different claims about the bearer of mental properties."
+        },
+        {
+          "standpoint_id": "O02",
+          "relationship": "contrast",
+          "note": "Physical dependence does not entail nonphysical properties."
+        },
+        {
+          "standpoint_id": "E03",
+          "relationship": "conditional_overlap",
+          "note": "Some strong-emergence views introduce irreducible properties."
+        }
+      ],
+      "source_ids": [
+        "SEP_DUA",
+        "SEP_KNO",
+        "SEP_ZOM",
+        "SEP_MCA",
+        "SEP_CON"
+      ],
+      "editorial_status": "draft_for_expert_review"
+    },
+    "O11": {
+      "id": "O11",
+      "name": "Panpsychism",
+      "axis": "Ontology",
+      "family": "Panpsychism (cross-family)",
+      "definition": "Consciousness in a minimal phenomenal sense is widespread and fundamental in nature.",
+      "scope_note": "This does not claim that ordinary objects think, reason or form unified minds. The broader family includes micro-level and cosmic approaches; the present label is not a mechanism of combination.",
+      "operational_scope": "Minimal phenomenal consciousness is fundamental and widespread; not restricted to the micro-level.",
+      "core_propositions": [
+        "Consciousness is not wholly derived from a fundamentally nonconscious reality.",
+        "Minimal experience is a widespread basic feature."
+      ],
+      "assignment_gate": "Q05 agree; S06.1 further distinguishes a micro-level variant",
+      "specific_assignment": "conditional_on_gate",
+      "model_predictions": {
+        "constitutive_agreement": [
+          "Q05"
+        ],
+        "constitutive_disagreement": [],
+        "indicative_agreement": [
+          "S04.3",
+          "S06.1"
+        ],
+        "indicative_disagreement": []
+      },
+      "philosophers": [
+        {
+          "name": "Philip Goff",
+          "role": "representative",
+          "connection": "Contemporary defender of consciousness-involving metaphysics and variants of panpsychism.",
+          "source_ids": [
+            "SEP_PAN"
+          ]
+        },
+        {
+          "name": "Galen Strawson",
+          "role": "representative",
+          "connection": "Argues for a form of panpsychism within a realist physicalist framework.",
+          "source_ids": [
+            "SEP_PAN",
+            "SEP_RUS"
+          ]
+        }
+      ],
+      "supporting_arguments": [
+        {
+          "title": "Continuity",
+          "text": "A consciousness-involving foundation avoids making experience arise entirely from a base defined as nonexperiential.",
+          "source_ids": [
+            "SEP_PAN"
+          ]
+        },
+        {
+          "title": "Naturalistic placement",
+          "text": "Consciousness might belong inside the fundamental inventory instead of appearing as an exceptional addition at high complexity.",
+          "source_ids": [
+            "SEP_PAN",
+            "SEP_RUS"
+          ]
+        }
+      ],
+      "counterarguments": [
+        {
+          "title": "Combination",
+          "text": "Why should many minimal experiences form one perspective rather than remain many experiences?",
+          "source_ids": [
+            "SEP_PAN"
+          ]
+        },
+        {
+          "title": "Explanatory and evidential reach",
+          "text": "What connects particular basic subjects or experiential properties to observations rather than leaving their existence speculative?",
+          "source_ids": [
+            "SEP_PAN"
+          ]
+        }
+      ],
+      "thought_experiment_ids": [
+        "T_GROUP",
+        "T_STRUCT"
+      ],
+      "open_problem": "What explains the unity and specific boundaries of individual conscious subjects?",
+      "related_theories": [
+        {
+          "standpoint_id": "O08",
+          "relationship": "conditional_overlap",
+          "note": "Some panpsychisms are Russellian."
+        },
+        {
+          "standpoint_id": "O12",
+          "relationship": "contrast",
+          "note": "Proto-properties are not themselves phenomenal."
+        },
+        {
+          "standpoint_id": "O13",
+          "relationship": "conditional_overlap",
+          "note": "Cosmopsychism addresses the level at which consciousness is fundamental."
+        }
+      ],
+      "source_ids": [
+        "SEP_PAN",
+        "SEP_RUS"
+      ],
+      "editorial_status": "draft_for_expert_review"
+    },
+    "O12": {
+      "id": "O12",
+      "name": "Panprotopsychism",
+      "axis": "Ontology",
+      "family": "Panpsychism (cross-family)",
+      "definition": "Fundamental protophenomenal properties are not themselves experiences but are specially suited to constituting phenomenal consciousness.",
+      "scope_note": "The claim must distinguish such properties from ordinary nonconscious physical ingredients. The current question bank can only flag exploratory affinity.",
+      "operational_scope": "Fundamental nonphenomenal properties have a special constitutive role in consciousness; actual proto-properties distinct from consciousness.",
+      "core_propositions": [
+        "The basic proposed properties are nonphenomenal.",
+        "Their nature and organization have a distinctive explanatory relation to consciousness."
+      ],
+      "assignment_gate": "S06.2 agree; Q05/S06.1 do not establish actual proto-properties; provisional until strengthened",
+      "specific_assignment": "exploratory_only",
+      "model_predictions": {
+        "constitutive_agreement": [
+          "S06.2"
+        ],
+        "constitutive_disagreement": [],
+        "indicative_agreement": [
+          "S04.3"
+        ],
+        "indicative_disagreement": [
+          "S06.1"
+        ]
+      },
+      "philosophers": [
+        {
+          "name": "David Chalmers",
+          "role": "related",
+          "connection": "Articulates and investigates panprotopsychist options and their conditions; exploration is not exclusive endorsement.",
+          "source_ids": [
+            "SEP_PAN",
+            "SEP_RUS"
+          ]
+        },
+        {
+          "name": "Daniel Stoljar",
+          "role": "critic",
+          "connection": "Questions whether a broad definition makes ordinary physicalism count as panprotopsychism.",
+          "source_ids": [
+            "SEP_PAN"
+          ]
+        }
+      ],
+      "supporting_arguments": [
+        {
+          "title": "Nonexperiential continuity",
+          "text": "The proposal allows consciousness to have a fundamental explanatory basis while avoiding the claim that every basic constituent experiences.",
+          "source_ids": [
+            "SEP_PAN"
+          ]
+        },
+        {
+          "title": "Constitutive ambition",
+          "text": "A sufficiently informative account of proto-properties would make the presence of experience intelligible, not just correlate with it.",
+          "source_ids": [
+            "SEP_PAN",
+            "SEP_RUS"
+          ]
+        }
+      ],
+      "counterarguments": [
+        {
+          "title": "Definitional collapse",
+          "text": "If any ingredient of experience qualifies as proto-experiential, the label ceases to distinguish a substantive theory.",
+          "source_ids": [
+            "SEP_PAN"
+          ]
+        },
+        {
+          "title": "Constitutive gap",
+          "text": "Why do these intrinsically nonphenomenal properties produce a particular phenomenal state?",
+          "source_ids": [
+            "SEP_PAN",
+            "SEP_RUS"
+          ]
+        }
+      ],
+      "thought_experiment_ids": [
+        "T_PROTO"
+      ],
+      "open_problem": "Can protophenomenal properties be specified independently of the experiences they are introduced to explain?",
+      "related_theories": [
+        {
+          "standpoint_id": "O11",
+          "relationship": "contrast",
+          "note": "Basic properties need not themselves experience."
+        },
+        {
+          "standpoint_id": "O08",
+          "relationship": "conditional_overlap",
+          "note": "Intrinsic-property accounts may be protophenomenal."
+        }
+      ],
+      "source_ids": [
+        "SEP_PAN",
+        "SEP_RUS"
+      ],
+      "editorial_status": "draft_for_expert_review"
+    },
+    "O13": {
+      "id": "O13",
+      "name": "Cosmopsychism",
+      "axis": "Ontology",
+      "family": "Panpsychism (cross-family)",
+      "definition": "The cosmos as a whole is fundamentally conscious.",
+      "scope_note": "This operational label does not require conscious elementary particles, cosmic reasoning, a deity, or an explicit bottom-up or top-down constitution mechanism.",
+      "operational_scope": "Cosmos is fundamentally conscious; micro-level consciousness is not required by the operational definition.",
+      "core_propositions": [
+        "Consciousness belongs at the cosmic level.",
+        "The individual minds of organisms require a further account."
+      ],
+      "assignment_gate": "S06.3 agree; grounding of individual consciousness not yet distinguished",
+      "specific_assignment": "exploratory_only",
+      "model_predictions": {
+        "constitutive_agreement": [
+          "S06.3"
+        ],
+        "constitutive_disagreement": [],
+        "indicative_agreement": [],
+        "indicative_disagreement": []
+      },
+      "philosophers": [
+        {
+          "name": "Yujin Nagasawa",
+          "role": "representative",
+          "connection": "With Khai Wager develops a priority-cosmopsychist account.",
+          "source_ids": [
+            "SEP_PAN"
+          ]
+        },
+        {
+          "name": "Itay Shani",
+          "role": "representative",
+          "connection": "Develops contemporary cosmopsychist proposals.",
+          "source_ids": [
+            "SEP_PAN"
+          ]
+        }
+      ],
+      "supporting_arguments": [
+        {
+          "title": "Starting from unity",
+          "text": "If conscious unity belongs to the whole first, a theory need not build the initial unity by summing small subjects.",
+          "source_ids": [
+            "SEP_PAN"
+          ]
+        },
+        {
+          "title": "Alternative direction of grounding",
+          "text": "A whole-first ontology offers a different route to understanding the relation between local and fundamental reality.",
+          "source_ids": [
+            "SEP_PAN"
+          ]
+        }
+      ],
+      "counterarguments": [
+        {
+          "title": "Decombination",
+          "text": "How can a single cosmic perspective ground multiple genuinely distinct and private perspectives?",
+          "source_ids": [
+            "SEP_PAN"
+          ]
+        },
+        {
+          "title": "Content and evidence",
+          "text": "What would make cosmic consciousness a determinate, explanatory claim rather than an untested description of the universe?",
+          "source_ids": [
+            "SEP_PAN"
+          ]
+        }
+      ],
+      "thought_experiment_ids": [
+        "T_COSMOS"
+      ],
+      "open_problem": "What makes distinct local subjects possible in a consciousness that belongs to the whole?",
+      "related_theories": [
+        {
+          "standpoint_id": "O11",
+          "relationship": "conditional_overlap",
+          "note": "Cosmopsychism is often treated as a panpsychist family; micro-level consciousness is not required."
+        },
+        {
+          "standpoint_id": "O05",
+          "relationship": "conditional_overlap",
+          "note": "Some cosmic accounts are idealist, others are not."
+        }
+      ],
+      "source_ids": [
+        "SEP_PAN",
+        "SEP_IDE"
+      ],
+      "editorial_status": "draft_for_expert_review"
+    },
+    "O14": {
+      "id": "O14",
+      "name": "Ontological Pluralism",
+      "axis": "Ontology",
+      "family": "Pluralism",
+      "definition": "Reality contains more than two irreducible fundamental ontological kinds.",
+      "scope_note": "This is a deliberately narrow operational label. Category pluralism, pluralism of sciences or plurality of levels alone does not establish this specific view.",
+      "operational_scope": "Operational more-than-two irreducible fundamental ontological kinds, not merely several levels or physical kinds.",
+      "core_propositions": [
+        "No single fundamental kind exhausts reality.",
+        "The distinction cannot be captured adequately by only two fundamental kinds."
+      ],
+      "assignment_gate": "S07.1 or S07.2 agree; clarify kinds versus descriptions",
+      "specific_assignment": "conditional_on_gate",
+      "model_predictions": {
+        "constitutive_agreement": [
+          "S07.1",
+          "S07.2"
+        ],
+        "constitutive_disagreement": [],
+        "indicative_agreement": [
+          "Q04"
+        ],
+        "indicative_disagreement": []
+      },
+      "philosophers": [
+        {
+          "name": "E. J. Lowe",
+          "role": "related",
+          "connection": "His four-category ontology illustrates a metaphysics with multiple fundamental categories, not necessarily the specific mind–matter pluralism assessed here.",
+          "source_ids": [
+            "SEP_CAT"
+          ]
+        },
+        {
+          "name": "John Dupré",
+          "role": "related",
+          "connection": "Metaphysical disunity of the sciences motivates discussion of pluralist ontologies, distinct from an exact count of fundamental kinds.",
+          "source_ids": [
+            "SEP_EME"
+          ]
+        }
+      ],
+      "supporting_arguments": [
+        {
+          "title": "Resistance to forced unity",
+          "text": "Different kinds of explanation may motivate taking distinctions seriously if attempts to unify them systematically fail.",
+          "source_ids": [
+            "SEP_CAT",
+            "SEP_EME"
+          ]
+        },
+        {
+          "title": "Open inventory",
+          "text": "There is no logical necessity that every possible irreducible distinction fit a mental–physical dichotomy.",
+          "source_ids": [
+            "SEP_CAT"
+          ]
+        }
+      ],
+      "counterarguments": [
+        {
+          "title": "Economy",
+          "text": "What requires the additional basic kinds instead of treating them as arrangements, properties or descriptions of fewer kinds?",
+          "source_ids": [
+            "SEP_CAT"
+          ]
+        },
+        {
+          "title": "Inter-kind relations",
+          "text": "How do the fundamental kinds relate to one another without an unexplained proliferation of linking principles?",
+          "source_ids": [
+            "SEP_DUA",
+            "SEP_EME"
+          ]
+        }
+      ],
+      "thought_experiment_ids": [
+        "T_THREE"
+      ],
+      "open_problem": "What third fundamental kind is posited, and what argument establishes its irreducibility?",
+      "related_theories": [
+        {
+          "standpoint_id": "O09",
+          "relationship": "contrast",
+          "note": "Substance dualism posits two fundamental substance kinds."
+        },
+        {
+          "standpoint_id": "O06",
+          "relationship": "contrast",
+          "note": "Neutral monism posits a common single base."
+        }
+      ],
+      "source_ids": [
+        "SEP_CAT",
+        "SEP_EME",
+        "SEP_DUA"
+      ],
+      "editorial_status": "draft_for_expert_review"
+    },
+    "E01": {
+      "id": "E01",
+      "name": "Identity Theory",
+      "axis": "Explanatory",
+      "family": "Identity",
+      "definition": "Mental states are identical with brain states, rather than merely correlated with them.",
+      "scope_note": "Type identity makes a stronger claim about entire kinds of states; token identity concerns particular events. The instrument does not automatically attribute type identity.",
+      "operational_scope": "Mental states themselves are brain states; type identity is a stronger version, not required for all identity views.",
+      "core_propositions": [
+        "Mental events and relevant neural events are not two events merely linked by a law.",
+        "The relevant identity is a substantive metaphysical claim."
+      ],
+      "assignment_gate": "S08.1 agree; S08.2 informs type-level subtype",
+      "specific_assignment": "conditional_on_gate",
+      "model_predictions": {
+        "constitutive_agreement": [
+          "S08.1"
+        ],
+        "constitutive_disagreement": [],
+        "indicative_agreement": [
+          "S01.1",
+          "S08.2"
+        ],
+        "indicative_disagreement": []
+      },
+      "philosophers": [
+        {
+          "name": "U. T. Place",
+          "role": "representative",
+          "connection": "A pioneering defender of mind–brain identity.",
+          "source_ids": [
+            "SEP_IDT"
+          ]
+        },
+        {
+          "name": "J. J. C. Smart",
+          "role": "representative",
+          "connection": "Developed an identification of sensations with brain processes.",
+          "source_ids": [
+            "SEP_IDT"
+          ]
+        }
+      ],
+      "supporting_arguments": [
+        {
+          "title": "Causal unity",
+          "text": "A pain and the neural event that produces behaviour can be one causal event rather than two competing causes.",
+          "source_ids": [
+            "SEP_IDT",
+            "SEP_MCA"
+          ]
+        },
+        {
+          "title": "Empirical identification",
+          "text": "Different modes of recognizing something need not imply distinct entities; empirical inquiry can inform a proposed identity.",
+          "source_ids": [
+            "SEP_IDT"
+          ]
+        }
+      ],
+      "counterarguments": [
+        {
+          "title": "Different realizations",
+          "text": "Is a mental kind limited to one neural kind if other organisms have different neural organizations?",
+          "source_ids": [
+            "SEP_MUL",
+            "SEP_IDT"
+          ]
+        },
+        {
+          "title": "Difference in appearance",
+          "text": "How does the identity account address the apparent mismatch between neural description and felt quality?",
+          "source_ids": [
+            "SEP_IDT",
+            "SEP_KNO"
+          ]
+        }
+      ],
+      "thought_experiment_ids": [
+        "T_TWO_VIEWS",
+        "T_SILICON"
+      ],
+      "open_problem": "Which identities are justified: particular individual events, whole mental types, or both?",
+      "related_theories": [
+        {
+          "standpoint_id": "O01",
+          "relationship": "related",
+          "note": "A standard strategy for physicalist reduction."
+        },
+        {
+          "standpoint_id": "E04",
+          "relationship": "contrast",
+          "note": "Role functionalism and type identity differ, although realizer functionalism can accommodate identities."
+        }
+      ],
+      "source_ids": [
+        "SEP_IDT",
+        "SEP_MUL",
+        "SEP_MCA",
+        "SEP_KNO",
+        "SEP_FUN",
+        "SEP_NEU",
+        "SEP_DUA"
+      ],
+      "editorial_status": "draft_for_expert_review"
+    },
+    "E02": {
+      "id": "E02",
+      "name": "Weak Emergentism",
+      "axis": "Explanatory",
+      "family": "Emergence",
+      "definition": "Mental properties or patterns arise through the organization of physical constituents without introducing fundamentally new causal powers.",
+      "scope_note": "This is the consciousness-focused operational contrast with strong causal emergence. Specific theories such as Bedau’s simulation account impose additional conditions.",
+      "operational_scope": "For this consciousness-focused version: emergent phenomena need no fundamentally new causal powers independent of the physical base.",
+      "core_propositions": [
+        "Mental patterns depend on an organized physical basis.",
+        "Their appearance does not require new fundamental causal powers."
+      ],
+      "assignment_gate": "S09.1 or V04.2 agree, and S09.2 agree; resolve S09.3/closure tensions",
+      "specific_assignment": "conditional_on_gate",
+      "model_predictions": {
+        "constitutive_agreement": [
+          "S09.2"
+        ],
+        "constitutive_disagreement": [
+          "S09.3"
+        ],
+        "indicative_agreement": [
+          "S09.1",
+          "V01.2",
+          "V04.2"
+        ],
+        "indicative_disagreement": []
+      },
+      "philosophers": [
+        {
+          "name": "Mark A. Bedau",
+          "role": "representative",
+          "connection": "Develops a specific account of weak emergence involving simulation of micro-dynamics.",
+          "source_ids": [
+            "BEDAU1997",
+            "SEP_EME"
+          ]
+        },
+        {
+          "name": "Jerry Fodor",
+          "role": "related",
+          "connection": "Defends autonomy of special-science generalizations; a related higher-level explanatory strategy, not an identical doctrine.",
+          "source_ids": [
+            "SEP_MUL",
+            "SEP_EME"
+          ]
+        }
+      ],
+      "supporting_arguments": [
+        {
+          "title": "Organization matters",
+          "text": "Simple constituents can support complex global patterns without further fundamental physical laws.",
+          "source_ids": [
+            "SEP_EME",
+            "BEDAU1997"
+          ]
+        },
+        {
+          "title": "Explanatory autonomy",
+          "text": "Higher-level descriptions can be practically or conceptually indispensable even when underlying physical dynamics are sufficient.",
+          "source_ids": [
+            "SEP_EME"
+          ]
+        }
+      ],
+      "counterarguments": [
+        {
+          "title": "Consciousness versus complexity",
+          "text": "Complexity accounts readily explain observable global patterns; what additional argument connects such patterns to experience?",
+          "source_ids": [
+            "SEP_CON",
+            "SEP_EME"
+          ]
+        },
+        {
+          "title": "Causal exclusion",
+          "text": "If higher-level causes add no fundamental powers, in what precise sense can a mental pattern be causally efficacious?",
+          "source_ids": [
+            "SEP_MCA",
+            "SEP_EME"
+          ]
+        }
+      ],
+      "thought_experiment_ids": [
+        "T_LIFE",
+        "T_MARY"
+      ],
+      "open_problem": "Does weak emergence provide an explanation of phenomenal character or only a framework for its physical dependence?",
+      "related_theories": [
+        {
+          "standpoint_id": "E03",
+          "relationship": "contrast",
+          "note": "Strong causal emergence adds genuinely novel powers."
+        },
+        {
+          "standpoint_id": "O02",
+          "relationship": "conditional_overlap",
+          "note": "Non-reductive physicalism can be paired with weak emergence."
+        },
+        {
+          "standpoint_id": "O01",
+          "relationship": "conditional_overlap",
+          "note": "An epistemic or simulation-based version can fit reductionist ontology."
+        }
+      ],
+      "source_ids": [
+        "SEP_EME",
+        "BEDAU1997",
+        "SEP_CON",
+        "SEP_MCA",
+        "SEP_MUL",
+        "SEP_KNO"
+      ],
+      "editorial_status": "draft_for_expert_review"
+    },
+    "E03": {
+      "id": "E03",
+      "name": "Strong Emergentism",
+      "axis": "Explanatory",
+      "family": "Emergence",
+      "definition": "When a system becomes conscious, genuinely novel causal powers arise that are not fixed by the underlying physical laws alone.",
+      "scope_note": "Mindstance specifically tests causal strong emergence. Philosophers also defend forms of strong emergence that do not match this criterion.",
+      "operational_scope": "Causal strong-emergence version: emerging mind introduces causal powers not fixed by underlying physical laws alone.",
+      "core_propositions": [
+        "Consciousness depends on a suitable underlying organization.",
+        "The organized whole possesses causal powers not exhausted by those of its parts under the base laws."
+      ],
+      "assignment_gate": "S09.3 agree; clarify emergence and causal closure",
+      "specific_assignment": "conditional_on_gate",
+      "model_predictions": {
+        "constitutive_agreement": [
+          "S09.3"
+        ],
+        "constitutive_disagreement": [
+          "S09.2"
+        ],
+        "indicative_agreement": [
+          "S09.1",
+          "V04.2"
+        ],
+        "indicative_disagreement": [
+          "S01.1",
+          "V01.2"
+        ]
+      },
+      "philosophers": [
+        {
+          "name": "C. D. Broad",
+          "role": "historical_related",
+          "connection": "Classical emergentist discussions of qualitatively novel properties and their dependence.",
+          "source_ids": [
+            "SEP_EME"
+          ]
+        },
+        {
+          "name": "Timothy O’Connor",
+          "role": "representative",
+          "connection": "Develops contemporary metaphysical accounts of emergent powers.",
+          "source_ids": [
+            "SEP_EME"
+          ]
+        }
+      ],
+      "supporting_arguments": [
+        {
+          "title": "Novel mental efficacy",
+          "text": "A consciousness-involving causal capacity could be real even if physical components by themselves do not possess it.",
+          "source_ids": [
+            "SEP_EME"
+          ]
+        },
+        {
+          "title": "Nonreductive explanation",
+          "text": "The hypothesis offers a framework for treating systemic mental properties as more than computationally difficult descriptions.",
+          "source_ids": [
+            "SEP_EME"
+          ]
+        }
+      ],
+      "counterarguments": [
+        {
+          "title": "Causal closure",
+          "text": "If physical dynamics already suffice, where is there room for an additional, genuinely new cause?",
+          "source_ids": [
+            "SEP_MCA",
+            "SEP_EME"
+          ]
+        },
+        {
+          "title": "Evidential challenge",
+          "text": "What observations distinguish new fundamental powers from ordinary nonlinear interactions, unrecognized variables or imperfect models?",
+          "source_ids": [
+            "SEP_EME"
+          ]
+        }
+      ],
+      "thought_experiment_ids": [
+        "T_NOVEL",
+        "T_ACTION"
+      ],
+      "open_problem": "Can a strong emergent law be specified and independently distinguished from existing physical dynamics?",
+      "related_theories": [
+        {
+          "standpoint_id": "E02",
+          "relationship": "contrast",
+          "note": "Weak emergence rejects fundamentally new causal powers."
+        },
+        {
+          "standpoint_id": "O10",
+          "relationship": "conditional_overlap",
+          "note": "Some strong-emergence views are forms of property dualism."
+        },
+        {
+          "standpoint_id": "C01",
+          "relationship": "related",
+          "note": "Both raise questions about downward mental causation; neither entails the other."
+        }
+      ],
+      "source_ids": [
+        "SEP_EME",
+        "SEP_MCA",
+        "SEP_DUA"
+      ],
+      "editorial_status": "draft_for_expert_review"
+    },
+    "E04": {
+      "id": "E04",
+      "name": "Functionalism",
+      "axis": "Explanatory",
+      "family": "Functional Organization",
+      "definition": "What makes a state a certain mental kind is its causal or functional role within a system.",
+      "scope_note": "Functionalism about cognition need not imply that functional role fully determines phenomenal character. Variants disagree on role versus realizer, and are not necessarily materialist.",
+      "operational_scope": "Mental-state kinds are constituted by their functional roles; stronger claims about phenomenal sufficiency are separate.",
+      "core_propositions": [
+        "Mental states are characterized by their relations to inputs, other states and outputs.",
+        "A functional kind need not be limited to a single material implementation."
+      ],
+      "assignment_gate": "S10.1 agree; clarify scope of S10.2/V03.2",
+      "specific_assignment": "conditional_on_gate",
+      "model_predictions": {
+        "constitutive_agreement": [
+          "S10.1"
+        ],
+        "constitutive_disagreement": [],
+        "indicative_agreement": [
+          "S10.2",
+          "S11.2"
+        ],
+        "indicative_disagreement": [
+          "V03.2"
+        ]
+      },
+      "philosophers": [
+        {
+          "name": "Hilary Putnam",
+          "role": "historical_related",
+          "connection": "Helped establish machine-state functionalism; his subsequent philosophy changed.",
+          "source_ids": [
+            "SEP_FUN",
+            "SEP_MUL"
+          ]
+        },
+        {
+          "name": "David Lewis",
+          "role": "representative",
+          "connection": "Developed a functional account of theoretical terms and mental-state realization.",
+          "source_ids": [
+            "SEP_FUN"
+          ]
+        }
+      ],
+      "supporting_arguments": [
+        {
+          "title": "Substrate flexibility",
+          "text": "A functional account can explain shared mental capacities across systems that implement them differently.",
+          "source_ids": [
+            "SEP_FUN",
+            "SEP_MUL"
+          ]
+        },
+        {
+          "title": "System-level explanation",
+          "text": "A state can be identified by its relations to the rest of the cognitive system, supporting generalizable causal models.",
+          "source_ids": [
+            "SEP_FUN"
+          ]
+        }
+      ],
+      "counterarguments": [
+        {
+          "title": "Absent or inverted qualities",
+          "text": "Could a system match the relevant functional organization without matching what experience feels like?",
+          "source_ids": [
+            "SEP_FUN",
+            "SEP_QUA"
+          ]
+        },
+        {
+          "title": "Role specification",
+          "text": "Which causal roles count as mental, and can they be drawn without building the desired mental state into the definition?",
+          "source_ids": [
+            "SEP_FUN"
+          ]
+        }
+      ],
+      "thought_experiment_ids": [
+        "T_SILICON",
+        "T_SPECTRUM"
+      ],
+      "open_problem": "Does a complete account of functional role exhaust a state’s conscious character?",
+      "related_theories": [
+        {
+          "standpoint_id": "E01",
+          "relationship": "conditional_overlap",
+          "note": "Realizer functionalism can be combined with physical state identities."
+        },
+        {
+          "standpoint_id": "E05",
+          "relationship": "conditional_overlap",
+          "note": "Computation can implement functional organization."
+        },
+        {
+          "standpoint_id": "E07",
+          "relationship": "contrast",
+          "note": "Biological causal powers may matter beyond abstract functional organization."
+        }
+      ],
+      "source_ids": [
+        "SEP_FUN",
+        "SEP_MUL",
+        "SEP_QUA",
+        "SEP_REP"
+      ],
+      "editorial_status": "draft_for_expert_review"
+    },
+    "E05": {
+      "id": "E05",
+      "name": "Computationalism",
+      "axis": "Explanatory",
+      "family": "Computation",
+      "definition": "At least central cognitive processes, such as reasoning and decision-making, are realized through computation.",
+      "scope_note": "Computation may mean classical symbolic operations or other mechanistically specified forms. The stronger claim that computation alone is sufficient for consciousness is not built into the attribution.",
+      "operational_scope": "Cognitive processes are computational; sufficiency of computation for consciousness is a stronger optional claim.",
+      "core_propositions": [
+        "Cognitive processing can be constituted by computational mechanisms.",
+        "The relevant computation must be linked to a concrete implementation."
+      ],
+      "assignment_gate": "S11.1 agree; S11.2 informs consciousness-specific sufficiency, not a requirement",
+      "specific_assignment": "conditional_on_gate",
+      "model_predictions": {
+        "constitutive_agreement": [
+          "S11.1"
+        ],
+        "constitutive_disagreement": [],
+        "indicative_agreement": [
+          "S11.2"
+        ],
+        "indicative_disagreement": []
+      },
+      "philosophers": [
+        {
+          "name": "Jerry Fodor",
+          "role": "representative",
+          "connection": "A major contributor to classical computational accounts of cognition and mental representation.",
+          "source_ids": [
+            "SEP_COM"
+          ]
+        },
+        {
+          "name": "Alan Turing",
+          "role": "historical_related",
+          "connection": "Formal computation and machine intelligence supplied foundations for later computational theories, not a complete theory of consciousness.",
+          "source_ids": [
+            "SEP_COM",
+            "SEP_FUN"
+          ]
+        }
+      ],
+      "supporting_arguments": [
+        {
+          "title": "Mechanistic precision",
+          "text": "Specified operations on information support explicit models that can be implemented, compared and revised.",
+          "source_ids": [
+            "SEP_COM"
+          ]
+        },
+        {
+          "title": "Cross-system generalization",
+          "text": "One computational organization can be realized in different material systems, making some cognitive explanations portable.",
+          "source_ids": [
+            "SEP_COM",
+            "SEP_MUL"
+          ]
+        }
+      ],
+      "counterarguments": [
+        {
+          "title": "Semantics and understanding",
+          "text": "What grounds meaning and understanding if the model is initially specified by formal operations?",
+          "source_ids": [
+            "SEP_CHR",
+            "SEP_COM"
+          ]
+        },
+        {
+          "title": "Implementation and experience",
+          "text": "When does a physical process actually implement a relevant computation, and why would that computation have phenomenal character?",
+          "source_ids": [
+            "SEP_COM",
+            "SEP_CON"
+          ]
+        }
+      ],
+      "thought_experiment_ids": [
+        "T_ROOM",
+        "T_SILICON"
+      ],
+      "open_problem": "What would distinguish genuinely conscious computational processing from successful behavioural simulation?",
+      "related_theories": [
+        {
+          "standpoint_id": "E04",
+          "relationship": "conditional_overlap",
+          "note": "Computationalism often uses functional explanations but the concepts are distinct."
+        },
+        {
+          "standpoint_id": "E07",
+          "relationship": "contrast",
+          "note": "Biological naturalism challenges the sufficiency of formal program alone."
+        },
+        {
+          "standpoint_id": "E08",
+          "relationship": "conditional_overlap",
+          "note": "Some embodied approaches use computation; others reject core computational assumptions."
+        }
+      ],
+      "source_ids": [
+        "SEP_COM",
+        "SEP_FUN",
+        "SEP_CHR",
+        "SEP_MUL",
+        "SEP_CON",
+        "SEP_EMB"
+      ],
+      "editorial_status": "draft_for_expert_review"
+    },
+    "E06": {
+      "id": "E06",
+      "name": "Representationalism",
+      "axis": "Explanatory",
+      "family": "Representation",
+      "definition": "The representational content of experience plays a constitutive role in its phenomenal character.",
+      "scope_note": "This is a broad phenomenal representational position. It does not assert that all representation is conscious, nor that content by itself is sufficient for experience.",
+      "operational_scope": "Operational phenomenal representational account: what experience feels like is at least partly constituted by representational content; strong sufficiency is separate.",
+      "core_propositions": [
+        "Experience presents the world or its objects as being a certain way.",
+        "What is represented helps determine the character of experience."
+      ],
+      "assignment_gate": "S12.1 agree; S12.2 informs strong version, not required for broader accounts",
+      "specific_assignment": "conditional_on_gate",
+      "model_predictions": {
+        "constitutive_agreement": [
+          "S12.1"
+        ],
+        "constitutive_disagreement": [],
+        "indicative_agreement": [
+          "S12.2"
+        ],
+        "indicative_disagreement": []
+      },
+      "philosophers": [
+        {
+          "name": "Fred Dretske",
+          "role": "representative",
+          "connection": "Defends a naturalistic form of representationalism about sensory qualities.",
+          "source_ids": [
+            "SEP_REP"
+          ]
+        },
+        {
+          "name": "Michael Tye",
+          "role": "representative",
+          "connection": "Develops representational accounts of phenomenal character with additional conditions.",
+          "source_ids": [
+            "SEP_REP"
+          ]
+        }
+      ],
+      "supporting_arguments": [
+        {
+          "title": "Perceptual transparency",
+          "text": "Attention to experience often directs us toward represented features of the world; representationalism gives this observation an explanatory role.",
+          "source_ids": [
+            "SEP_REP"
+          ]
+        },
+        {
+          "title": "Naturalistic connection",
+          "text": "A theory of how states carry content can connect perception and phenomenal discrimination with mechanisms of information use.",
+          "source_ids": [
+            "SEP_REP"
+          ]
+        }
+      ],
+      "counterarguments": [
+        {
+          "title": "Same content, different feel",
+          "text": "Could two experiences represent the same world features but differ qualitatively because of their mode, attention or another property?",
+          "source_ids": [
+            "SEP_REP",
+            "SEP_QUA"
+          ]
+        },
+        {
+          "title": "Nonconscious representation",
+          "text": "Why do some content-bearing processes remain unconscious while others have phenomenal character?",
+          "source_ids": [
+            "SEP_REP",
+            "SEP_CON"
+          ]
+        }
+      ],
+      "thought_experiment_ids": [
+        "T_CONTENT",
+        "T_SPECTRUM"
+      ],
+      "open_problem": "Which additional representational or functional conditions distinguish conscious experience from unconscious content?",
+      "related_theories": [
+        {
+          "standpoint_id": "E04",
+          "relationship": "conditional_overlap",
+          "note": "Some representational accounts specify relevant functional roles."
+        },
+        {
+          "standpoint_id": "E05",
+          "relationship": "conditional_overlap",
+          "note": "Computational representation is compatible but not required."
+        },
+        {
+          "standpoint_id": "C05",
+          "relationship": "conditional_overlap",
+          "note": "Representationalism can take phenomenal character seriously without positing intrinsic nonrepresentational qualia."
+        }
+      ],
+      "source_ids": [
+        "SEP_REP",
+        "SEP_QUA",
+        "SEP_CON",
+        "SEP_FUN"
+      ],
+      "editorial_status": "draft_for_expert_review"
+    },
+    "E07": {
+      "id": "E07",
+      "name": "Biological Naturalism",
+      "axis": "Explanatory",
+      "family": "Biological Substrate",
+      "definition": "Consciousness depends on the relevant causal powers of its physical, biologically realized processes, rather than on a formal program considered alone.",
+      "scope_note": "The Mindstance label follows a Searle-inspired position. It does not imply that conscious artificial systems are impossible if the relevant causal powers can be reproduced.",
+      "operational_scope": "Actual human consciousness depends on relevant biological causal powers, not formal programming alone; non-biological reproduction of those powers is not ruled out.",
+      "core_propositions": [
+        "Consciousness is a real feature of suitable physical processes.",
+        "Executing an abstract program is not by itself sufficient to guarantee consciousness."
+      ],
+      "assignment_gate": "S13.1 agree; S13.2 clarifies substrate, does not score biological exclusivity",
+      "specific_assignment": "conditional_on_gate",
+      "model_predictions": {
+        "constitutive_agreement": [
+          "S13.1"
+        ],
+        "constitutive_disagreement": [],
+        "indicative_agreement": [],
+        "indicative_disagreement": [
+          "S11.2"
+        ]
+      },
+      "philosophers": [
+        {
+          "name": "John Searle",
+          "role": "representative",
+          "connection": "Biological naturalism and the Chinese room argument against formal-program sufficiency.",
+          "source_ids": [
+            "SEARLE2017",
+            "SEP_CHR",
+            "SEP_CON"
+          ]
+        },
+        {
+          "name": "David Chalmers",
+          "role": "interlocutor",
+          "connection": "Argues for organizational invariance under natural laws without asserting metaphysical functional sufficiency.",
+          "source_ids": [
+            "CHALMERS1995",
+            "SEP_FUN"
+          ]
+        }
+      ],
+      "supporting_arguments": [
+        {
+          "title": "Mechanism over description",
+          "text": "A formal model of a process can describe it accurately without necessarily reproducing its causal powers.",
+          "source_ids": [
+            "SEP_CHR"
+          ]
+        },
+        {
+          "title": "Continuity with biology",
+          "text": "Neural dependence provides a starting point for understanding consciousness as a feature of living physical systems.",
+          "source_ids": [
+            "SEP_CON",
+            "SEP_CHR"
+          ]
+        }
+      ],
+      "counterarguments": [
+        {
+          "title": "Which causal powers?",
+          "text": "Can the relevant powers be identified independently of declaring that the biological system is conscious?",
+          "source_ids": [
+            "SEP_CHR",
+            "SEP_CON"
+          ]
+        },
+        {
+          "title": "Substrate challenge",
+          "text": "If an artificial system reproduced every relevant causal capacity, what principled basis could exclude consciousness?",
+          "source_ids": [
+            "SEP_FUN",
+            "SEP_CHR"
+          ]
+        }
+      ],
+      "thought_experiment_ids": [
+        "T_ROOM",
+        "T_SILICON"
+      ],
+      "open_problem": "Which causal capacities of living brains are necessary for experience, and can they be realized in nonbiological systems?",
+      "related_theories": [
+        {
+          "standpoint_id": "E05",
+          "relationship": "contrast",
+          "note": "Computational cognition is compatible, but computational sufficiency is contested."
+        },
+        {
+          "standpoint_id": "E04",
+          "relationship": "conditional_overlap",
+          "note": "Causal role matters; whether role alone is enough remains disputed."
+        }
+      ],
+      "source_ids": [
+        "SEP_CHR",
+        "SEP_CON",
+        "SEP_FUN",
+        "SEARLE2017",
+        "CHALMERS1995",
+        "SEP_MUL"
+      ],
+      "editorial_status": "draft_for_expert_review"
+    },
+    "E08": {
+      "id": "E08",
+      "name": "Enactivism",
+      "axis": "Explanatory",
+      "family": "Organism–Environment",
+      "definition": "Cognition is partly constituted by the embodied activity through which an organism engages with its environment.",
+      "scope_note": "Enactivism comes in several forms. The assessed claim is stronger than saying that environments influence cognition, but it does not settle the status of internal representation.",
+      "operational_scope": "Operational constitutive organism-environment interaction in mental processes; distinct from mere external influence. Related embodied accounts may also endorse it.",
+      "core_propositions": [
+        "Embodiment and sensorimotor engagement can be constituents of cognitive processes.",
+        "An isolated brain-description may omit aspects essential to some cognition."
+      ],
+      "assignment_gate": "S14.1 agree; S14.2 is supportive but not sufficient alone",
+      "specific_assignment": "conditional_on_gate",
+      "model_predictions": {
+        "constitutive_agreement": [
+          "S14.1"
+        ],
+        "constitutive_disagreement": [],
+        "indicative_agreement": [
+          "S14.2"
+        ],
+        "indicative_disagreement": []
+      },
+      "philosophers": [
+        {
+          "name": "Francisco Varela",
+          "role": "representative",
+          "connection": "Co-author of The Embodied Mind and a founder of modern enactive cognitive science.",
+          "source_ids": [
+            "SEP_EMB"
+          ]
+        },
+        {
+          "name": "Evan Thompson",
+          "role": "representative",
+          "connection": "Develops enactive approaches linking life, mind and experience.",
+          "source_ids": [
+            "SEP_EMB"
+          ]
+        }
+      ],
+      "supporting_arguments": [
+        {
+          "title": "Perceptual engagement",
+          "text": "Abilities to explore and respond may help constitute perceptual capacities rather than merely supply data to them.",
+          "source_ids": [
+            "SEP_EMB"
+          ]
+        },
+        {
+          "title": "Organism-relative meaning",
+          "text": "What matters to a living agent depends on its capacities, needs and available actions; an enactive account can make this relation central.",
+          "source_ids": [
+            "SEP_EMB"
+          ]
+        }
+      ],
+      "counterarguments": [
+        {
+          "title": "Constitution versus influence",
+          "text": "What differentiates a constitutive environmental relation from a causal input to an otherwise internal cognitive process?",
+          "source_ids": [
+            "SEP_EMB"
+          ]
+        },
+        {
+          "title": "Offline cognition",
+          "text": "How does the theory handle imagery, dreaming or abstract reasoning when immediate sensorimotor engagement is minimal?",
+          "source_ids": [
+            "SEP_EMB"
+          ]
+        }
+      ],
+      "thought_experiment_ids": [
+        "T_REACH"
+      ],
+      "open_problem": "Which aspects of cognition require active engagement and which can proceed independently of it?",
+      "related_theories": [
+        {
+          "standpoint_id": "E05",
+          "relationship": "conditional_overlap",
+          "note": "Some embodied accounts are computational; enactive approaches vary."
+        },
+        {
+          "standpoint_id": "E06",
+          "relationship": "conditional_overlap",
+          "note": "Some enactivists reject internal representations while others permit roles for them."
+        }
+      ],
+      "source_ids": [
+        "SEP_EMB",
+        "SEP_COM",
+        "SEP_REP"
+      ],
+      "editorial_status": "draft_for_expert_review"
+    },
+    "C01": {
+      "id": "C01",
+      "name": "Interactionism",
+      "axis": "Complementary",
+      "family": "Mental Causation",
+      "definition": "Mental events can cause physical changes, and physical events can cause mental changes, in a dualist account.",
+      "scope_note": "Bidirectional mental efficacy within physicalism does not by itself establish dualist interactionism. The ontology must be considered separately.",
+      "operational_scope": "Bidirectional mental-physical causation as a dualist causal commitment, not mere mental efficacy in physicalism.",
+      "core_propositions": [
+        "Causation can run from physical to mental events.",
+        "Causation can run from mental to physical events under the dualist reading."
+      ],
+      "assignment_gate": "S15.1 and S15.2 agree plus independent evidence of ontological distinction; otherwise only causal efficacy",
+      "specific_assignment": "conditional_on_gate",
+      "model_predictions": {
+        "constitutive_agreement": [
+          "S15.1",
+          "S15.2"
+        ],
+        "constitutive_disagreement": [
+          "S15.3"
+        ],
+        "indicative_agreement": [],
+        "indicative_disagreement": [
+          "V01.2"
+        ]
+      },
+      "philosophers": [
+        {
+          "name": "René Descartes",
+          "role": "historical_related",
+          "connection": "Classical discussion of reciprocal causation between mind and body.",
+          "source_ids": [
+            "SEP_DUA"
+          ]
+        },
+        {
+          "name": "Karl Popper",
+          "role": "representative",
+          "connection": "With John Eccles defended an interactionist view of mind and brain.",
+          "source_ids": [
+            "SEP_DUA",
+            "SEP_MCA"
+          ]
+        }
+      ],
+      "supporting_arguments": [
+        {
+          "title": "Agency",
+          "text": "If irreducible decisions are causes of actions, the account preserves a robust role for mental agency.",
+          "source_ids": [
+            "SEP_MCA",
+            "SEP_DUA"
+          ]
+        },
+        {
+          "title": "Reciprocal dependence",
+          "text": "The model accommodates brain-induced experiences and actions resulting from intentions as genuinely two-way causal relations.",
+          "source_ids": [
+            "SEP_DUA"
+          ]
+        }
+      ],
+      "counterarguments": [
+        {
+          "title": "Physical completeness",
+          "text": "If every physical effect has a sufficient physical cause, how is an irreducible mental cause integrated without redundancy?",
+          "source_ids": [
+            "SEP_MCA"
+          ]
+        },
+        {
+          "title": "Mechanism",
+          "text": "Can a specific causal relationship between different ontological kinds be stated and tested?",
+          "source_ids": [
+            "SEP_DUA"
+          ]
+        }
+      ],
+      "thought_experiment_ids": [
+        "T_ACTION"
+      ],
+      "open_problem": "What laws or mechanisms account for reciprocal causation without unexplained duplication?",
+      "related_theories": [
+        {
+          "standpoint_id": "O09",
+          "relationship": "conditional_overlap",
+          "note": "Substance dualism can be interactionist."
+        },
+        {
+          "standpoint_id": "O10",
+          "relationship": "conditional_overlap",
+          "note": "Property dualists can defend mental efficacy."
+        },
+        {
+          "standpoint_id": "C02",
+          "relationship": "contrast",
+          "note": "Epiphenomenalism rejects mental-to-physical efficacy."
+        },
+        {
+          "standpoint_id": "C03",
+          "relationship": "contrast",
+          "note": "Parallelism rejects both cross-domain directions."
+        }
+      ],
+      "source_ids": [
+        "SEP_DUA",
+        "SEP_MCA"
+      ],
+      "editorial_status": "draft_for_expert_review"
+    },
+    "C02": {
+      "id": "C02",
+      "name": "Epiphenomenalism",
+      "axis": "Complementary",
+      "family": "Mental Causation",
+      "definition": "Physical processes cause mental events, whereas mental events do not themselves cause physical changes.",
+      "scope_note": "Mindstance tests the stated asymmetry, not all historical varieties or claims about every kind of mental causation.",
+      "operational_scope": "Physical-to-mental causation without mental-to-physical causation in the scope being assessed.",
+      "core_propositions": [
+        "Mental states can be effects of physical processes.",
+        "In the assessed scope, they have no physical causal effects."
+      ],
+      "assignment_gate": "S15.1 disagree and S15.2 agree; distinguish all mental events from qualia-only version",
+      "specific_assignment": "conditional_on_gate",
+      "model_predictions": {
+        "constitutive_agreement": [
+          "S15.2"
+        ],
+        "constitutive_disagreement": [
+          "S15.1",
+          "S15.3"
+        ],
+        "indicative_agreement": [],
+        "indicative_disagreement": []
+      },
+      "philosophers": [
+        {
+          "name": "Thomas H. Huxley",
+          "role": "historical_related",
+          "connection": "His automaton analogy treats conscious events as products of physical processes without corresponding physical efficacy.",
+          "source_ids": [
+            "SEP_EPI"
+          ]
+        },
+        {
+          "name": "Frank Jackson",
+          "role": "historical_related",
+          "connection": "Early work defended epiphenomenal qualia; later work rejected the underlying anti-physicalist conclusion.",
+          "source_ids": [
+            "SEP_KNO",
+            "SEP_EPI"
+          ]
+        }
+      ],
+      "supporting_arguments": [
+        {
+          "title": "Causal compatibility",
+          "text": "Irreducible experience could exist without introducing a further physical cause that competes with a complete physical explanation.",
+          "source_ids": [
+            "SEP_EPI",
+            "SEP_MCA"
+          ]
+        },
+        {
+          "title": "Dependence without efficacy",
+          "text": "The account separates the systematic dependence of experience on physical changes from the possibility that experience produces effects.",
+          "source_ids": [
+            "SEP_EPI"
+          ]
+        }
+      ],
+      "counterarguments": [
+        {
+          "title": "Knowledge of experience",
+          "text": "If experiences never affect physical events, why do our physical reports track the experiences they describe?",
+          "source_ids": [
+            "SEP_EPI"
+          ]
+        },
+        {
+          "title": "Evolution and agency",
+          "text": "Why would experiences correspond to adaptive behaviour and apparent decisions if their phenomenal character has no efficacy?",
+          "source_ids": [
+            "SEP_EPI"
+          ]
+        }
+      ],
+      "thought_experiment_ids": [
+        "T_WHISTLE",
+        "T_ACTION"
+      ],
+      "open_problem": "What connects the content of a report about experience with the experience itself in an epiphenomenalist account?",
+      "related_theories": [
+        {
+          "standpoint_id": "C01",
+          "relationship": "contrast",
+          "note": "Rejects mental-to-physical efficacy."
+        },
+        {
+          "standpoint_id": "C03",
+          "relationship": "contrast",
+          "note": "Allows physical-to-mental causation where strict parallelism does not."
+        },
+        {
+          "standpoint_id": "O10",
+          "relationship": "conditional_overlap",
+          "note": "Some property-dualist accounts are epiphenomenalist."
+        }
+      ],
+      "source_ids": [
+        "SEP_EPI",
+        "SEP_MCA",
+        "SEP_KNO",
+        "SEP_DUA"
+      ],
+      "editorial_status": "draft_for_expert_review"
+    },
+    "C03": {
+      "id": "C03",
+      "name": "Psychophysical Parallelism",
+      "axis": "Complementary",
+      "family": "Mental Causation",
+      "definition": "Mental and physical events correspond systematically without causal influence crossing from either domain to the other.",
+      "scope_note": "The reason for correspondence is unspecified. The assessed commitment must not be conflated with every historical account of pre-established harmony or psychophysical correlation.",
+      "operational_scope": "Mental and physical events correspond without cross-domain causation.",
+      "core_propositions": [
+        "Mental and physical sequences correspond.",
+        "Neither sequence causes changes in the other domain."
+      ],
+      "assignment_gate": "S15.3 agree and neither direction endorsed; verify both S15.1/S15.2 if unresolved",
+      "specific_assignment": "conditional_on_gate",
+      "model_predictions": {
+        "constitutive_agreement": [
+          "S15.3"
+        ],
+        "constitutive_disagreement": [
+          "S15.1",
+          "S15.2"
+        ],
+        "indicative_agreement": [],
+        "indicative_disagreement": []
+      },
+      "philosophers": [
+        {
+          "name": "Gottfried Wilhelm Leibniz",
+          "role": "historical_related",
+          "connection": "Pre-established harmony is a classic model of coordination without direct interaction; his metaphysics differs from simple contemporary parallelism.",
+          "source_ids": [
+            "SEP_LEI"
+          ]
+        },
+        {
+          "name": "Baruch Spinoza",
+          "role": "historical_related",
+          "connection": "A single substance with different attributes is another historical comparison, not a two-substance clockwork model.",
+          "source_ids": [
+            "SEP_NEU",
+            "SEP_DUA"
+          ]
+        }
+      ],
+      "supporting_arguments": [
+        {
+          "title": "No cross-domain mechanism",
+          "text": "A lawful correspondence might avoid positing an unexplained causal transaction between radically different domains.",
+          "source_ids": [
+            "SEP_DUA",
+            "SEP_LEI"
+          ]
+        },
+        {
+          "title": "Systematic coordination",
+          "text": "The account makes room for consistent mental–physical matching while allowing independent descriptions of each sequence.",
+          "source_ids": [
+            "SEP_LEI"
+          ]
+        }
+      ],
+      "counterarguments": [
+        {
+          "title": "Ground of correspondence",
+          "text": "Why do these sequences align so precisely if neither has a causal influence on the other?",
+          "source_ids": [
+            "SEP_DUA",
+            "SEP_LEI"
+          ]
+        },
+        {
+          "title": "Agency and evidence",
+          "text": "How can a parallel account explain the alignment between a decision, a movement and a report about that decision?",
+          "source_ids": [
+            "SEP_MCA",
+            "SEP_DUA"
+          ]
+        }
+      ],
+      "thought_experiment_ids": [
+        "T_CLOCKS",
+        "T_ACTION"
+      ],
+      "open_problem": "What grounds the coordination and distinguishes it from causal interaction or a common underlying event?",
+      "related_theories": [
+        {
+          "standpoint_id": "C01",
+          "relationship": "contrast",
+          "note": "Rejects cross-domain causation in both directions."
+        },
+        {
+          "standpoint_id": "C02",
+          "relationship": "contrast",
+          "note": "Rejects even physical-to-mental causation."
+        },
+        {
+          "standpoint_id": "O07",
+          "relationship": "conditional_overlap",
+          "note": "A shared aspect-based account might explain correspondence without cross-domain causation."
+        }
+      ],
+      "source_ids": [
+        "SEP_DUA",
+        "SEP_LEI",
+        "SEP_MCA",
+        "SEP_NEU"
+      ],
+      "editorial_status": "draft_for_expert_review"
+    },
+    "C04": {
+      "id": "C04",
+      "name": "Illusionism",
+      "axis": "Complementary",
+      "family": "Phenomenal Reality",
+      "definition": "Introspection presents experience as possessing special phenomenal qualities that, understood in the proposed strong sense, do not exist.",
+      "scope_note": "Illusionism is not the claim that no perception, cognitive processing or reports occur. It contests certain interpretations of phenomenal properties; terminology varies across authors.",
+      "operational_scope": "Strong operational phenomenal illusionism: special subjective qualities appear to exist but are mischaracterizations, not genuine properties of that kind.",
+      "core_propositions": [
+        "Experience-related information processing and introspective reports require explanation.",
+        "The special phenomenal properties attributed by introspection need not exist as represented."
+      ],
+      "assignment_gate": "S16.2 agree; clarify what subjective qualities mean in S16.1",
+      "specific_assignment": "conditional_on_gate",
+      "model_predictions": {
+        "constitutive_agreement": [
+          "S16.2"
+        ],
+        "constitutive_disagreement": [],
+        "indicative_agreement": [],
+        "indicative_disagreement": [
+          "S16.1"
+        ]
+      },
+      "philosophers": [
+        {
+          "name": "Keith Frankish",
+          "role": "representative",
+          "connection": "Explicitly formulates and defends illusionism as an account of consciousness.",
+          "source_ids": [
+            "FRANKISH2016"
+          ]
+        },
+        {
+          "name": "Daniel Dennett",
+          "role": "related",
+          "connection": "Critiques traditional conceptions of qualia and develops alternative explanatory strategies.",
+          "source_ids": [
+            "SEP_QUA",
+            "FRANKISH2016"
+          ]
+        }
+      ],
+      "supporting_arguments": [
+        {
+          "title": "Introspective fallibility",
+          "text": "A theory can allow that our self-representations mischaracterize the properties of the processes they track.",
+          "source_ids": [
+            "FRANKISH2016",
+            "SEP_QUA"
+          ]
+        },
+        {
+          "title": "Tractable explanatory target",
+          "text": "Explaining why subjects form and express phenomenal beliefs may allow a mechanism-focused account without introducing disputed properties.",
+          "source_ids": [
+            "FRANKISH2016"
+          ]
+        }
+      ],
+      "counterarguments": [
+        {
+          "title": "The apparent appearance",
+          "text": "If it seems as though there is something it is like to undergo an experience, what is the illusionist’s account of that seeming?",
+          "source_ids": [
+            "SEP_QUA",
+            "FRANKISH2016"
+          ]
+        },
+        {
+          "title": "Explanatory completeness",
+          "text": "Does explaining reports and judgments settle the question of phenomenal character, or leave out the phenomenon that prompted inquiry?",
+          "source_ids": [
+            "SEP_CON",
+            "FRANKISH2016"
+          ]
+        }
+      ],
+      "thought_experiment_ids": [
+        "T_INTRO"
+      ],
+      "open_problem": "Can an account of introspective misrepresentation explain the apparent presence of phenomenal qualities without presupposing them?",
+      "related_theories": [
+        {
+          "standpoint_id": "C05",
+          "relationship": "contrast",
+          "note": "The operational realist claim affirms genuine phenomenal qualities, but both labels depend on the sense of quality."
+        },
+        {
+          "standpoint_id": "O03",
+          "relationship": "conditional_overlap",
+          "note": "Eliminative approaches can target different mental or phenomenal categories."
+        }
+      ],
+      "source_ids": [
+        "FRANKISH2016",
+        "SEP_QUA",
+        "SEP_CON"
+      ],
+      "editorial_status": "draft_for_expert_review"
+    },
+    "C05": {
+      "id": "C05",
+      "name": "Phenomenal Realism",
+      "axis": "Complementary",
+      "family": "Phenomenal Reality",
+      "definition": "There genuinely is a subjective qualitative character to conscious experience.",
+      "scope_note": "This minimal realism does not imply intrinsic, ineffable, nonphysical or causally inert qualia. Many competing ontologies accept some version of the starting point.",
+      "operational_scope": "Operational contrast to strong illusionism: genuine subjective phenomenal qualities of experience exist.",
+      "core_propositions": [
+        "Conscious episodes possess genuine phenomenal character.",
+        "A theory should account for that character rather than dismiss it as wholly absent."
+      ],
+      "assignment_gate": "S16.1 agree; clarify whether ordinary or special qualities are meant",
+      "specific_assignment": "conditional_on_gate",
+      "model_predictions": {
+        "constitutive_agreement": [
+          "S16.1"
+        ],
+        "constitutive_disagreement": [],
+        "indicative_agreement": [],
+        "indicative_disagreement": [
+          "S16.2"
+        ]
+      },
+      "philosophers": [
+        {
+          "name": "Thomas Nagel",
+          "role": "related",
+          "connection": "Emphasizes the subjective character of experience, without thereby fixing a single ontology.",
+          "source_ids": [
+            "SEP_CON",
+            "SEP_QUA"
+          ]
+        },
+        {
+          "name": "David Chalmers",
+          "role": "related",
+          "connection": "Argues that an explanation of functional capacities may leave a further phenomenal question.",
+          "source_ids": [
+            "SEP_CON",
+            "SEP_ZOM"
+          ]
+        }
+      ],
+      "supporting_arguments": [
+        {
+          "title": "First-person evidence",
+          "text": "The occurrence of experience seems to supply data about consciousness that a theory needs to address.",
+          "source_ids": [
+            "SEP_CON",
+            "SEP_QUA"
+          ]
+        },
+        {
+          "title": "Distinct explanatory aim",
+          "text": "Describing discrimination and reporting may leave a further question about the character of those episodes.",
+          "source_ids": [
+            "SEP_CON"
+          ]
+        }
+      ],
+      "counterarguments": [
+        {
+          "title": "Fallible characterization",
+          "text": "What justifies the move from reports of felt character to the existence of particular properties as characterized by introspection?",
+          "source_ids": [
+            "SEP_QUA",
+            "FRANKISH2016"
+          ]
+        },
+        {
+          "title": "Conceptual inflation",
+          "text": "Is realism here only a minimal claim about experience, or does it import controversial assumptions about private intrinsic properties?",
+          "source_ids": [
+            "SEP_QUA"
+          ]
+        }
+      ],
+      "thought_experiment_ids": [
+        "T_INTRO",
+        "T_MARY"
+      ],
+      "open_problem": "What is the least metaphysically loaded account of phenomenal character that does justice to experience?",
+      "related_theories": [
+        {
+          "standpoint_id": "C04",
+          "relationship": "contrast",
+          "note": "Strong illusionism contests the relevant phenomenal-property conception."
+        },
+        {
+          "standpoint_id": "O01",
+          "relationship": "conditional_overlap",
+          "note": "Realism about experience can coexist with physicalism."
+        },
+        {
+          "standpoint_id": "O10",
+          "relationship": "conditional_overlap",
+          "note": "It can also motivate property-dualist arguments, without entailing dualism."
+        }
+      ],
+      "source_ids": [
+        "SEP_CON",
+        "SEP_QUA",
+        "FRANKISH2016",
+        "SEP_ZOM",
+        "SEP_KNO"
+      ],
+      "editorial_status": "draft_for_expert_review"
+    },
+    "C06": {
+      "id": "C06",
+      "name": "Mysterianism",
+      "axis": "Complementary",
+      "family": "Epistemic Limits",
+      "definition": "The explanatory problem of consciousness may be permanently beyond human cognitive capacities.",
+      "scope_note": "The modal wording in the existing question bank is only suggestive. Mysterianism about a human explanatory limit is stronger than acknowledging current ignorance, and does not imply a supernatural ontology.",
+      "operational_scope": "Human cognitive limitations may render the explanatory problem of consciousness permanently insoluble; S17.1 is modal and weak.",
+      "core_propositions": [
+        "Human cognitive access may be structurally limited.",
+        "A natural explanation could exist even if humans cannot understand it."
+      ],
+      "assignment_gate": "S17.1 agreement supports tentative affinity only; stronger in-principle claim needed",
+      "specific_assignment": "exploratory_only",
+      "model_predictions": {
+        "constitutive_agreement": [],
+        "constitutive_disagreement": [],
+        "indicative_agreement": [
+          "S17.1"
+        ],
+        "indicative_disagreement": []
+      },
+      "philosophers": [
+        {
+          "name": "Colin McGinn",
+          "role": "representative",
+          "connection": "Develops a cognitive-closure account of the mind–body problem.",
+          "source_ids": [
+            "MCGINN1989",
+            "SEP_CON"
+          ]
+        },
+        {
+          "name": "Joseph Levine",
+          "role": "interlocutor",
+          "connection": "The explanatory gap identifies a problem without itself establishing permanent cognitive closure.",
+          "source_ids": [
+            "SEP_CON"
+          ]
+        }
+      ],
+      "supporting_arguments": [
+        {
+          "title": "Limits are possible",
+          "text": "A capacity-limited species need not possess the conceptual resources to understand every objectively intelligible relationship.",
+          "source_ids": [
+            "MCGINN1989"
+          ]
+        },
+        {
+          "title": "Dissociation of ontology and knowledge",
+          "text": "A naturalistic metaphysics may be true even if we lack a satisfying explanatory model of consciousness.",
+          "source_ids": [
+            "MCGINN1989",
+            "SEP_CON"
+          ]
+        }
+      ],
+      "counterarguments": [
+        {
+          "title": "Permanent versus temporary",
+          "text": "What could justify a claim about the maximum reach of future human cognition rather than the limitations of present methods?",
+          "source_ids": [
+            "MCGINN1989",
+            "SEP_CON"
+          ]
+        },
+        {
+          "title": "Meta-epistemic problem",
+          "text": "How can a thinker know which concept is inaccessible, or that no alternative explanatory route can succeed?",
+          "source_ids": [
+            "MCGINN1989",
+            "SEP_CON"
+          ]
+        }
+      ],
+      "thought_experiment_ids": [
+        "T_LIMIT"
+      ],
+      "open_problem": "What evidence could distinguish cognitive closure from a difficult but ultimately solvable problem?",
+      "related_theories": [
+        {
+          "standpoint_id": "C07",
+          "relationship": "related",
+          "note": "Suspending judgment need not assert any permanent limit."
+        },
+        {
+          "standpoint_id": "O01",
+          "relationship": "conditional_overlap",
+          "note": "Mysterianism is compatible with a naturalistic ontology without demonstrating it."
+        }
+      ],
+      "source_ids": [
+        "MCGINN1989",
+        "SEP_CON"
+      ],
+      "editorial_status": "draft_for_expert_review"
+    },
+    "C07": {
+      "id": "C07",
+      "name": "Metaphysical Agnosticism",
+      "axis": "Complementary",
+      "family": "Epistemic Limits",
+      "definition": "One deliberately withholds endorsement of a metaphysical account of mind because the available reasons are judged insufficient.",
+      "scope_note": "This is local, reflective suspension of judgment, not global skepticism, indifference, or the mere selection of Not sure. It does not require that the question is permanently insoluble.",
+      "operational_scope": "Reflective withholding of endorsement of a metaphysical theory owing to insufficient reasons, not just an unanswered question.",
+      "core_propositions": [
+        "Competing accounts may remain insufficiently justified.",
+        "Withholding judgment is a considered epistemic commitment."
+      ],
+      "assignment_gate": "S17.2 or V05.2 agree; do not infer agnosticism from Not sure alone",
+      "specific_assignment": "conditional_on_gate",
+      "model_predictions": {
+        "constitutive_agreement": [
+          "S17.2",
+          "V05.2"
+        ],
+        "constitutive_disagreement": [],
+        "indicative_agreement": [],
+        "indicative_disagreement": []
+      },
+      "philosophers": [
+        {
+          "name": "Sextus Empiricus",
+          "role": "historical_related",
+          "connection": "Pyrrhonian suspension of judgment offers a historical model of withholding assent, broader than this local commitment.",
+          "source_ids": [
+            "SEP_SKE"
+          ]
+        },
+        {
+          "name": "David Hume",
+          "role": "related",
+          "connection": "Skeptical scrutiny of metaphysical inference provides a related philosophical attitude, not the exact present label.",
+          "source_ids": [
+            "SEP_SKE",
+            "SEP_IDE"
+          ]
+        }
+      ],
+      "supporting_arguments": [
+        {
+          "title": "Underdetermination",
+          "text": "If available evidence is explained by several competing accounts, the evidence alone may not warrant a unique choice.",
+          "source_ids": [
+            "SEP_SKE",
+            "SEP_CON"
+          ]
+        },
+        {
+          "title": "Intellectual restraint",
+          "text": "A provisional suspension can preserve openness to new arguments and avoid committing more strongly than the reasons support.",
+          "source_ids": [
+            "SEP_SKE"
+          ]
+        }
+      ],
+      "counterarguments": [
+        {
+          "title": "Justified provisional choice",
+          "text": "Can simplicity, explanatory power or coherence rationally favor one account even without conclusive evidence?",
+          "source_ids": [
+            "SEP_CON",
+            "SEP_SKE"
+          ]
+        },
+        {
+          "title": "Criteria of sufficiency",
+          "text": "What would count as enough evidence to move from suspension to confidence, and are those standards applied consistently?",
+          "source_ids": [
+            "SEP_SKE"
+          ]
+        }
+      ],
+      "thought_experiment_ids": [
+        "T_SUSPEND"
+      ],
+      "open_problem": "What new argument or evidence would make adopting a metaphysical position reasonable?",
+      "related_theories": [
+        {
+          "standpoint_id": "C06",
+          "relationship": "contrast",
+          "note": "Agnosticism does not assert permanent cognitive closure."
+        },
+        {
+          "standpoint_id": "C05",
+          "relationship": "conditional_overlap",
+          "note": "One can affirm the reality of experience while suspending metaphysical judgment."
+        }
+      ],
+      "source_ids": [
+        "SEP_SKE",
+        "SEP_CON",
+        "SEP_IDE"
+      ],
+      "editorial_status": "draft_for_expert_review"
+    }
+  },
+  "thought_experiments": {
+    "T_MARY": {
+      "id": "T_MARY",
+      "title": "Mary’s room",
+      "kind": "classic",
+      "scenario": "A scientist has complete physical knowledge of colour vision but has lived without seeing colours. She sees red for the first time.",
+      "question": "Does she acquire a previously unknown fact, an ability, a new acquaintance, or something else?",
+      "source_ids": [
+        "SEP_KNO"
+      ],
+      "origin": "Frank Jackson’s knowledge argument; adapted in original language"
+    },
+    "T_ZOMBIE": {
+      "id": "T_ZOMBIE",
+      "title": "Philosophical zombie",
+      "kind": "classic",
+      "scenario": "Suppose that a person’s physical structure and behaviour are duplicated exactly, yet the duplicate has no conscious life.",
+      "question": "Is this description coherent, metaphysically possible, or merely imaginable?",
+      "source_ids": [
+        "SEP_ZOM"
+      ],
+      "origin": "Philosophical zombie argument; associated especially with David Chalmers"
+    },
+    "T_LIFE": {
+      "id": "T_LIFE",
+      "title": "Conway’s Game of Life",
+      "kind": "model_analogy",
+      "scenario": "In a grid whose cells follow simple local rules, a moving pattern appears and persists across several updates.",
+      "question": "Does the pattern require new fundamental powers, or does a higher-level description suffice?",
+      "source_ids": [
+        "SEP_EME",
+        "BEDAU1997"
+      ],
+      "origin": "Conway’s cellular automaton; Bedau uses it to illustrate weak emergence"
+    },
+    "T_SILICON": {
+      "id": "T_SILICON",
+      "title": "A different physical substrate",
+      "kind": "original_variant",
+      "scenario": "Imagine an organism and an artificial system with very different internal materials but the same relevant causal organization.",
+      "question": "Must both have the same mental state? What additional facts would be necessary?",
+      "source_ids": [
+        "SEP_FUN",
+        "SEP_MUL"
+      ],
+      "origin": "Mindstance variant of multiple-realizability cases"
+    },
+    "T_ROOM": {
+      "id": "T_ROOM",
+      "title": "The Chinese room",
+      "kind": "classic",
+      "scenario": "A person follows an extensive instruction book to produce appropriate Chinese responses without knowing Chinese.",
+      "question": "Does understanding belong to the person, the whole system, neither, or something else?",
+      "source_ids": [
+        "SEP_CHR"
+      ],
+      "origin": "John Searle’s 1980 argument; adapted in original language"
+    },
+    "T_SPECTRUM": {
+      "id": "T_SPECTRUM",
+      "title": "Inverted spectrum",
+      "kind": "classic",
+      "scenario": "Imagine two people who discriminate and name colours in identical ways, but whose colour experiences appear systematically reversed relative to each other.",
+      "question": "Is such a difference possible without a difference in behaviour, functional role, or representational content?",
+      "source_ids": [
+        "SEP_QUA",
+        "SEP_FUN",
+        "SEP_REP"
+      ],
+      "origin": "Inverted-qualia family of thought experiments"
+    },
+    "T_WHISTLE": {
+      "id": "T_WHISTLE",
+      "title": "The steam whistle",
+      "kind": "classic_analogy",
+      "scenario": "A locomotive’s motion produces the sound of a whistle; the sound itself does not drive the wheels.",
+      "question": "Could consciousness relate to brain activity in an analogous way? Where does the analogy break down?",
+      "source_ids": [
+        "SEP_EPI"
+      ],
+      "origin": "Analogy associated with Thomas H. Huxley"
+    },
+    "T_CLOCKS": {
+      "id": "T_CLOCKS",
+      "title": "Two synchronized clocks",
+      "kind": "original_variant",
+      "scenario": "Two clocks keep the same time although neither transmits a signal to the other.",
+      "question": "Could one underlying order coordinate mental and bodily events without direct mutual causation?",
+      "source_ids": [
+        "SEP_LEI",
+        "SEP_DUA"
+      ],
+      "origin": "Mindstance variant of the parallelism/pre-established-harmony analogy"
+    },
+    "T_ROOM_EMPTY": {
+      "id": "T_ROOM_EMPTY",
+      "title": "The unobserved garden",
+      "kind": "original",
+      "scenario": "A garden is unvisited by humans and animals for a year. When a visitor returns, the plants have changed in orderly ways.",
+      "question": "What makes the garden’s existence and history determinate during the absence of finite observers?",
+      "source_ids": [
+        "SEP_BER",
+        "SEP_IDE"
+      ],
+      "origin": "Mindstance original pedagogical scenario"
+    },
+    "T_TWO_VIEWS": {
+      "id": "T_TWO_VIEWS",
+      "title": "Two descriptions of one event",
+      "kind": "original",
+      "scenario": "A person feels a sudden pain while a scanner records a neural process. Both observations recur with a stable relationship.",
+      "question": "Do these descriptions identify one event, two properties, or two aspects of one reality? What would distinguish them?",
+      "source_ids": [
+        "SEP_NEU",
+        "SEP_IDT",
+        "SEP_DUA"
+      ],
+      "origin": "Mindstance original pedagogical scenario"
+    },
+    "T_STRUCT": {
+      "id": "T_STRUCT",
+      "title": "Two worlds with the same physics",
+      "kind": "original",
+      "scenario": "Imagine two possible worlds with the same physical equations and causal relations, but with allegedly different intrinsic natures underlying those relations.",
+      "question": "Could their inhabitants differ in consciousness, and what would count as evidence of that difference?",
+      "source_ids": [
+        "SEP_RUS"
+      ],
+      "origin": "Mindstance original pedagogical scenario"
+    },
+    "T_GROUP": {
+      "id": "T_GROUP",
+      "title": "Many small perspectives",
+      "kind": "original",
+      "scenario": "Suppose several elementary subjects each have a minimal experience while participating in a single organized system.",
+      "question": "What would make the system a new unified subject rather than a collection of subjects?",
+      "source_ids": [
+        "SEP_PAN"
+      ],
+      "origin": "Mindstance original pedagogical scenario"
+    },
+    "T_PROTO": {
+      "id": "T_PROTO",
+      "title": "The ingredients without experience",
+      "kind": "original",
+      "scenario": "Imagine basic properties that are not experiences, but whose special organization is claimed to constitute a conscious state.",
+      "question": "Can you specify a noncircular reason why these ingredients yield experience rather than merely calling them proto-conscious?",
+      "source_ids": [
+        "SEP_PAN",
+        "SEP_RUS"
+      ],
+      "origin": "Mindstance original pedagogical scenario"
+    },
+    "T_COSMOS": {
+      "id": "T_COSMOS",
+      "title": "One whole, many minds",
+      "kind": "original",
+      "scenario": "Suppose the cosmos has one fundamental conscious perspective, while two organisms have private and apparently separate experiences.",
+      "question": "What would distinguish the organisms as genuine subjects within or dependent on the cosmic subject?",
+      "source_ids": [
+        "SEP_PAN"
+      ],
+      "origin": "Mindstance original pedagogical scenario"
+    },
+    "T_THREE": {
+      "id": "T_THREE",
+      "title": "A third fundamental kind",
+      "kind": "original",
+      "scenario": "A proposed theory contains physical processes, mental properties and a third irreducible kind that is neither of those. It fits the same observations as a simpler theory.",
+      "question": "What would show that the third kind is necessary rather than a useful additional description?",
+      "source_ids": [
+        "SEP_CAT",
+        "SEP_EME"
+      ],
+      "origin": "Mindstance original pedagogical scenario"
+    },
+    "T_NOVEL": {
+      "id": "T_NOVEL",
+      "title": "New powers in an organized system",
+      "kind": "original",
+      "scenario": "A system becomes conscious upon reaching a particular organization. Consider a model in which this event brings causal powers absent from the laws governing its constituents.",
+      "question": "What would distinguish genuinely new laws from an incomplete model of the constituents?",
+      "source_ids": [
+        "SEP_EME",
+        "SEP_MCA"
+      ],
+      "origin": "Mindstance original pedagogical scenario"
+    },
+    "T_ACTION": {
+      "id": "T_ACTION",
+      "title": "An intention and a movement",
+      "kind": "original",
+      "scenario": "You decide to raise your hand. A complete-looking neural account specifies a sufficient physical cause of the movement.",
+      "question": "Does the decision add another cause, describe the same process differently, or play no causal role?",
+      "source_ids": [
+        "SEP_MCA",
+        "SEP_DUA"
+      ],
+      "origin": "Mindstance original pedagogical scenario"
+    },
+    "T_REPLACE": {
+      "id": "T_REPLACE",
+      "title": "A revised psychology",
+      "kind": "original",
+      "scenario": "A future science predicts and explains behaviour with a vocabulary that contains no kind directly matching our everyday concept of belief.",
+      "question": "Has belief been reduced, replaced, or shown not to exist as previously conceived?",
+      "source_ids": [
+        "SEP_ELI"
+      ],
+      "origin": "Mindstance original pedagogical scenario"
+    },
+    "T_CONTENT": {
+      "id": "T_CONTENT",
+      "title": "One object, two experiences",
+      "kind": "original",
+      "scenario": "Two observers accurately represent the colour and shape of the same surface, yet one reports a different qualitative character.",
+      "question": "Would an additional difference in representation, attention or mode of perception be needed, or can phenomenal character vary independently?",
+      "source_ids": [
+        "SEP_REP",
+        "SEP_QUA"
+      ],
+      "origin": "Mindstance original pedagogical scenario"
+    },
+    "T_REACH": {
+      "id": "T_REACH",
+      "title": "Perception through action",
+      "kind": "original",
+      "scenario": "Two agents have the same initial sensory input; only one can explore the surroundings and use movement to uncover new information.",
+      "question": "Is their access to a world constituted by active exploration, or does action merely provide input to an internal cognitive process?",
+      "source_ids": [
+        "SEP_EMB"
+      ],
+      "origin": "Mindstance original pedagogical scenario"
+    },
+    "T_INTRO": {
+      "id": "T_INTRO",
+      "title": "The fallible inner observer",
+      "kind": "original",
+      "scenario": "A person’s introspective reports systematically suggest that experience has a simple private quality. A model explains the reports through internal self-representation.",
+      "question": "Would the model explain the quality itself, explain a mistaken belief about it, or leave another phenomenon unexplained?",
+      "source_ids": [
+        "SEP_QUA",
+        "FRANKISH2016"
+      ],
+      "origin": "Mindstance original pedagogical scenario"
+    },
+    "T_LIMIT": {
+      "id": "T_LIMIT",
+      "title": "The missing concept",
+      "kind": "original",
+      "scenario": "Imagine an intelligent species that can predict all neural reports of experience but lacks a concept required to understand their connection with consciousness.",
+      "question": "How could the species distinguish a permanent cognitive limit from a temporary limitation of its current theories?",
+      "source_ids": [
+        "SEP_CON",
+        "MCGINN1989"
+      ],
+      "origin": "Mindstance original pedagogical scenario"
+    },
+    "T_SUSPEND": {
+      "id": "T_SUSPEND",
+      "title": "Underdetermined evidence",
+      "kind": "original",
+      "scenario": "Two metaphysical accounts explain all the observations available to you, but rely on different theoretical assumptions.",
+      "question": "What would justify choosing between them, and when would withholding judgment be the more appropriate response?",
+      "source_ids": [
+        "SEP_SKE",
+        "SEP_CON"
+      ],
+      "origin": "Mindstance original pedagogical scenario"
+    }
+  },
+  "sources": {
+    "SEP_PHY": {
+      "title": "Physicalism",
+      "publication": "Stanford Encyclopedia of Philosophy",
+      "type": "academic_encyclopedia",
+      "url": "https://plato.stanford.edu/entries/physicalism/",
+      "focus": "Varieties of physicalism; completeness; objections and arguments",
+      "accessed": "2026-12-25"
+    },
+    "SEP_ELI": {
+      "title": "Eliminative Materialism",
+      "publication": "Stanford Encyclopedia of Philosophy",
+      "type": "academic_encyclopedia",
+      "url": "https://plato.stanford.edu/entries/materialism-eliminative/",
+      "focus": "Theory change, folk psychology and objections",
+      "accessed": "2026-12-25"
+    },
+    "SEP_IDE": {
+      "title": "Idealism",
+      "publication": "Stanford Encyclopedia of Philosophy",
+      "type": "academic_encyclopedia",
+      "url": "https://plato.stanford.edu/entries/idealism/",
+      "focus": "Metaphysical idealism and historical varieties",
+      "accessed": "2026-12-25"
+    },
+    "SEP_NEU": {
+      "title": "Neutral Monism",
+      "publication": "Stanford Encyclopedia of Philosophy",
+      "type": "academic_encyclopedia",
+      "url": "https://plato.stanford.edu/entries/neutral-monism/",
+      "focus": "Neutrality, historical accounts, dual-aspect distinction and objections",
+      "accessed": "2026-12-25"
+    },
+    "SEP_RUS": {
+      "title": "Russellian Monism",
+      "publication": "Stanford Encyclopedia of Philosophy",
+      "type": "academic_encyclopedia",
+      "url": "https://plato.stanford.edu/entries/russellian-monism/",
+      "focus": "Structural physics, intrinsic properties, varieties and objections",
+      "accessed": "2026-12-25"
+    },
+    "SEP_DUA": {
+      "title": "Dualism",
+      "publication": "Stanford Encyclopedia of Philosophy",
+      "type": "academic_encyclopedia",
+      "url": "https://plato.stanford.edu/entries/dualism/",
+      "focus": "Substance/property dualism; causal relations and arguments",
+      "accessed": "2026-12-25"
+    },
+    "SEP_PAN": {
+      "title": "Panpsychism",
+      "publication": "Stanford Encyclopedia of Philosophy",
+      "type": "academic_encyclopedia",
+      "url": "https://plato.stanford.edu/entries/panpsychism/",
+      "focus": "Panprotopsychism; micropsychism and cosmopsychism; combination problem",
+      "accessed": "2026-12-25"
+    },
+    "SEP_IDT": {
+      "title": "The Mind/Brain Identity Theory",
+      "publication": "Stanford Encyclopedia of Philosophy",
+      "type": "academic_encyclopedia",
+      "url": "https://plato.stanford.edu/entries/mind-identity/",
+      "focus": "Historical identity theorists, type/token distinction and objections",
+      "accessed": "2026-12-25"
+    },
+    "SEP_EME": {
+      "title": "Emergent Properties",
+      "publication": "Stanford Encyclopedia of Philosophy",
+      "type": "academic_encyclopedia",
+      "url": "https://plato.stanford.edu/entries/properties-emergent/",
+      "focus": "Weak and strong emergence, mental causation and contested cases",
+      "accessed": "2026-12-25"
+    },
+    "SEP_FUN": {
+      "title": "Functionalism",
+      "publication": "Stanford Encyclopedia of Philosophy",
+      "type": "academic_encyclopedia",
+      "url": "https://plato.stanford.edu/entries/functionalism/",
+      "focus": "Variants, functional realization and qualia objections",
+      "accessed": "2026-12-25"
+    },
+    "SEP_COM": {
+      "title": "The Computational Theory of Mind",
+      "publication": "Stanford Encyclopedia of Philosophy",
+      "type": "academic_encyclopedia",
+      "url": "https://plato.stanford.edu/entries/computational-mind/",
+      "focus": "Classical and alternative computational approaches; challenges",
+      "accessed": "2026-12-25"
+    },
+    "SEP_REP": {
+      "title": "Representational Theories of Consciousness",
+      "publication": "Stanford Encyclopedia of Philosophy",
+      "type": "academic_encyclopedia",
+      "url": "https://plato.stanford.edu/entries/consciousness-representational/",
+      "focus": "Grades of representation, transparency and objections",
+      "accessed": "2026-12-25"
+    },
+    "SEP_CHR": {
+      "title": "The Chinese Room Argument",
+      "publication": "Stanford Encyclopedia of Philosophy",
+      "type": "academic_encyclopedia",
+      "url": "https://plato.stanford.edu/entries/chinese-room/",
+      "focus": "Searle, syntax and semantics, replies to the argument",
+      "accessed": "2026-12-25"
+    },
+    "SEP_EMB": {
+      "title": "Embodied Cognition",
+      "publication": "Stanford Encyclopedia of Philosophy",
+      "type": "academic_encyclopedia",
+      "url": "https://plato.stanford.edu/entries/embodied-cognition/",
+      "focus": "Embodiment, enactivism and explanatory distinctions",
+      "accessed": "2026-12-25"
+    },
+    "SEP_EPI": {
+      "title": "Epiphenomenalism",
+      "publication": "Stanford Encyclopedia of Philosophy",
+      "type": "academic_encyclopedia",
+      "url": "https://plato.stanford.edu/entries/epiphenomenalism/",
+      "focus": "Arguments, history and challenges to causal inefficacy",
+      "accessed": "2026-12-25"
+    },
+    "SEP_QUA": {
+      "title": "Qualia",
+      "publication": "Stanford Encyclopedia of Philosophy",
+      "type": "academic_encyclopedia",
+      "url": "https://plato.stanford.edu/entries/qualia/",
+      "focus": "Different conceptions of qualitative character and arguments",
+      "accessed": "2026-12-25"
+    },
+    "SEP_CON": {
+      "title": "Consciousness",
+      "publication": "Stanford Encyclopedia of Philosophy",
+      "type": "academic_encyclopedia",
+      "url": "https://plato.stanford.edu/entries/consciousness/",
+      "focus": "Phenomenality, explanatory gap, limits and theories",
+      "accessed": "2026-12-25"
+    },
+    "SEP_SKE": {
+      "title": "Skepticism",
+      "publication": "Stanford Encyclopedia of Philosophy",
+      "type": "academic_encyclopedia",
+      "url": "https://plato.stanford.edu/entries/skepticism/",
+      "focus": "Suspension of judgment and skeptical arguments; wider than local agnosticism",
+      "accessed": "2026-12-25"
+    },
+    "SEP_KNO": {
+      "title": "Qualia: The Knowledge Argument",
+      "publication": "Stanford Encyclopedia of Philosophy",
+      "type": "academic_encyclopedia",
+      "url": "https://plato.stanford.edu/entries/qualia-knowledge/",
+      "focus": "Mary, physicalism and replies",
+      "accessed": "2026-12-25"
+    },
+    "SEP_ZOM": {
+      "title": "Zombies",
+      "publication": "Stanford Encyclopedia of Philosophy",
+      "type": "academic_encyclopedia",
+      "url": "https://plato.stanford.edu/entries/zombies/",
+      "focus": "Conceivability, possibility and physicalism",
+      "accessed": "2026-12-25"
+    },
+    "SEP_MCA": {
+      "title": "Mental Causation",
+      "publication": "Stanford Encyclopedia of Philosophy",
+      "type": "academic_encyclopedia",
+      "url": "https://plato.stanford.edu/entries/mental-causation/",
+      "focus": "Causal exclusion and mental efficacy",
+      "accessed": "2026-12-25"
+    },
+    "SEP_MUL": {
+      "title": "Multiple Realizability",
+      "publication": "Stanford Encyclopedia of Philosophy",
+      "type": "academic_encyclopedia",
+      "url": "https://plato.stanford.edu/entries/multiple-realizability/",
+      "focus": "Arguments for and against multiple realization",
+      "accessed": "2026-12-25"
+    },
+    "SEP_BER": {
+      "title": "George Berkeley",
+      "publication": "Stanford Encyclopedia of Philosophy",
+      "type": "academic_encyclopedia",
+      "url": "https://plato.stanford.edu/entries/berkeley/",
+      "focus": "Immaterialism and the role of God; objections",
+      "accessed": "2026-12-25"
+    },
+    "SEP_HEG": {
+      "title": "Georg Wilhelm Friedrich Hegel",
+      "publication": "Stanford Encyclopedia of Philosophy",
+      "type": "academic_encyclopedia",
+      "url": "https://plato.stanford.edu/entries/hegel/",
+      "focus": "Absolute idealism and interpretive controversy",
+      "accessed": "2026-12-25"
+    },
+    "SEP_LEI": {
+      "title": "Leibniz’s Philosophy of Mind",
+      "publication": "Stanford Encyclopedia of Philosophy",
+      "type": "academic_encyclopedia",
+      "url": "https://plato.stanford.edu/entries/leibniz-mind/",
+      "focus": "Pre-established harmony, mind-body problem",
+      "accessed": "2026-12-25"
+    },
+    "SEP_CAT": {
+      "title": "Categories",
+      "publication": "Stanford Encyclopedia of Philosophy",
+      "type": "academic_encyclopedia",
+      "url": "https://plato.stanford.edu/entries/categories/",
+      "focus": "Ontological categories and different category systems; not an endorsement of Mindstance pluralism",
+      "accessed": "2026-12-25"
+    },
+    "BEDAU1997": {
+      "title": "Weak Emergence",
+      "authors": "Mark A. Bedau",
+      "year": 1997,
+      "publication": "Philosophical Perspectives 11, 375–399",
+      "type": "primary_philosophical_literature",
+      "url": "https://doi.org/10.1111/0029-4624.31.s11.17",
+      "focus": "Simulation and weak emergence; a specific account, not the definition of all weak emergentism",
+      "accessed": "2026-12-25"
+    },
+    "MCGINN1989": {
+      "title": "Can We Solve the Mind–Body Problem?",
+      "authors": "Colin McGinn",
+      "year": 1989,
+      "publication": "Mind 98(391), 349–366",
+      "type": "primary_philosophical_literature",
+      "url": "https://doi.org/10.1093/mind/XCVIII.391.349",
+      "focus": "Cognitive closure and explanatory limits",
+      "accessed": "2026-12-25"
+    },
+    "FRANKISH2016": {
+      "title": "Illusionism as a Theory of Consciousness",
+      "authors": "Keith Frankish",
+      "year": 2016,
+      "publication": "Journal of Consciousness Studies (author’s publication page)",
+      "type": "primary_philosophical_literature",
+      "url": "https://www.keithfrankish.com/illusionism/",
+      "focus": "Explicit defense of illusionism; distinguishes phenomenal properties from experiences and their introspective representation",
+      "accessed": "2026-12-25"
+    },
+    "SEARLE2017": {
+      "title": "Biological Naturalism",
+      "authors": "John Searle",
+      "year": 2017,
+      "publication": "The Blackwell Companion to Consciousness, 327–336",
+      "type": "primary_philosophical_literature",
+      "url": "https://doi.org/10.1002/9781119132363.ch23",
+      "focus": "Searle’s account of conscious phenomena as natural and biologically realized",
+      "accessed": "2026-12-25"
+    },
+    "CHALMERS1995": {
+      "title": "Absent Qualia, Fading Qualia, Dancing Qualia",
+      "authors": "David J. Chalmers",
+      "year": 1995,
+      "publication": "Conscious Experience, ed. Thomas Metzinger (author’s copy)",
+      "type": "primary_philosophical_literature",
+      "url": "https://www.consc.net/papers/qualia.html",
+      "focus": "Organizational invariance as natural, not metaphysical, necessity",
+      "accessed": "2026-12-25"
+    },
+    "ATLAS": {
+      "title": "Consciousness Atlas",
+      "type": "exploratory_taxonomy",
+      "url": "https://www.consciousnessatlas.com/",
+      "focus": "Mapping of theories; its credited source is Kuhn (2024). Used as a starting point for discovery, not as validation of Mindstance’s weights or a claim of correspondence between taxonomies.",
+      "accessed": "2026-12-25"
+    },
+    "KUHN2024": {
+      "title": "A Landscape of Consciousness: Toward a Taxonomy of Explanations and Implications",
+      "authors": "Robert Lawrence Kuhn",
+      "year": 2024,
+      "publication": "Progress in Biophysics and Molecular Biology 190, 28–169",
+      "type": "taxonomy_review",
+      "url": "https://doi.org/10.1016/j.pbiomolbio.2023.12.003",
+      "focus": "Overview of heterogeneous explanations and their implications; original source credited by Consciousness Atlas",
+      "accessed": "2026-12-25"
+    }
+  }
+}
