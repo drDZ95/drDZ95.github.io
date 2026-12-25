@@ -4,7 +4,7 @@ title: Mindstance
 description: A computational framework for adaptive philosophical profiling and the exploration of consciousness.
 category: independent
 discipline: Philosophy of Mind
-status: In development
+status: Live
 started: 12/2026
 period: 2026–present
 role: Project initiator
