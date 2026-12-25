@@ -1,0 +1,1265 @@
+{
+  "project": "Mindstance",
+  "version": "0.1",
+  "inferenceDatabaseVersion": "0.1",
+  "status": "provisional_expert_review_pending",
+  "questionCount": 53,
+  "axisCount": 2,
+  "axes": {
+    "ontology_structure": {
+      "title": "Ontological structure",
+      "negative": "Monism",
+      "positive": "Dualism / pluralism",
+      "negativeDescription": "One common fundamental ground",
+      "positiveDescription": "Irreducibly distinct kinds of reality"
+    },
+    "consciousness_status": {
+      "title": "Status of consciousness",
+      "negative": "Derivative",
+      "positive": "Fundamental",
+      "negativeDescription": "Consciousness can derive from a more basic reality",
+      "positiveDescription": "Consciousness is a basic feature of reality"
+    }
+  },
+  "maps": [
+    {
+      "id": "ontology",
+      "title": "Ontological position map",
+      "x": "ontology_structure",
+      "y": "consciousness_status"
+    }
+  ],
+  "scoring": {
+    "scale": {
+      "-2": "strong negative directional evidence",
+      "-1": "indicative negative evidence",
+      "0": "no directional evidence",
+      "1": "indicative positive evidence",
+      "2": "strong positive directional evidence"
+    },
+    "responses": "Each response is coded separately. Not sure and not asked create no directional evidence; zero is not a neutral position.",
+    "grouping": "Strongest positive and negative contributions per conceptual group, with a single maximum covered weight per group.",
+    "calibration": "Editorial, unvalidated directional weights for two ontological contrasts, not a comprehensive classification."
+  },
+  "questions": [
+    {
+      "questionId": "Q01",
+      "phase": "Orientation",
+      "question": "Everything that exists, including the mind, is ultimately physical in nature.",
+      "reference": "https://plato.stanford.edu/entries/physicalism/",
+      "directions": {
+        "ontology_structure": {
+          "group": "common_ground",
+          "Agree": -1,
+          "Disagree": 0,
+          "Not sure": 0,
+          "rationale": "Physical grounding is indicative of unity, but does not exclude more than one physical fundamental kind. Rejecting physicalism does not establish plurality."
+        },
+        "consciousness_status": {
+          "group": null,
+          "Agree": 0,
+          "Disagree": 0,
+          "Not sure": 0,
+          "rationale": "No direct directional relationship assigned for this axis."
+        }
+      },
+      "scopeNote": "Only the explicitly coded commitments are projected; zeros do not assert neutrality or compatibility."
+    },
+    {
+      "questionId": "Q02",
+      "phase": "Orientation",
+      "question": "Mind is more fundamental than matter.",
+      "reference": "https://plato.stanford.edu/entries/idealism/",
+      "directions": {
+        "ontology_structure": {
+          "group": null,
+          "Agree": 0,
+          "Disagree": 0,
+          "Not sure": 0,
+          "rationale": "No direct directional relationship assigned for this axis."
+        },
+        "consciousness_status": {
+          "group": null,
+          "Agree": 0,
+          "Disagree": 0,
+          "Not sure": 0,
+          "rationale": "No direct directional relationship assigned for this axis."
+        }
+      },
+      "scopeNote": "Mental priority alone does not establish that consciousness is fundamental or that reality contains exactly one kind."
+    },
+    {
+      "questionId": "Q03",
+      "phase": "Orientation",
+      "question": "Mind and matter arise from a common underlying reality that is neither mental nor physical.",
+      "reference": "https://plato.stanford.edu/entries/neutral-monism/",
+      "directions": {
+        "ontology_structure": {
+          "group": "common_ground",
+          "Agree": -1,
+          "Disagree": 0,
+          "Not sure": 0,
+          "rationale": "A common neutral basis is indicative of unity; it does not settle all possible categories of reality."
+        },
+        "consciousness_status": {
+          "group": null,
+          "Agree": 0,
+          "Disagree": 0,
+          "Not sure": 0,
+          "rationale": "No direct directional relationship assigned for this axis."
+        }
+      },
+      "scopeNote": "Only the explicitly coded commitments are projected; zeros do not assert neutrality or compatibility."
+    },
+    {
+      "questionId": "Q04",
+      "phase": "Orientation",
+      "question": "Mental and physical reality are fundamentally distinct and irreducible to one another.",
+      "reference": "https://plato.stanford.edu/entries/dualism/",
+      "directions": {
+        "ontology_structure": {
+          "group": "mental_physical_distinction",
+          "Agree": 2,
+          "Disagree": -1,
+          "Not sure": 0,
+          "rationale": "Affirming fundamental irreducible distinction supports plurality; rejection weakly supports unity but may permit other kinds of plurality."
+        },
+        "consciousness_status": {
+          "group": null,
+          "Agree": 0,
+          "Disagree": 0,
+          "Not sure": 0,
+          "rationale": "No direct directional relationship assigned for this axis."
+        }
+      },
+      "scopeNote": "Only the explicitly coded commitments are projected; zeros do not assert neutrality or compatibility."
+    },
+    {
+      "questionId": "Q05",
+      "phase": "Orientation",
+      "question": "Consciousness, in its most basic form, is a fundamental and widespread feature of reality.",
+      "reference": "https://plato.stanford.edu/entries/panpsychism/",
+      "directions": {
+        "ontology_structure": {
+          "group": null,
+          "Agree": 0,
+          "Disagree": 0,
+          "Not sure": 0,
+          "rationale": "No direct directional relationship assigned for this axis."
+        },
+        "consciousness_status": {
+          "group": "basic_consciousness",
+          "Agree": 1,
+          "Disagree": 0,
+          "Not sure": 0,
+          "rationale": "Compound fundamental-and-widespread claim: agreement is indicative, disagreement could reject only pervasiveness."
+        }
+      },
+      "scopeNote": "Only the explicitly coded commitments are projected; zeros do not assert neutrality or compatibility."
+    },
+    {
+      "questionId": "S01.1",
+      "phase": "Specification",
+      "question": "Mental states can be fully reduced to physical states.",
+      "reference": "https://plato.stanford.edu/entries/physicalism/",
+      "directions": {
+        "ontology_structure": {
+          "group": null,
+          "Agree": 0,
+          "Disagree": 0,
+          "Not sure": 0,
+          "rationale": "No direct directional relationship assigned for this axis."
+        },
+        "consciousness_status": {
+          "group": null,
+          "Agree": 0,
+          "Disagree": 0,
+          "Not sure": 0,
+          "rationale": "No direct directional relationship assigned for this axis."
+        }
+      },
+      "scopeNote": "Psychophysical reduction does not settle the number of fundamental kinds or the metaphysical status of consciousness."
+    },
+    {
+      "questionId": "S01.2",
+      "phase": "Specification",
+      "question": "Mental properties can be entirely physical without being identical to lower-level physical properties.",
+      "reference": "https://plato.stanford.edu/entries/physicalism/",
+      "directions": {
+        "ontology_structure": {
+          "group": null,
+          "Agree": 0,
+          "Disagree": 0,
+          "Not sure": 0,
+          "rationale": "No direct directional relationship assigned for this axis."
+        },
+        "consciousness_status": {
+          "group": null,
+          "Agree": 0,
+          "Disagree": 0,
+          "Not sure": 0,
+          "rationale": "No direct directional relationship assigned for this axis."
+        }
+      },
+      "scopeNote": "Lower-level nonidentity does not establish fundamental ontological plurality, and physical constitution does not by itself establish derivative consciousness."
+    },
+    {
+      "questionId": "S02.1",
+      "phase": "Specification",
+      "question": "Some familiar mental states, such as beliefs or desires, do not actually exist as the kinds of states we ordinarily think they are.",
+      "reference": "https://plato.stanford.edu/entries/materialism-eliminative/",
+      "directions": {
+        "ontology_structure": {
+          "group": null,
+          "Agree": 0,
+          "Disagree": 0,
+          "Not sure": 0,
+          "rationale": "No direct directional relationship assigned for this axis."
+        },
+        "consciousness_status": {
+          "group": null,
+          "Agree": 0,
+          "Disagree": 0,
+          "Not sure": 0,
+          "rationale": "No direct directional relationship assigned for this axis."
+        }
+      },
+      "scopeNote": "Conceptual elimination concerns ordinary mental-state categories, not number of kinds, fundamental consciousness, explanatory reduction, or cross-substrate realization."
+    },
+    {
+      "questionId": "S02.2",
+      "phase": "Specification",
+      "question": "A mature science of the mind will have to discard some ordinary mental concepts because they refer to things that do not exist.",
+      "reference": "https://plato.stanford.edu/entries/materialism-eliminative/",
+      "directions": {
+        "ontology_structure": {
+          "group": null,
+          "Agree": 0,
+          "Disagree": 0,
+          "Not sure": 0,
+          "rationale": "No direct directional relationship assigned for this axis."
+        },
+        "consciousness_status": {
+          "group": null,
+          "Agree": 0,
+          "Disagree": 0,
+          "Not sure": 0,
+          "rationale": "No direct directional relationship assigned for this axis."
+        }
+      },
+      "scopeNote": "Conceptual elimination is not equivalent to reduction or any of the status of consciousness."
+    },
+    {
+      "questionId": "S03.1",
+      "phase": "Specification",
+      "question": "Physical objects exist only as ideas or perceptions within minds.",
+      "reference": "https://plato.stanford.edu/entries/idealism/",
+      "directions": {
+        "ontology_structure": {
+          "group": "common_ground",
+          "Agree": -1,
+          "Disagree": 0,
+          "Not sure": 0,
+          "rationale": "Locating physical objects within mind supports a shared ground only indicatively; rejecting idealism does not decide the number of fundamental kinds."
+        },
+        "consciousness_status": {
+          "group": null,
+          "Agree": 0,
+          "Disagree": 0,
+          "Not sure": 0,
+          "rationale": "No direct directional relationship assigned for this axis."
+        }
+      },
+      "scopeNote": "Only the explicitly coded commitments are projected; zeros do not assert neutrality or compatibility."
+    },
+    {
+      "questionId": "S03.2",
+      "phase": "Specification",
+      "question": "The fundamental mental reality is not dependent on the experiences of individual minds.",
+      "reference": "https://plato.stanford.edu/entries/idealism/",
+      "directions": {
+        "ontology_structure": {
+          "group": null,
+          "Agree": 0,
+          "Disagree": 0,
+          "Not sure": 0,
+          "rationale": "No direct directional relationship assigned for this axis."
+        },
+        "consciousness_status": {
+          "group": null,
+          "Agree": 0,
+          "Disagree": 0,
+          "Not sure": 0,
+          "rationale": "No direct directional relationship assigned for this axis."
+        }
+      },
+      "scopeNote": "Mind-independent idealist ontology does not establish whether consciousness rather than mentality is fundamental, nor the number of ultimate kinds."
+    },
+    {
+      "questionId": "S04.1",
+      "phase": "Specification",
+      "question": "The fundamental nature of reality is neither mental nor physical, even though both arise from it.",
+      "reference": "https://plato.stanford.edu/entries/neutral-monism/",
+      "directions": {
+        "ontology_structure": {
+          "group": "common_ground",
+          "Agree": -1,
+          "Disagree": 0,
+          "Not sure": 0,
+          "rationale": "Restatement of neutral common grounding; shares the orientation evidence group."
+        },
+        "consciousness_status": {
+          "group": null,
+          "Agree": 0,
+          "Disagree": 0,
+          "Not sure": 0,
+          "rationale": "No direct directional relationship assigned for this axis."
+        }
+      },
+      "scopeNote": "Only the explicitly coded commitments are projected; zeros do not assert neutrality or compatibility."
+    },
+    {
+      "questionId": "S04.2",
+      "phase": "Specification",
+      "question": "Mind and matter are two distinct aspects of one and the same underlying reality.",
+      "reference": "https://plato.stanford.edu/entries/neutral-monism/",
+      "directions": {
+        "ontology_structure": {
+          "group": "common_ground",
+          "Agree": -2,
+          "Disagree": 0,
+          "Not sure": 0,
+          "rationale": "Explicitly one underlying reality with two aspects; rejecting this particular account need not reject monism."
+        },
+        "consciousness_status": {
+          "group": null,
+          "Agree": 0,
+          "Disagree": 0,
+          "Not sure": 0,
+          "rationale": "No direct directional relationship assigned for this axis."
+        }
+      },
+      "scopeNote": "Only the explicitly coded commitments are projected; zeros do not assert neutrality or compatibility."
+    },
+    {
+      "questionId": "S04.3",
+      "phase": "Specification",
+      "question": "Physics describes how matter behaves but leaves open what matter is intrinsically like; this intrinsic nature helps constitute consciousness.",
+      "reference": "https://plato.stanford.edu/entries/russellian-monism/",
+      "directions": {
+        "ontology_structure": {
+          "group": null,
+          "Agree": 0,
+          "Disagree": 0,
+          "Not sure": 0,
+          "rationale": "No direct directional relationship assigned for this axis."
+        },
+        "consciousness_status": {
+          "group": null,
+          "Agree": 0,
+          "Disagree": 0,
+          "Not sure": 0,
+          "rationale": "No direct directional relationship assigned for this axis."
+        }
+      },
+      "scopeNote": "Intrinsic physical nature could be conscious, protophenomenal or neutral; the compound claim does not establish a map direction."
+    },
+    {
+      "questionId": "S05.1",
+      "phase": "Specification",
+      "question": "The mind is a distinct non-physical entity, not merely a property of a physical entity.",
+      "reference": "https://plato.stanford.edu/entries/dualism/",
+      "directions": {
+        "ontology_structure": {
+          "group": "mental_physical_distinction",
+          "Agree": 2,
+          "Disagree": 0,
+          "Not sure": 0,
+          "rationale": "Distinct nonphysical entity supports plurality; its rejection permits property dualism and other alternatives."
+        },
+        "consciousness_status": {
+          "group": null,
+          "Agree": 0,
+          "Disagree": 0,
+          "Not sure": 0,
+          "rationale": "No direct directional relationship assigned for this axis."
+        }
+      },
+      "scopeNote": "Only the explicitly coded commitments are projected; zeros do not assert neutrality or compatibility."
+    },
+    {
+      "questionId": "S05.2",
+      "phase": "Specification",
+      "question": "A physical organism can possess irreducibly non-physical mental properties without possessing a separate non-physical mind.",
+      "reference": "https://plato.stanford.edu/entries/dualism/",
+      "directions": {
+        "ontology_structure": {
+          "group": "mental_physical_distinction",
+          "Agree": 1,
+          "Disagree": 0,
+          "Not sure": 0,
+          "rationale": "The modal claim permits irreducibly nonphysical properties, not necessarily a distinct substance or a settled pluralist position."
+        },
+        "consciousness_status": {
+          "group": null,
+          "Agree": 0,
+          "Disagree": 0,
+          "Not sure": 0,
+          "rationale": "No direct directional relationship assigned for this axis."
+        }
+      },
+      "scopeNote": "Only the explicitly coded commitments are projected; zeros do not assert neutrality or compatibility."
+    },
+    {
+      "questionId": "S06.1",
+      "phase": "Specification",
+      "question": "Even the smallest constituents of matter possess a minimal form of consciousness.",
+      "reference": "https://plato.stanford.edu/entries/panpsychism/",
+      "directions": {
+        "ontology_structure": {
+          "group": null,
+          "Agree": 0,
+          "Disagree": 0,
+          "Not sure": 0,
+          "rationale": "No direct directional relationship assigned for this axis."
+        },
+        "consciousness_status": {
+          "group": "basic_consciousness",
+          "Agree": 1,
+          "Disagree": 0,
+          "Not sure": 0,
+          "rationale": "Minimal consciousness in fundamental constituents is indicative, not a claim that all conscious states are fundamental."
+        }
+      },
+      "scopeNote": "Only the explicitly coded commitments are projected; zeros do not assert neutrality or compatibility."
+    },
+    {
+      "questionId": "S06.2",
+      "phase": "Specification",
+      "question": "The basic constituents of reality need not be conscious themselves, but have fundamental properties specifically suited to giving rise to consciousness.",
+      "reference": "https://plato.stanford.edu/entries/panpsychism/",
+      "directions": {
+        "ontology_structure": {
+          "group": null,
+          "Agree": 0,
+          "Disagree": 0,
+          "Not sure": 0,
+          "rationale": "No direct directional relationship assigned for this axis."
+        },
+        "consciousness_status": {
+          "group": "nonconscious_origin",
+          "Agree": -1,
+          "Disagree": 0,
+          "Not sure": 0,
+          "rationale": "Allows consciousness to derive from protophenomenal rather than conscious constituents. Modal and compatible with other fundamental-consciousness commitments."
+        }
+      },
+      "scopeNote": "Only the explicitly coded commitments are projected; zeros do not assert neutrality or compatibility."
+    },
+    {
+      "questionId": "S06.3",
+      "phase": "Specification",
+      "question": "The universe as a whole is fundamentally conscious.",
+      "reference": "https://plato.stanford.edu/entries/panpsychism/",
+      "directions": {
+        "ontology_structure": {
+          "group": null,
+          "Agree": 0,
+          "Disagree": 0,
+          "Not sure": 0,
+          "rationale": "No direct directional relationship assigned for this axis."
+        },
+        "consciousness_status": {
+          "group": "cosmic_consciousness",
+          "Agree": 2,
+          "Disagree": 0,
+          "Not sure": 0,
+          "rationale": "Explicitly fundamental consciousness at the cosmic level; rejection does not exclude other forms of fundamental consciousness."
+        }
+      },
+      "scopeNote": "Only the explicitly coded commitments are projected; zeros do not assert neutrality or compatibility."
+    },
+    {
+      "questionId": "S07.1",
+      "phase": "Specification",
+      "question": "Reality contains more than two fundamentally different and irreducible kinds of reality.",
+      "reference": "https://plato.stanford.edu/entries/dualism/",
+      "directions": {
+        "ontology_structure": {
+          "group": "additional_kinds",
+          "Agree": 2,
+          "Disagree": 0,
+          "Not sure": 0,
+          "rationale": "More than two fundamental irreducible kinds supports plurality; denial leaves both monism and dualism open."
+        },
+        "consciousness_status": {
+          "group": null,
+          "Agree": 0,
+          "Disagree": 0,
+          "Not sure": 0,
+          "rationale": "No direct directional relationship assigned for this axis."
+        }
+      },
+      "scopeNote": "Only the explicitly coded commitments are projected; zeros do not assert neutrality or compatibility."
+    },
+    {
+      "questionId": "S07.2",
+      "phase": "Specification",
+      "question": "Even a complete account of both mental and physical reality would leave out another fundamental kind of reality.",
+      "reference": "https://plato.stanford.edu/entries/monism/",
+      "directions": {
+        "ontology_structure": {
+          "group": "additional_kinds",
+          "Agree": 1,
+          "Disagree": 0,
+          "Not sure": 0,
+          "rationale": "An additional kind beyond mind and matter supports plurality; grouped with S07.1."
+        },
+        "consciousness_status": {
+          "group": null,
+          "Agree": 0,
+          "Disagree": 0,
+          "Not sure": 0,
+          "rationale": "No direct directional relationship assigned for this axis."
+        }
+      },
+      "scopeNote": "Only the explicitly coded commitments are projected; zeros do not assert neutrality or compatibility."
+    },
+    {
+      "questionId": "S08.1",
+      "phase": "Specification",
+      "question": "Mental states are identical to brain states rather than merely produced by them.",
+      "reference": "https://plato.stanford.edu/entries/mind-identity/",
+      "directions": {
+        "ontology_structure": {
+          "group": null,
+          "Agree": 0,
+          "Disagree": 0,
+          "Not sure": 0,
+          "rationale": "No direct directional relationship assigned for this axis."
+        },
+        "consciousness_status": {
+          "group": null,
+          "Agree": 0,
+          "Disagree": 0,
+          "Not sure": 0,
+          "rationale": "No direct directional relationship assigned for this axis."
+        }
+      },
+      "scopeNote": "Psychophysical identity does not determine the number of fundamental kinds or whether consciousness is fundamental."
+    },
+    {
+      "questionId": "S08.2",
+      "phase": "Specification",
+      "question": "Every instance of a particular kind of mental state is an instance of the same kind of brain process.",
+      "reference": "https://plato.stanford.edu/entries/mind-identity/",
+      "directions": {
+        "ontology_structure": {
+          "group": null,
+          "Agree": 0,
+          "Disagree": 0,
+          "Not sure": 0,
+          "rationale": "No direct directional relationship assigned for this axis."
+        },
+        "consciousness_status": {
+          "group": null,
+          "Agree": 0,
+          "Disagree": 0,
+          "Not sure": 0,
+          "rationale": "No direct directional relationship assigned for this axis."
+        }
+      },
+      "scopeNote": "Type identity does not determine fundamental ontological structure or status of consciousness."
+    },
+    {
+      "questionId": "S09.1",
+      "phase": "Specification",
+      "question": "Consciousness can arise when non-conscious components are organized in sufficiently complex ways.",
+      "reference": "https://plato.stanford.edu/entries/properties-emergent/",
+      "directions": {
+        "ontology_structure": {
+          "group": null,
+          "Agree": 0,
+          "Disagree": 0,
+          "Not sure": 0,
+          "rationale": "No direct directional relationship assigned for this axis."
+        },
+        "consciousness_status": {
+          "group": "nonconscious_origin",
+          "Agree": -1,
+          "Disagree": 0,
+          "Not sure": 0,
+          "rationale": "Possibility of consciousness arising from nonconscious constituents supports derivation only weakly; does not imply that all consciousness is derivative."
+        }
+      },
+      "scopeNote": "Only the explicitly coded commitments are projected; zeros do not assert neutrality or compatibility."
+    },
+    {
+      "questionId": "S09.2",
+      "phase": "Specification",
+      "question": "Emergent mental phenomena have no fundamental causal powers beyond those of their physical components and organization.",
+      "reference": "https://plato.stanford.edu/entries/properties-emergent/",
+      "directions": {
+        "ontology_structure": {
+          "group": null,
+          "Agree": 0,
+          "Disagree": 0,
+          "Not sure": 0,
+          "rationale": "No direct directional relationship assigned for this axis."
+        },
+        "consciousness_status": {
+          "group": null,
+          "Agree": 0,
+          "Disagree": 0,
+          "Not sure": 0,
+          "rationale": "No direct directional relationship assigned for this axis."
+        }
+      },
+      "scopeNote": "Absence of new fundamental causal powers does not entail explanatory reduction or settle whether consciousness is fundamental."
+    },
+    {
+      "questionId": "S09.3",
+      "phase": "Specification",
+      "question": "When physical matter becomes organized into a mind, genuinely new causal powers can arise that are not fully determined by the underlying physical laws.",
+      "reference": "https://plato.stanford.edu/entries/properties-emergent/",
+      "directions": {
+        "ontology_structure": {
+          "group": null,
+          "Agree": 0,
+          "Disagree": 0,
+          "Not sure": 0,
+          "rationale": "No direct directional relationship assigned for this axis."
+        },
+        "consciousness_status": {
+          "group": null,
+          "Agree": 0,
+          "Disagree": 0,
+          "Not sure": 0,
+          "rationale": "No direct directional relationship assigned for this axis."
+        }
+      },
+      "scopeNote": "Emergent causal novelty does not determine whether fundamental kinds are plural or consciousness itself fundamental."
+    },
+    {
+      "questionId": "S10.1",
+      "phase": "Specification",
+      "question": "What makes a mental state the kind of state it is depends on the role it plays in the system.",
+      "reference": "https://plato.stanford.edu/entries/functionalism/",
+      "directions": {
+        "ontology_structure": {
+          "group": null,
+          "Agree": 0,
+          "Disagree": 0,
+          "Not sure": 0,
+          "rationale": "No direct directional relationship assigned for this axis."
+        },
+        "consciousness_status": {
+          "group": null,
+          "Agree": 0,
+          "Disagree": 0,
+          "Not sure": 0,
+          "rationale": "No direct directional relationship assigned for this axis."
+        }
+      },
+      "scopeNote": "Functional individuation alone does not establish cross-substrate realization, phenomenal sufficiency or the explanatory reduction axis."
+    },
+    {
+      "questionId": "S10.2",
+      "phase": "Specification",
+      "question": "Two systems made of different materials can have the same kind of mental state if they have the same relevant functional organization.",
+      "reference": "https://plato.stanford.edu/entries/functionalism/",
+      "directions": {
+        "ontology_structure": {
+          "group": null,
+          "Agree": 0,
+          "Disagree": 0,
+          "Not sure": 0,
+          "rationale": "No direct directional relationship assigned for this axis."
+        },
+        "consciousness_status": {
+          "group": null,
+          "Agree": 0,
+          "Disagree": 0,
+          "Not sure": 0,
+          "rationale": "No direct directional relationship assigned for this axis."
+        }
+      },
+      "scopeNote": "Cross-material functional realization addresses explanatory questions rather than either ontological contrast."
+    },
+    {
+      "questionId": "S11.1",
+      "phase": "Specification",
+      "question": "Processes such as reasoning and decision-making are fundamentally forms of computation.",
+      "reference": "https://plato.stanford.edu/entries/computational-mind/",
+      "directions": {
+        "ontology_structure": {
+          "group": null,
+          "Agree": 0,
+          "Disagree": 0,
+          "Not sure": 0,
+          "rationale": "No direct directional relationship assigned for this axis."
+        },
+        "consciousness_status": {
+          "group": null,
+          "Agree": 0,
+          "Disagree": 0,
+          "Not sure": 0,
+          "rationale": "No direct directional relationship assigned for this axis."
+        }
+      },
+      "scopeNote": "Computation of cognition is not identical to computational sufficiency for consciousness."
+    },
+    {
+      "questionId": "S11.2",
+      "phase": "Specification",
+      "question": "The right kind of computation is sufficient in principle for a system to be conscious.",
+      "reference": "https://plato.stanford.edu/entries/computational-mind/",
+      "directions": {
+        "ontology_structure": {
+          "group": null,
+          "Agree": 0,
+          "Disagree": 0,
+          "Not sure": 0,
+          "rationale": "No direct directional relationship assigned for this axis."
+        },
+        "consciousness_status": {
+          "group": null,
+          "Agree": 0,
+          "Disagree": 0,
+          "Not sure": 0,
+          "rationale": "No direct directional relationship assigned for this axis."
+        }
+      },
+      "scopeNote": "Computational sufficiency addresses explanation and does not by itself specify either ontological contrast."
+    },
+    {
+      "questionId": "S12.1",
+      "phase": "Specification",
+      "question": "What a conscious experience feels like is at least partly determined by what it represents.",
+      "reference": "https://plato.stanford.edu/entries/consciousness-representational/",
+      "directions": {
+        "ontology_structure": {
+          "group": null,
+          "Agree": 0,
+          "Disagree": 0,
+          "Not sure": 0,
+          "rationale": "No direct directional relationship assigned for this axis."
+        },
+        "consciousness_status": {
+          "group": null,
+          "Agree": 0,
+          "Disagree": 0,
+          "Not sure": 0,
+          "rationale": "No direct directional relationship assigned for this axis."
+        }
+      },
+      "scopeNote": "Representational relevance does not establish either explanatory reduction or substrate independence."
+    },
+    {
+      "questionId": "S12.2",
+      "phase": "Specification",
+      "question": "Two experiences that represent exactly the same things in exactly the same way must feel the same.",
+      "reference": "https://plato.stanford.edu/entries/consciousness-representational/",
+      "directions": {
+        "ontology_structure": {
+          "group": null,
+          "Agree": 0,
+          "Disagree": 0,
+          "Not sure": 0,
+          "rationale": "No direct directional relationship assigned for this axis."
+        },
+        "consciousness_status": {
+          "group": null,
+          "Agree": 0,
+          "Disagree": 0,
+          "Not sure": 0,
+          "rationale": "No direct directional relationship assigned for this axis."
+        }
+      },
+      "scopeNote": "Phenomenal character depending on representational content does not itself determine reduction or substrate."
+    },
+    {
+      "questionId": "S13.1",
+      "phase": "Specification",
+      "question": "Consciousness depends on the specific causal powers of biological brain processes, not merely on following the right computational rules.",
+      "reference": "https://plato.stanford.edu/entries/chinese-room/",
+      "directions": {
+        "ontology_structure": {
+          "group": null,
+          "Agree": 0,
+          "Disagree": 0,
+          "Not sure": 0,
+          "rationale": "No direct directional relationship assigned for this axis."
+        },
+        "consciousness_status": {
+          "group": null,
+          "Agree": 0,
+          "Disagree": 0,
+          "Not sure": 0,
+          "rationale": "No direct directional relationship assigned for this axis."
+        }
+      },
+      "scopeNote": "Dependence on specific causal powers is compatible with replicating those powers in other substrates (S13.2); do not code this as biological exclusivism."
+    },
+    {
+      "questionId": "S13.2",
+      "phase": "Specification",
+      "question": "A non-biological system could be conscious if it reproduced the relevant causal powers of a living brain.",
+      "reference": "https://plato.stanford.edu/entries/chinese-room/",
+      "directions": {
+        "ontology_structure": {
+          "group": null,
+          "Agree": 0,
+          "Disagree": 0,
+          "Not sure": 0,
+          "rationale": "No direct directional relationship assigned for this axis."
+        },
+        "consciousness_status": {
+          "group": null,
+          "Agree": 0,
+          "Disagree": 0,
+          "Not sure": 0,
+          "rationale": "No direct directional relationship assigned for this axis."
+        }
+      },
+      "scopeNote": "Possible nonbiological realization does not determine fundamental kinds or whether consciousness is fundamental."
+    },
+    {
+      "questionId": "S14.1",
+      "phase": "Specification",
+      "question": "Some mental processes are constituted by the ongoing interaction between an organism and its environment, rather than merely influenced by it.",
+      "reference": "https://plato.stanford.edu/entries/embodied-cognition/",
+      "directions": {
+        "ontology_structure": {
+          "group": null,
+          "Agree": 0,
+          "Disagree": 0,
+          "Not sure": 0,
+          "rationale": "No direct directional relationship assigned for this axis."
+        },
+        "consciousness_status": {
+          "group": null,
+          "Agree": 0,
+          "Disagree": 0,
+          "Not sure": 0,
+          "rationale": "No direct directional relationship assigned for this axis."
+        }
+      },
+      "scopeNote": "Environmental constitution is not necessarily irreducibility or substrate dependence."
+    },
+    {
+      "questionId": "S14.2",
+      "phase": "Specification",
+      "question": "Perception depends partly on what an organism is able to do in relation to its surroundings.",
+      "reference": "https://plato.stanford.edu/entries/embodied-cognition/",
+      "directions": {
+        "ontology_structure": {
+          "group": null,
+          "Agree": 0,
+          "Disagree": 0,
+          "Not sure": 0,
+          "rationale": "No direct directional relationship assigned for this axis."
+        },
+        "consciousness_status": {
+          "group": null,
+          "Agree": 0,
+          "Disagree": 0,
+          "Not sure": 0,
+          "rationale": "No direct directional relationship assigned for this axis."
+        }
+      },
+      "scopeNote": "Sensorimotor relevance does not specify the two ontological contrasts."
+    },
+    {
+      "questionId": "S15.1",
+      "phase": "Specification",
+      "question": "Mental events can cause changes in the physical world.",
+      "reference": "https://plato.stanford.edu/entries/mental-causation/",
+      "directions": {
+        "ontology_structure": {
+          "group": null,
+          "Agree": 0,
+          "Disagree": 0,
+          "Not sure": 0,
+          "rationale": "No direct directional relationship assigned for this axis."
+        },
+        "consciousness_status": {
+          "group": null,
+          "Agree": 0,
+          "Disagree": 0,
+          "Not sure": 0,
+          "rationale": "No direct directional relationship assigned for this axis."
+        }
+      },
+      "scopeNote": "Mental causation is compatible with diverse ontologies and explanatory approaches."
+    },
+    {
+      "questionId": "S15.2",
+      "phase": "Specification",
+      "question": "Physical events can cause mental events.",
+      "reference": "https://plato.stanford.edu/entries/dualism/",
+      "directions": {
+        "ontology_structure": {
+          "group": null,
+          "Agree": 0,
+          "Disagree": 0,
+          "Not sure": 0,
+          "rationale": "No direct directional relationship assigned for this axis."
+        },
+        "consciousness_status": {
+          "group": null,
+          "Agree": 0,
+          "Disagree": 0,
+          "Not sure": 0,
+          "rationale": "No direct directional relationship assigned for this axis."
+        }
+      },
+      "scopeNote": "Physical-to-mental causation does not establish number of fundamental kinds or derivative consciousness."
+    },
+    {
+      "questionId": "S15.3",
+      "phase": "Specification",
+      "question": "Mental and physical events correspond to one another without either causing changes in the other.",
+      "reference": "https://plato.stanford.edu/entries/dualism/",
+      "directions": {
+        "ontology_structure": {
+          "group": null,
+          "Agree": 0,
+          "Disagree": 0,
+          "Not sure": 0,
+          "rationale": "No direct directional relationship assigned for this axis."
+        },
+        "consciousness_status": {
+          "group": null,
+          "Agree": 0,
+          "Disagree": 0,
+          "Not sure": 0,
+          "rationale": "No direct directional relationship assigned for this axis."
+        }
+      },
+      "scopeNote": "Psychophysical parallelism does not establish the number of substances or properties."
+    },
+    {
+      "questionId": "S16.1",
+      "phase": "Specification",
+      "question": "Conscious experiences have genuine subjective qualities, not merely the appearance of having such qualities.",
+      "reference": "https://plato.stanford.edu/entries/qualia/",
+      "directions": {
+        "ontology_structure": {
+          "group": null,
+          "Agree": 0,
+          "Disagree": 0,
+          "Not sure": 0,
+          "rationale": "No direct directional relationship assigned for this axis."
+        },
+        "consciousness_status": {
+          "group": null,
+          "Agree": 0,
+          "Disagree": 0,
+          "Not sure": 0,
+          "rationale": "No direct directional relationship assigned for this axis."
+        }
+      },
+      "scopeNote": "Phenomenal realism alone does not determine whether consciousness is fundamental or derivative."
+    },
+    {
+      "questionId": "S16.2",
+      "phase": "Specification",
+      "question": "The apparent presence of special subjective qualities in consciousness results from how the mind represents its own processes, rather than from genuine properties of experience of that kind.",
+      "reference": "https://plato.stanford.edu/entries/qualia/",
+      "directions": {
+        "ontology_structure": {
+          "group": null,
+          "Agree": 0,
+          "Disagree": 0,
+          "Not sure": 0,
+          "rationale": "No direct directional relationship assigned for this axis."
+        },
+        "consciousness_status": {
+          "group": null,
+          "Agree": 0,
+          "Disagree": 0,
+          "Not sure": 0,
+          "rationale": "No direct directional relationship assigned for this axis."
+        }
+      },
+      "scopeNote": "Illusionism regarding special phenomenal qualities is not identical to eliminating consciousness or reducing its explanation."
+    },
+    {
+      "questionId": "S17.1",
+      "phase": "Specification",
+      "question": "The human mind may be fundamentally incapable of understanding why consciousness exists.",
+      "reference": "https://plato.stanford.edu/entries/consciousness/",
+      "directions": {
+        "ontology_structure": {
+          "group": null,
+          "Agree": 0,
+          "Disagree": 0,
+          "Not sure": 0,
+          "rationale": "No direct directional relationship assigned for this axis."
+        },
+        "consciousness_status": {
+          "group": null,
+          "Agree": 0,
+          "Disagree": 0,
+          "Not sure": 0,
+          "rationale": "No direct directional relationship assigned for this axis."
+        }
+      },
+      "scopeNote": "Explanatory inaccessibility is not a positive commitment to explanatory autonomy; no directional evidence."
+    },
+    {
+      "questionId": "S17.2",
+      "phase": "Specification",
+      "question": "At present, I see insufficient reason to endorse any particular account of the fundamental nature of the mind.",
+      "reference": "https://plato.stanford.edu/entries/skepticism/",
+      "directions": {
+        "ontology_structure": {
+          "group": null,
+          "Agree": 0,
+          "Disagree": 0,
+          "Not sure": 0,
+          "rationale": "No direct directional relationship assigned for this axis."
+        },
+        "consciousness_status": {
+          "group": null,
+          "Agree": 0,
+          "Disagree": 0,
+          "Not sure": 0,
+          "rationale": "No direct directional relationship assigned for this axis."
+        }
+      },
+      "scopeNote": "Suspension of judgment is not a midpoint on either philosophical axis."
+    },
+    {
+      "questionId": "V01.1",
+      "phase": "Verification",
+      "question": "Two worlds identical in every physical fact could nevertheless differ in whether consciousness exists.",
+      "reference": "https://plato.stanford.edu/entries/zombies/",
+      "directions": {
+        "ontology_structure": {
+          "group": null,
+          "Agree": 0,
+          "Disagree": 0,
+          "Not sure": 0,
+          "rationale": "No direct directional relationship assigned for this axis."
+        },
+        "consciousness_status": {
+          "group": null,
+          "Agree": 0,
+          "Disagree": 0,
+          "Not sure": 0,
+          "rationale": "No direct directional relationship assigned for this axis."
+        }
+      },
+      "scopeNote": "A physical duplicate differing in consciousness does not uniquely establish ontological plurality or a substrate commitment; modal/contextual."
+    },
+    {
+      "questionId": "V01.2",
+      "phase": "Verification",
+      "question": "Every physical event that has a cause has a sufficient physical cause.",
+      "reference": "https://plato.stanford.edu/entries/mental-causation/",
+      "directions": {
+        "ontology_structure": {
+          "group": null,
+          "Agree": 0,
+          "Disagree": 0,
+          "Not sure": 0,
+          "rationale": "No direct directional relationship assigned for this axis."
+        },
+        "consciousness_status": {
+          "group": null,
+          "Agree": 0,
+          "Disagree": 0,
+          "Not sure": 0,
+          "rationale": "No direct directional relationship assigned for this axis."
+        }
+      },
+      "scopeNote": "Physical causal closure is compatible with explanatory autonomy and does not establish monism."
+    },
+    {
+      "questionId": "V02.1",
+      "phase": "Verification",
+      "question": "A mental phenomenon can be entirely physical even if we cannot fully explain it in physical terms.",
+      "reference": "https://plato.stanford.edu/entries/physicalism/",
+      "directions": {
+        "ontology_structure": {
+          "group": null,
+          "Agree": 0,
+          "Disagree": 0,
+          "Not sure": 0,
+          "rationale": "No direct directional relationship assigned for this axis."
+        },
+        "consciousness_status": {
+          "group": null,
+          "Agree": 0,
+          "Disagree": 0,
+          "Not sure": 0,
+          "rationale": "No direct directional relationship assigned for this axis."
+        }
+      },
+      "scopeNote": "Only the explicitly coded commitments are projected; zeros do not assert neutrality or compatibility."
+    },
+    {
+      "questionId": "V02.2",
+      "phase": "Verification",
+      "question": "Describing a mental state and a brain state differently does not necessarily mean they are two different things.",
+      "reference": "https://plato.stanford.edu/entries/mind-identity/",
+      "directions": {
+        "ontology_structure": {
+          "group": null,
+          "Agree": 0,
+          "Disagree": 0,
+          "Not sure": 0,
+          "rationale": "No direct directional relationship assigned for this axis."
+        },
+        "consciousness_status": {
+          "group": null,
+          "Agree": 0,
+          "Disagree": 0,
+          "Not sure": 0,
+          "rationale": "No direct directional relationship assigned for this axis."
+        }
+      },
+      "scopeNote": "Different descriptions need not imply different entities, but this does not establish ontological unity."
+    },
+    {
+      "questionId": "V03.1",
+      "phase": "Verification",
+      "question": "A scientist who knows every physical fact about colour vision but has never seen red discovers a new fact when seeing red for the first time.",
+      "reference": "https://plato.stanford.edu/entries/qualia-knowledge/",
+      "directions": {
+        "ontology_structure": {
+          "group": null,
+          "Agree": 0,
+          "Disagree": 0,
+          "Not sure": 0,
+          "rationale": "No direct directional relationship assigned for this axis."
+        },
+        "consciousness_status": {
+          "group": null,
+          "Agree": 0,
+          "Disagree": 0,
+          "Not sure": 0,
+          "rationale": "No direct directional relationship assigned for this axis."
+        }
+      },
+      "scopeNote": "A new-knowledge intuition does not by itself establish a new nonphysical fact, explanatory autonomy or substrate dependence."
+    },
+    {
+      "questionId": "V03.2",
+      "phase": "Verification",
+      "question": "A perfect functional reproduction of the human mind could lack consciousness.",
+      "reference": "https://plato.stanford.edu/entries/functionalism/",
+      "directions": {
+        "ontology_structure": {
+          "group": null,
+          "Agree": 0,
+          "Disagree": 0,
+          "Not sure": 0,
+          "rationale": "No direct directional relationship assigned for this axis."
+        },
+        "consciousness_status": {
+          "group": null,
+          "Agree": 0,
+          "Disagree": 0,
+          "Not sure": 0,
+          "rationale": "No direct directional relationship assigned for this axis."
+        }
+      },
+      "scopeNote": "Phenomenal failure of functional reproduction may concern causal organization rather than material dependence; not a direct substrate criterion."
+    },
+    {
+      "questionId": "V04.1",
+      "phase": "Verification",
+      "question": "A mind could exist independently of any physical body.",
+      "reference": "https://plato.stanford.edu/entries/dualism/",
+      "directions": {
+        "ontology_structure": {
+          "group": null,
+          "Agree": 0,
+          "Disagree": 0,
+          "Not sure": 0,
+          "rationale": "No direct directional relationship assigned for this axis."
+        },
+        "consciousness_status": {
+          "group": null,
+          "Agree": 0,
+          "Disagree": 0,
+          "Not sure": 0,
+          "rationale": "No direct directional relationship assigned for this axis."
+        }
+      },
+      "scopeNote": "Independence from a physical body is a modal claim; it does not alone establish actual plurality or biological/nonbiological realization."
+    },
+    {
+      "questionId": "V04.2",
+      "phase": "Verification",
+      "question": "Consciousness can arise in a system whose fundamental components have no consciousness whatsoever.",
+      "reference": "https://plato.stanford.edu/entries/panpsychism/",
+      "directions": {
+        "ontology_structure": {
+          "group": null,
+          "Agree": 0,
+          "Disagree": 0,
+          "Not sure": 0,
+          "rationale": "No direct directional relationship assigned for this axis."
+        },
+        "consciousness_status": {
+          "group": "nonconscious_origin",
+          "Agree": -1,
+          "Disagree": 0,
+          "Not sure": 0,
+          "rationale": "Paraphrase of nonconscious origin, grouped rather than counted twice."
+        }
+      },
+      "scopeNote": "Only the explicitly coded commitments are projected; zeros do not assert neutrality or compatibility."
+    },
+    {
+      "questionId": "V05.1",
+      "phase": "Verification",
+      "question": "Consciousness may be fundamental while complex mental abilities depend on the organization of physical systems.",
+      "reference": "https://plato.stanford.edu/entries/panpsychism/",
+      "directions": {
+        "ontology_structure": {
+          "group": null,
+          "Agree": 0,
+          "Disagree": 0,
+          "Not sure": 0,
+          "rationale": "No direct directional relationship assigned for this axis."
+        },
+        "consciousness_status": {
+          "group": "basic_consciousness",
+          "Agree": 1,
+          "Disagree": 0,
+          "Not sure": 0,
+          "rationale": "Modal endorsement of fundamental consciousness combined with organized mental abilities; rejection is ambiguous."
+        }
+      },
+      "scopeNote": "Only the explicitly coded commitments are projected; zeros do not assert neutrality or compatibility."
+    },
+    {
+      "questionId": "V05.2",
+      "phase": "Verification",
+      "question": "I deliberately suspend judgment about the fundamental nature of consciousness because I consider the available arguments insufficient.",
+      "reference": "https://plato.stanford.edu/entries/skepticism/",
+      "directions": {
+        "ontology_structure": {
+          "group": null,
+          "Agree": 0,
+          "Disagree": 0,
+          "Not sure": 0,
+          "rationale": "No direct directional relationship assigned for this axis."
+        },
+        "consciousness_status": {
+          "group": null,
+          "Agree": 0,
+          "Disagree": 0,
+          "Not sure": 0,
+          "rationale": "No direct directional relationship assigned for this axis."
+        }
+      },
+      "scopeNote": "Deliberate uncertainty is recorded separately, not mapped to the centre."
+    }
+  ]
+}
