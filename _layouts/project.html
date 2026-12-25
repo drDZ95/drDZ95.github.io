@@ -112,7 +112,7 @@ layout: default
       {% assign section_body = project_section.body | default: '' | strip %}
       {% if section_body != empty %}
       {% assign section_label = section_labels[forloop.index0] %}
-      <section class="project-section" aria-labelledby="project-{{ key }}-title">
+      <section id="project-{{ key }}" class="project-section" aria-labelledby="project-{{ key }}-title">
         <div class="section-head">
           <p class="eyebrow">0{{ forloop.index }} / {{ section_label }}</p>
           <h2 id="project-{{ key }}-title">{{ project_section.title | default: section_label | escape }}</h2>
