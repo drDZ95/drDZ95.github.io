@@ -95,7 +95,7 @@
         }
         scrollFrame = requestAnimationFrame(step);
       }
-      header.querySelectorAll('a[href^="#"]').forEach(link => {
+      document.querySelectorAll(   'header a[href^="#"], .project-documentation-link[href^="#"]' ).forEach(link => {
         link.addEventListener('click', event => {
           if (event.defaultPrevented || event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
           const target = document.getElementById(link.hash.slice(1));
